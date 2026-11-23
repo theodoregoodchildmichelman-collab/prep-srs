@@ -1,8 +1,8 @@
 {
  "meta": {
-  "next_c": 83,
-  "next_v": 37,
-  "updated": "2026-11-18",
+  "next_c": 85,
+  "next_v": 39,
+  "updated": "2026-11-23",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)"
  },
  "cards": [
@@ -755,11 +755,11 @@
    "track": "GV",
    "q": "GRE Text Completion. 1) Step 2 (≤5 words)? 2) Fill: 'A forged signature can ___ a valid contract, stripping it of force.' (a) preclude (b) vitiate (c) obviate 3) Meanings of the other two (1–3 words each)?",
    "a": "(1) Read for the sentence's logic first: signal words (although, yet, but reverse; because, so, thus continue). (2) Write your OWN word for the blank before looking at the choices (\"ruin\", \"invalidate\"). (3) Match, then reread the whole sentence with the pick in it. Step 2 matters because a wrong-meaning word that sounds formal (like *preclude*) is rejected by your own prediction. Answer: *vitiate* (to spoil something so it loses force). *Preclude* rules out in advance (takes an event); *obviate* removes a need.",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-10-19 (Lesson #14)",
-   "last_tested": "2026-11-16",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-25",
    "history": "seeded by the GV1 set (item 3 ✘ at conf 3: *preclude* for *vitiate*, no predicted word). Lesson #15: the forged-seal cloze ✔ in the V slot (not a scheduled test). Extended to two blanks in C059. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -780,6 +780,12 @@
      "result": "½",
      "lesson": 23,
      "note": "Nov 16: vitiate right; steps 2-3 right; step 1 (signal words) named but dismissed as 'doesn't matter to me'; step 2 reason not given"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "✔",
+     "lesson": 26,
+     "note": "Own-word prediction named, vitiate, preclude/obviate meanings all right."
     }
    ],
    "status": "active",
@@ -1026,11 +1032,11 @@
    "track": "L",
    "q": "Mentoring: joiners 9% dropout vs 14% for others; dean: the program works. 1) Gap (1–2 words)? 2) Necessary assumption (≤10 words)? 3) The restated premise's negation: (a) breaks the conclusion (b) only contradicts a premise? 4) Opposite of 'fewer'?",
    "a": "Conclusion: the program reduces dropout. Gap: self-selection; the students who joined may have been less likely to drop out anyway (more conscientious). Necessary assumption: the joiners were not already less likely to drop out than the non-joiners. Negation: they were already less likely, so the gap between 9 and 14 is not the program's work and the conclusion collapses. Restated premise: \"fewer joiners dropped out than non-joiners\"; its negation (\"not fewer\": the same or more) contradicts the premise but does not touch the conclusion. The opposite of \"fewer\" is \"not fewer\", not just \"more\" (C026).",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-11-01 (Lesson #17)",
-   "last_tested": "2026-11-16",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-25",
    "history": "seeded by the Lesson #17 check ✔ A at 2.7 (his written conclusion reversed the direction: \"caused kids to drop out\", a dictation slip) and the follow-up ✔ (A negated breaks the argument; C is the restated premise; the \"more\" vs. \"not fewer\" nuance). Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1045,6 +1051,12 @@
      "lesson": 23,
      "conf": "unsure",
      "note": "Nov 16: conclusion, gap, counterfactual assumption, restated premise all right; negation of the restated premise said to contradict the 'argument', not just the premise"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "✔",
+     "lesson": 26,
+     "note": "self-selection gap, counterfactual assumption (joiners would have dropped out more), b, not fewer all right."
     }
    ],
    "status": "active",
@@ -1706,13 +1718,13 @@
   {
    "id": "C062",
    "track": "L",
-   "box": 1,
-   "warn": 1,
+   "box": 2,
+   "warn": 0,
    "q": "Bike lanes painted, sales fell 8%; owners blame the lanes; removing them will restore sales. 1) Main conclusion? 2) General gap (≤10 words)? 3) Is 'other streets did not fall similarly' necessary? y/n",
    "a": "Main conclusion: removing the lanes will restore sales (the lanes-caused-it claim is the intermediate step). General gap: the decline is not due to a cause that would remain in place after removal (a recession is one instance). Negate it: a persisting cause means removal won't restore, so the conclusion fails. 'Other streets did not fall' is a specific no-confounder answer: its negation (they fell similarly) does not break the argument, since the lanes could still be one cause. Prephrase the GENERAL gap, then pick the choice that states it; do not pick the answer matching your first guess.",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-25",
    "history": "2026-11-17: Nov 17 retest (new bridge item): main conclusion and intermediate conclusion both right when asked cold on a fresh argument; gap stated as 'something else didn't cause the fall' (ok in general form) 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1733,6 +1745,12 @@
      "result": "✔",
      "lesson": 25,
      "note": "Fresh Elm St meters item: main conclusion right cold; gap as 'not another reason, like cold weather' (general enough; did not say 'a cause that would persist after removal'). Other-streets part not asked."
+    },
+    {
+     "date": "2026-11-22",
+     "result": "✔",
+     "lesson": 26,
+     "note": "Fresh beacon item: conclusion right (removal lowers injuries); gap as 'something else didn't cause it' (general, but not 'a cause that persists after removal'); other-towns part right. 2nd correct but no confidence."
     }
    ],
    "status": "active",
@@ -1746,8 +1764,8 @@
    "q": "Aristotle's six regimes. 1) Two sorting questions (2–3 words each)? 2) Sound / deviant for one, few, many? 3) Which matters more: number / interest? 4) Most stable regime leans on (2 words)?",
    "a": "Questions: how many rule, and in whose interest (common advantage vs the rulers' own). One: kingship (sound) / tyranny. Few: aristocracy / oligarchy. Many: polity / democracy. Democracy is the poor majority ruling for itself, oligarchy the rich few ruling for themselves: both are class rule. Interest matters more than number. The most stable regime mixes the two and leans on a large middle class (the mean). Link: Athens at Melos ruled in its own interest (C034).",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-16",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-23",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1756,6 +1774,12 @@
      "lesson": 23,
      "conf": "unsure",
      "note": "Nov 16: all six regimes right (said plurality for polity); who rules and in whose interest right; unsure only on names"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "½",
+     "lesson": 26,
+     "note": "Sorting questions ok; deviants: said 'oligarchy vs monarchy' for few (aristocracy/oligarchy), 'plurality' for polity again; most stable regime said 'representative democracy' (key: middle class)."
     }
    ],
    "status": "active",
@@ -1764,13 +1788,13 @@
   {
    "id": "C064",
    "track": "WR",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) 6-level thesis shape (fill: claim, because ___, except when ___)? 2) Max words? 3) The except-when must name a case where (a) the main claim is strongest (b) the opposing view wins?",
    "a": "[Claim], because [reason], except when [limit]; one sentence, 40 words or fewer, ONE position. The except-when must name a case where the OPPOSING view wins (e.g. leader's judgment unchecked or untrustworthy; a question that is the people's own to decide, like their rights or consent). It must not repeat or support the main claim (the nuclear-retaliation case does). Then test each example: does it support the point it is used for? (Mao's Cultural Revolution was leader-driven; Burke's Bristol speech fits the trustee view.)",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-16",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-25",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1778,6 +1802,12 @@
      "result": "½",
      "lesson": 23,
      "note": "Nov 16: right idea (except-when names a case where the opposing view wins), but two sentences, ~48 words, claim restated, no 'because'; shape not stated"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "✔",
+     "lesson": 26,
+     "note": "Shape reason/edge-case, 40 words, b all right; limit named only as 'edge case with example'."
     }
    ],
    "status": "active",
@@ -1976,10 +2006,18 @@
    "q": "1) GCD of 12 and 18? 2) LCM? 3) The check (≤5 words)? 4) n leaves remainder 4 on ÷6: remainder of n + 5?",
    "a": "12 = 2^2*3, 18 = 2*3^2. GCD = lowest power of each SHARED prime = 2*3 = 6 (biggest square tile for a 12x18 floor). LCM = highest power of EVERY prime = 2^2*3^2 = 36 (two lights flashing every 12 and 18 s meet at 36). Check: GCD*LCM = product (6*36 = 216 = 12*18). Remainder: n = 6k + 4 (k full cartons of 6 plus 4 loose eggs); n + 5 gives 9 loose = one more carton + 3, so remainder 3. Work with the remainder part only. QC: compute both columns before comparing (GCD of 36 and 60 = 12 vs LCM of 3 and 4 = 12: equal).",
    "created": "2026-11-12 (Lesson #22)",
-   "last_tested": "",
-   "next_due": "2026-11-13",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-23",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-22",
+     "result": "½",
+     "lesson": 26,
+     "conf": "unsure",
+     "note": "GCD 6, LCM 36, remainder 3 right; check (GCD x LCM = product) not known; asked for re-explain (eggs in cartons)."
+    }
+   ],
    "status": "active",
    "key": "1 6 · 2 36 · 3 GCD × LCM = product · 4 3"
   },
@@ -2045,7 +2083,7 @@
   {
    "id": "V030",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "parsimonious",
    "meaning": "extremely sparing with money or resources; stingy",
@@ -2053,8 +2091,8 @@
    "confusable": "frugal (approving), miserly (harsher), prodigal (opposite)",
    "example": "A parsimonious budget cuts the outflow to the bone.",
    "created": "2026-11-12 (Lesson #22)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-25",
    "history": "",
    "log": [
     {
@@ -2071,6 +2109,13 @@
      "lesson": 25,
      "format": "produce",
      "note": "Sentence usage ok (parsimonious principles at home); meaning 'excessively spendthrift, or austere with money': spendthrift is the OPPOSITE (2nd time). Reteach with frugal / prodigal."
+    },
+    {
+     "date": "2026-11-22",
+     "result": "✔",
+     "lesson": 26,
+     "format": "discriminate",
+     "note": "parsimonious = overly thrifty, spendthrift = too big a spender; pair now right."
     }
    ],
    "status": "active"
@@ -2083,10 +2128,17 @@
    "q": "A and B go together; the author says A causes B. 1) The four rivals to rule out (1–2 words each)? 2) Regression to the mean is a form of which rival? 3) General gap (≤6 words)?",
    "a": "Five explanations: (1) A causes B (the claim); (2) reverse: B causes A; (3) common cause: C causes both; (4) reporting/measurement: the data is collected differently where A is present; (5) coincidence/chance: small or unrepresentative sample. A causal argument assumes 2-5 are false; weaken it by raising one, strengthen it by ruling one out. General gap: nothing else explains it / the cause is the one that was changed. Regression to the mean: a group picked for an extreme score (lowest 10 schools) tends to score closer to average next time by chance alone, so a rise after a program may be no effect of the program. Link: C062 (bike lanes), C068.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-23",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-22",
+     "result": "½",
+     "lesson": 26,
+     "note": "Reverse, common cause ok; named coincidence twice (small sample, sampling bias) and missed measurement; regression = 'insufficient sample size'; general gap ok."
+    }
+   ],
    "status": "active",
    "key": "1 reverse, common cause, measurement, coincidence · 2 coincidence · 3 nothing else explains it"
   },
@@ -2098,10 +2150,17 @@
    "q": "10 lowest schools got breakfast; scores rose 6. 1) Best weakener type (≤4 words)? 2) 'Other 30 unchanged': weakens / strengthens / irrelevant? 3) 'The 10 stayed below average': weakens / strengthens / irrelevant?",
    "a": "Best weakener: lowest-scoring schools typically score higher the next year whether or not anything changes (regression to the mean: the rise would have happened with no program). (a) strengthens (no general trend). (b) is mildly consistent, does not touch the cause. (c) is true but irrelevant to what caused the rise; to weaken you must offer another explanation for the same data. Nov 16: he picked the regression answer unprompted but skipped the conclusion line, sure/unsure and the tempter until asked.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-23",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-22",
+     "result": "½",
+     "lesson": 26,
+     "note": "Explained regression to the mean correctly in words but named it 'insufficient data'; strengthens/irrelevant ok."
+    }
+   ],
    "status": "active",
    "key": "1 regression to the mean · 2 strengthens · 3 irrelevant"
   },
@@ -2164,7 +2223,7 @@
   {
    "id": "V032",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "puerile",
    "meaning": "childish and silly; showing a lack of maturity",
@@ -2172,8 +2231,8 @@
    "confusable": "jejune (naive/shallow, of ideas), juvenile",
    "example": "The senators' puerile name-calling made the hearing impossible to take seriously.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-25",
    "history": "",
    "log": [
     {
@@ -2182,6 +2241,13 @@
      "lesson": 25,
      "format": "cloze",
      "note": "Answered fatuous (V023) for puerile; no meaning given."
+    },
+    {
+     "date": "2026-11-22",
+     "result": "✔",
+     "lesson": 26,
+     "format": "produce",
+     "note": "Used puerile right (jokes for fifth grade), meaning 'childish'."
     }
    ],
    "status": "active"
@@ -2260,7 +2326,7 @@
   {
    "id": "V034",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "stymie",
    "meaning": "to block, thwart or frustrate (an effort or a person)",
@@ -2268,10 +2334,18 @@
    "confusable": "stifle (suppress), thwart (near-synonym)",
    "example": "Red tape stymied the reform for years.",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-22",
+   "next_due": "2026-11-25",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-22",
+     "result": "✔",
+     "lesson": 26,
+     "format": "cloze",
+     "note": "Picked stymied; no meaning given for the pick (counted on usage)."
+    }
+   ],
    "status": "active"
   },
   {
@@ -2365,6 +2439,70 @@
    "last_tested": "",
    "next_due": "2026-11-19",
    "history": "Used right on Nov 18, no meaning given",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C083",
+   "track": "Q",
+   "box": 1,
+   "warn": 0,
+   "q": "1) Weighted average: start at the ___ group's average (lower/higher)? 2) Add (gap x the share of the ___-average group)? 3) 60 mi at 30 mph, then 60 mi at 60 mph: average speed? 4) You weight speeds by what?",
+   "a": "Start at the lower group's average and add (gap x the share of the HIGHER-average group); the average sits closer to the bigger group. Class of 20 at 80 and 10 at 90: 80 + (1/3)(10) = 83 1/3, not 85. Average speed = total distance / total time: the slow leg takes 2 of the 3 hours, so 30 + (1/3)(30) = 40; weighting by miles gives the trap answer 45. Weight by whatever the 'per' is (speed is per hour). Reverse use: classes at 70 and 85 combined 80: B is 10/15 = 2/3 of the students.",
+   "key": "1 lower · 2 higher · 3 40 · 4 time",
+   "created": "2026-11-23 (Lesson #26)",
+   "last_tested": "",
+   "next_due": "2026-11-24",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C084",
+   "track": "H",
+   "box": 1,
+   "warn": 0,
+   "q": "1) Which body declares war (Constitution)? 2) War Powers Resolution (1973): President notifies Congress within ___ hours of sending forces into action? 3) Forces come out after ___ days without authorization? 4) Extra days allowed to withdraw?",
+   "a": "Article I gives Congress the power to declare war; the President is commander in chief. The 1973 War Powers Resolution (passed over Nixon's veto) requires notice to Congress within 48 hours and withdrawal after 60 days without a declaration or authorization, plus up to 30 more days to bring forces home (90 total). Presidents have generally treated the 60-day clock as unconstitutional or sidestepped it. Nov 23: he said 72 hours and 90 days.",
+   "key": "1 Congress · 2 48 · 3 60 · 4 30",
+   "created": "2026-11-23 (Lesson #26)",
+   "last_tested": "",
+   "next_due": "2026-11-24",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V037",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "nadir",
+   "meaning": "the lowest point; the opposite of the peak or zenith",
+   "use": "the nadir of a career, a campaign or a market; always a low point",
+   "confusable": "zenith/apex (opposite); trough",
+   "example": "The scandal marked the nadir of the senator's career.",
+   "created": "2026-11-23 (Lesson #26)",
+   "last_tested": "",
+   "next_due": "2026-11-24",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V038",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "ponderous",
+   "meaning": "heavy, slow and labored; dull from lack of lightness",
+   "use": "describes prose, speech, methods or movement",
+   "confusable": "weighty (approving), laborious, prolix",
+   "example": "His ponderous prose buried the argument under qualifications.",
+   "created": "2026-11-23 (Lesson #26)",
+   "last_tested": "",
+   "next_due": "2026-11-24",
+   "history": "",
    "log": [],
    "status": "active"
   }
