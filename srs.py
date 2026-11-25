@@ -6,25 +6,29 @@ results with `grade`; the script applies the Leitner rules and the dates, so nob
 reads or rewrites the whole deck by hand.
 
 Commands (run from the repo root):
-  python3 srs.py due [--date D] [--max 12] [--vmax 3]   cards for today's recall slot
+  python3 srs.py due [--date D] [--max 10] [--vmax 2]   cards for today's review list (Fri sweep: --max 16 --vmax 4)
   python3 srs.py backlog [--date D]                    every due card, one line each
   python3 srs.py show C032 V019 ...                    full card(s), with history
   python3 srs.py grade C032 half unsure [--note "..."] [--lesson 19] [--format cloze]
-        result: ok | half | miss      confidence: sure | unsure | 1-3 | -   (- = not given)
+        result: ok | half | miss | easy   confidence: sure | unsure | 1-3 | -   (- = not given)
+  python3 srs.py retry C032 ok|miss [--lesson 19]      end-of-lesson retry of a card missed earlier today
   python3 srs.py add --track L --q "1) ... 2) ..." --key "1 b · 2 40" --a "full answer" [--note "..."] [--lesson 19]
   python3 srs.py add-v --word onerous --meaning "..." --use "..." --confusable "..." --example "..." [--lesson 19]
   python3 srs.py note C032 "text"                      append a coaching note
   python3 srs.py edit C032 --q "..." | --a "..." | --key "..."       replace a field
   python3 srs.py stats                                 header counts for the lesson log
 
-Rules (same as the course has used since Oct 2026):
-  Boxes 1-5. Correct -> up one box. Half or wrong -> Box 1. Correct but unsure (or conf <= 1)
-  -> stays in its box. A wrong answer given as sure (conf >= 2.5) is a confident miss: flagged
-  ⚠️ and kept in Box 1 until answered correctly twice. Correct in Box 5 -> retired.
-  Intervals: Box 1 = next lesson day (next weekday), Box 2 = +3 days, Box 3 = +7, Box 4 = +16,
-  Box 5 = +35; a due date on a weekend rolls to Monday.
-  Recall slot: at most 12 quick-answer C cards (oldest due first; Box 1 first when more than 10 are due;
-  at least 2 tracks) and at most 3 V cards (Box 1 first).
+Rules (since 2026-11-25, batch review):
+  Boxes 1-4. Correct (sure or unsure) -> up one box; correct in Box 4 -> retired.
+  Half -> down one box (not below 1). Wrong -> Box 1. "easy" (Theo marks !) -> retired at once.
+  A wrong answer given as sure is a confident miss: flagged ⚠️ and kept in Box 1 until answered
+  correctly twice (an end-of-lesson retry counts as one).
+  Retry (end of the same lesson, for cards missed or half earlier): correct -> Box 2 (due +4 days)
+  instead of the next lesson; wrong again -> stays in Box 1, logged "missed twice" (mini-lesson cue).
+  Intervals: Box 1 = next lesson day (next weekday), Box 2 = +4 days, Box 3 = +10, Box 4 = +25;
+  a due date on a weekend rolls to Monday.
+  Review list: at most 10 C cards (confident misses first; Box 1 first when more than 10 are due;
+  at least 2 tracks) and at most 2 V cards. Friday sweep: --max 16 --vmax 4.
 """
 import argparse
 import datetime as dt
@@ -40,7 +44,8 @@ except Exception:  # pragma: no cover
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DECK = os.path.join(HERE, "cards.json")
-INTERVAL = {2: 3, 3: 7, 4: 16, 5: 35}
+INTERVAL = {2: 4, 3: 10, 4: 25}
+MAX_BOX = 4
 V_FORMATS = ["cloze", "produce", "discriminate", "define + contrast"]
 
 
@@ -211,8 +216,9 @@ def cmd_due(a):
     pv = pick(vs, a.vmax, box1_first=True, mix_tracks=False)
     print(f"== {d.isoformat()} · {len(cs)} C cards due, showing {len(pc)} · "
           f"{len(vs)} V cards due, showing {len(pv)} ==")
-    print("Quick answers: send the numbered parts in one line, then s/u, e.g. '1 b 2 40 3 n s'. "
-          "Grade against Key; use A for the one-line correction.\n")
+    print("Send ALL items as one numbered list. Theo replies once: '1 b · 2 40 · 3 n?' "
+          "(sure by default, ? = unsure, ! = too easy). Grade all at once against Key; "
+          "comment only on ½ and ✘ (one line from A). Missed/half cards come back at the end: srs.py retry.\n")
     for c in pc:
         print_card(c)
     if pv:
@@ -244,25 +250,27 @@ def cmd_grade(a):
     deck, d = load(), parse_date(a.date)
     c = find(deck, a.id)
     res = {"ok": "✔", "✔": "✔", "correct": "✔", "half": "½", "½": "½",
-           "miss": "✘", "✘": "✘", "wrong": "✘"}.get(a.result.lower())
+           "miss": "✘", "✘": "✘", "wrong": "✘", "easy": "!", "!": "!"}.get(a.result.lower())
     if not res:
-        sys.exit("Result must be ok, half or miss")
+        sys.exit("Result must be ok, half, miss or easy")
     kind = conf_kind(a.conf)
     old_box, warn = c["box"], c.get("warn", 0)
     retired = False
-    if res == "✔":
+    if res == "!":
+        retired, warn = True, 0
+    elif res == "✔":
         if warn > 0:
             warn -= 1
             c["box"] = 1 if warn > 0 else 2
-        elif kind == "unsure":
-            pass
-        elif c["box"] >= 5:
+        elif c["box"] >= MAX_BOX:
             retired = True
         else:
             c["box"] += 1
+    elif res == "½":
+        c["box"] = max(1, c["box"] - 1)
     else:
         c["box"] = 1
-        if res == "✘" and kind == "sure":
+        if kind == "sure":
             warn = 2
     c["warn"] = warn
     c["last_tested"] = d.isoformat()
@@ -285,6 +293,31 @@ def cmd_grade(a):
         msg = f'{c["id"]}: {res} {a.conf or "-"} · Box {old_box} → {c["box"]}{flag(c)} · due {c["next_due"]}'
     save(deck, d)
     print(msg)
+
+
+def cmd_retry(a):
+    deck, d = load(), parse_date(a.date)
+    c = find(deck, a.id)
+    ok = a.result.lower() in ("ok", "✔", "correct")
+    if not ok and a.result.lower() not in ("miss", "✘", "wrong", "half", "½"):
+        sys.exit("Retry result must be ok or miss")
+    warn = c.get("warn", 0)
+    if ok:
+        if warn > 0:
+            warn -= 1
+        c["box"] = 1 if warn > 0 else 2
+        res, note = "retry ✔", "retry correct"
+    else:
+        c["box"] = 1
+        res, note = "retry ✘", "missed twice — mini-lesson cue"
+    c["warn"] = warn
+    c["next_due"] = due_date(c["box"], d).isoformat()
+    entry = {"date": d.isoformat(), "result": res, "note": note}
+    if a.lesson:
+        entry["lesson"] = a.lesson
+    c.setdefault("log", []).append(entry)
+    save(deck, d)
+    print(f'{c["id"]}: {res} · Box {c["box"]}{flag(c)} · due {c["next_due"]}')
 
 
 def cmd_add(a, v=False):
@@ -331,7 +364,7 @@ def cmd_stats(a):
     for v in (False, True):
         cs = [c for c in deck["cards"] if is_v(c) == v]
         act = [c for c in cs if c.get("status", "active") == "active"]
-        boxes = {b: sum(1 for c in act if c["box"] == b) for b in range(1, 6)}
+        boxes = {b: sum(1 for c in act if c["box"] == b) for b in range(1, MAX_BOX + 1)}
         due = due_cards(deck, d, v)
         over = [c for c in due if c["next_due"] < d.isoformat()]
         warn = [c["id"] for c in act if c.get("warn", 0) > 0]
@@ -345,13 +378,15 @@ def cmd_stats(a):
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     s = p.add_subparsers(dest="cmd", required=True)
-    x = s.add_parser("due"); x.add_argument("--date"); x.add_argument("--max", type=int, default=12)
-    x.add_argument("--vmax", type=int, default=3); x.set_defaults(f=cmd_due)
+    x = s.add_parser("due"); x.add_argument("--date"); x.add_argument("--max", type=int, default=10)
+    x.add_argument("--vmax", type=int, default=2); x.set_defaults(f=cmd_due)
     x = s.add_parser("backlog"); x.add_argument("--date"); x.set_defaults(f=cmd_backlog)
     x = s.add_parser("show"); x.add_argument("ids", nargs="+"); x.set_defaults(f=cmd_show)
     x = s.add_parser("grade"); x.add_argument("id"); x.add_argument("result")
     x.add_argument("conf", nargs="?"); x.add_argument("--note"); x.add_argument("--lesson", type=int)
     x.add_argument("--format"); x.add_argument("--date"); x.set_defaults(f=cmd_grade)
+    x = s.add_parser("retry"); x.add_argument("id"); x.add_argument("result")
+    x.add_argument("--lesson", type=int); x.add_argument("--date"); x.set_defaults(f=cmd_retry)
     x = s.add_parser("add"); x.add_argument("--track", required=True); x.add_argument("--q", required=True)
     x.add_argument("--a", required=True); x.add_argument("--key", required=True); x.add_argument("--note"); x.add_argument("--lesson", type=int)
     x.add_argument("--date"); x.set_defaults(f=lambda a: cmd_add(a, False))
