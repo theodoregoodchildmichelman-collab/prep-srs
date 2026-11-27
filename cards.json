@@ -1,7 +1,7 @@
 {
  "meta": {
-  "next_c": 87,
-  "next_v": 41,
+  "next_c": 89,
+  "next_v": 43,
   "updated": "2026-11-27",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)"
  },
@@ -876,8 +876,8 @@
    "box": 1,
    "warn": 0,
    "created": "2026-10-20 (Lesson #15)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-11-30",
    "history": "GQ1 check 3/3; ✔ with slips Lesson #16 (no digit-sum test; the exponent form of 84 not written, twice). Retest as the opening of GQ2 (Tue Nov 3). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -892,6 +892,13 @@
      "lesson": 25,
      "conf": "sure",
      "note": "Parts 2-4 right (digit sum 21: /3 yes, /9 no; 2^2*3*7; contrapositive). Part 1 answer 'always' right but reason garbled ('multiplying by 2 or something reducible to 2'); correct reason: one of the two consecutive integers is even."
+    },
+    {
+     "date": "2026-11-27",
+     "result": "½",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "reason again 'multiplied by 2'; key: one of the two is even; rest right"
     }
    ],
    "status": "active",
@@ -997,10 +1004,10 @@
    "q": "GRE Issue. 1) A 4 has (≤4 words)? 2) Three things a 6 adds (2–4 words each)? 3) Thesis shape (fill: X, because ___, except when ___)? 4) A pure yes/no on an 'extent' prompt scores at most?",
    "a": "A 4: a clear position, generic examples. A 6: a QUALIFIED position in one sentence (\"X, because Y, except when Z\"), specific named examples (events, policies, texts), the strongest counterargument answered, one pass of organization (thesis → reason 1 → reason 2 → counterargument → conclusion), and precise varied language. The instruction line changes the job: \"extent\" means a pure yes/no is a 4 at best. Test every example: does it support the point you use it for? (a reward is not a threat; checks and balances are not punishment.)",
    "box": 1,
-   "warn": 0,
+   "warn": 2,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-11-30",
    "history": "seeded by WR1 (about 4.5 provisional: three theses in one essay, examples that cut the other way, a circling structure; the rewritten thesis was 60 words in three sentences with no qualification; target one sentence, ≤ 40 words, with an \"except when\"). **Nov 2 (cold, unrated): ✘** answered \"taking a position\" (that is a 4); the qualified one-sentence thesis, the named examples and the answered counterargument were not given. WR2 (Wed Nov 4) is the repair. 2026-11-04: Nov 4 WR2: thesis took two positions (mouthpiece vs own judgment), ~45 words; except-when supported the main claim. Repeat WR2 once more. 2026-11-06: 2026-11-06 essay (handwritten, untimed): thesis ~95 words, third time too long; model in C065 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1015,6 +1022,13 @@
      "result": "½",
      "lesson": 25,
      "note": "Qualified thesis X because Y except Z right; no named examples, no strongest counterargument answered."
+    },
+    {
+     "date": "2026-11-27",
+     "result": "✘",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "skipped, no answer"
     }
    ],
    "status": "active",
@@ -1662,8 +1676,8 @@
    "q": "Grain sells 100 sacks at 10; a ceiling of 6 → supply 60, demand 140. 1) The 80-sack gap is a? 2) Lost trades (number)? 3) New buyers (number)? 4) Deadweight loss = (a) the lost trades (b) the shortage (c) the gains lost on the lost trades?",
    "a": "The 80-sack gap is a shortage (a paucity at the capped price): 140 wanted minus 60 supplied. It splits into 40 sacks that used to trade (100 to 60, the lost trades) plus 40 from new buyers the low price pulled in. Deadweight loss is the surplus (gains, in coins) from the lost trades: farmer and buyer would both have gained and no longer trade. A ceiling below equilibrium makes a shortage; a floor above it makes a surplus (a plethora).",
    "created": "2026-11-03 (Lesson #19)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-11-30",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1678,6 +1692,13 @@
      "result": "½",
      "lesson": 25,
      "note": "Gap = shortage ok; called the 40 lost trades 'deadweight loss' (3rd time conflating); no 40 new buyers; DWL = lost trades, not the surplus on them; blamed a 'shift' not the ceiling."
+    },
+    {
+     "date": "2026-11-27",
+     "result": "½",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "said 8 lost trades, 8 new buyers (key 40, 40); shortage and DWL = c right"
     }
    ],
    "status": "active",
@@ -1686,13 +1707,13 @@
   {
    "id": "C061",
    "track": "E",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) Who bears most of a tax: more / less elastic side? 2) Does the legal payer matter? y/n 3) Inelastic buyers → deadweight loss: small / large?",
    "a": "The less elastic side (the one that cannot easily walk away) bears more of the tax; it does not matter who legally pays, since a tax on sellers and a tax on buyers split the cost the same way. If buyers are inelastic they keep buying, few trades vanish and the deadweight loss is small. If buyers can switch (rice), many trades vanish and the deadweight loss is large.",
    "created": "2026-11-03 (Lesson #19)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-12-01",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1706,6 +1727,13 @@
      "result": "½",
      "lesson": 25,
      "note": "Less elastic bears more + legal payer irrelevant right; DWL direction not stated again (garbled: 'increases deadweight loss'); inelastic = few trades vanish = small DWL."
+    },
+    {
+     "date": "2026-11-27",
+     "result": "✔",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "all three right"
     }
    ],
    "status": "active",
@@ -2057,13 +2085,13 @@
   {
    "id": "C070",
    "track": "GV",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "GRE Sentence Equivalence. 1) Pick how many of how many? 2) The two must ___ and ___? 3) The three traps (2–4 words each)?",
    "a": "Pick TWO of six; both must complete the sentence AND mean nearly the same (no partial credit). Method: predict your own word, then find its partner among the choices. Traps: (1) a word that fits the sentence loosely but has NO synonym partner (ostensible next to hollow/insincere); (2) a synonym pair that does not fit the sentence logic (an opposite pair, e.g. trenchant vs fatuous/inane); (3) two words that both fit but differ in meaning. Nov 10: first read it as one answer per item; after re-explanation got 6/6.",
    "created": "2026-11-12 (Lesson #22)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-12-01",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2072,6 +2100,13 @@
      "lesson": 25,
      "conf": "unsure",
      "note": "Pick 2 right; had to ask what the format is; thought it was 2 synonyms per blank; no traps given. Format: one blank, six choices, pick the two that fit AND match in meaning."
+    },
+    {
+     "date": "2026-11-27",
+     "result": "✔",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "format and all three traps right"
     }
    ],
    "status": "active",
@@ -2392,29 +2427,45 @@
    "id": "C077",
    "track": "GQ",
    "box": 1,
-   "warn": 0,
+   "warn": 2,
    "q": "1) −3² = ? (−3)² = ? 2) 2⁻¹ = ? 3) √75 = ? √48 = ? 4) 16^(1/2) = ? 5) Does a negative exponent make a number negative? y/n",
    "a": "Multiply: add exponents (2^3*2^2 = five 2s = 2^5). Divide: subtract. Zero: a^0 = 1 (2^3/2^3). Negative: flip to the bottom, 2^-3 = 1/2^3; it NEVER makes the number negative. Power of a power: multiply exponents. (a) -3^2 = -(3^2) = -9 (the minus is x -1 outside); (-3)^2 = 9. (b) 2^-1 = 1/2. (c) Pairs picture: a root lets one of each PAIR of identical factors out front: 75 = 5*5*3 -> 5*sqrt(3); 48 = 4*4*3 -> 4*sqrt(3). Take the ROOT of the perfect square (sqrt16 = 4, not 16; sqrt25 = 5). (d) 16^(1/2) = sqrt16 = 4. Write every line on paper.",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-11-30",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-27",
+     "result": "✘",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "√75 said 5√5, √48 left as 2√12, 16^(1/2)=8 (halved); signs and 2^-1 right"
+    }
+   ],
    "status": "active",
    "key": "1 −9, 9 · 2 1/2 · 3 5√3, 4√3 · 4 4 · 5 n"
   },
   {
    "id": "C078",
    "track": "L",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "'No hospital qualifies without reporting every incident; Westbrook reports every incident; so it qualifies.' 1) Flaw: treats ___ as ___? 2) 'Only those who pass earn a star; Casa earned one, so it passed': valid / flawed? 3) 'Passing earns a star; Casa didn't earn one, so it didn't pass': valid / flawed?",
    "a": "Flaw: treats a NECESSARY condition (reports every incident) as SUFFICIENT. A parallel choice starts from the necessary condition being met ('kitchen passes every inspection') and concludes the result ('will earn a star'). Valid look-alikes: 'only restaurants that pass earn a star; Casa earned a star, so it passes' (starts from the result: valid); 'a restaurant that passes will earn a star; Casa did not, so it did not pass' (denies the result of a sufficient condition: valid contrapositive); a probabilistic ('usually ... probably') version. Read all five choices on Level 3-4 items.",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-12-01",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-27",
+     "result": "✔",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "all three right with reasoning"
+    }
+   ],
    "status": "active",
    "key": "1 necessary, sufficient · 2 valid · 3 valid"
   },
@@ -2485,10 +2536,18 @@
    "q": "Machiavelli, ch. 17. 1) The claim with its hedge (≤12 words)? 2) Why love fails (≤6 words)? 3) What the feared ruler must avoid (1 word), and the two things he must not touch?",
    "a": "Both love and fear if possible; since they are hard to combine, it is much safer to be feared than loved IF one of the two has to be lacking (dropping the hedge misstates him). Reason: love is a link of obligation that men break whenever it pays them (self-interest, not passion); fear is a dread of punishment that never fails (it changes the payoff). Limit: avoid HATRED: the feared ruler must keep his hands off his subjects' property and women (men forget a father's death sooner than a lost inheritance).",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-11-30",
    "history": "Nov 18: pretest, check and explain-back all good; reason first given as irrationality of love, corrected to calculation/advantage. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-27",
+     "result": "½",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "hedge, reason, property/women right; 'hatred' not named"
+    }
+   ],
    "status": "active",
    "key": "1 safer to be feared than loved, if one must be lacking · 2 obligation broken when it pays · 3 hatred; property and women"
   },
@@ -2500,10 +2559,18 @@
    "q": "Thesis 'defy popularity for the people'; counter: Stalin and Mao. 1) The limit must be (a) a restatement of 'for the people' (b) a test the dictators could not pass? 2) Example limit (≤8 words)? 3) Form: sentences, max words?",
    "a": "The limit must be a TEST the dictators could not pass, not a restatement of 'for the people': e.g. 'except when the decision cannot later face democratic scrutiny' (answerable afterwards to voters, courts, press). Form: ONE sentence, 40 words or fewer: claim, because reason, except when limit. Model (26 words): 'Leaders may rightly choose effectiveness over popularity, because support is only a means to carrying out policy, except when the decision cannot later face democratic scrutiny.' Count the words.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-11-30",
    "history": "Nov 18: limit as a test came on the 2nd try (first try 'only for the sake of the people' = the dictator's own phrase); still two sentences, ~52 words, no count. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-27",
+     "result": "½",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "b and retrospective-consent limit right; form (1 sentence, 40 words) not given"
+    }
+   ],
    "status": "active",
    "key": "1 b · 2 except when it can't later face democratic scrutiny · 3 1, 40"
   },
@@ -2511,14 +2578,22 @@
    "id": "C081",
    "track": "L",
    "box": 1,
-   "warn": 0,
+   "warn": 2,
    "q": "Author reports 'X shows Y', says 'this claim is mistaken', gives a premise, then a 'so' sentence. 1) Main conclusion? 2) The 'so' sentence is usually the (1 word)? 3) Test (≤8 words)? 4) Two scope words to check?",
    "a": "The main conclusion is the negation of the reported view (X does not show Y): the author's own verdict. Test: which sentence are all the others reasons for? The 'so' sentence is usually the intermediate step (premise -> so-sentence -> verdict). Write the conclusion in your own words BEFORE reading the choices, then check scope words (alone, always, never): a choice can be too strong (a main-point choice that denies any evidence could ever show Y) or the intermediate step may be a near-twin.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-11-30",
    "history": "Nov 18: picked the intermediate sentence (D) over the verdict (B) on the rent-cap item; pushed back on scope ('alone'); item wording of B and D was too close, no pattern credit. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-27",
+     "result": "✘",
+     "lesson": 28,
+     "conf": "sure",
+     "note": "called the so-sentence the main conclusion (confident); test right; scope words not known"
+    }
+   ],
    "status": "active",
    "key": "1 X does not show Y · 2 intermediate · 3 which sentence are all others reasons for? · 4 alone, always (never)"
   },
@@ -2566,7 +2641,7 @@
   {
    "id": "V036",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "obsequious",
    "meaning": "fawning; too eager to please or obey, to win favour",
@@ -2574,10 +2649,19 @@
    "confusable": "servile (similar, more abject), sycophant (the person), deferential (approving)",
    "example": "The obsequious courtiers told the prince only what he wanted to hear.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-12-01",
    "history": "Used right on Nov 18, no meaning given",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-27",
+     "result": "✔",
+     "lesson": 28,
+     "conf": "sure",
+     "format": "cloze",
+     "note": "meaning given"
+    }
+   ],
    "status": "active"
   },
   {
@@ -2613,7 +2697,7 @@
   {
    "id": "V037",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "nadir",
    "meaning": "the lowest point; the opposite of the peak or zenith",
@@ -2621,10 +2705,19 @@
    "confusable": "zenith/apex (opposite); trough",
    "example": "The scandal marked the nadir of the senator's career.",
    "created": "2026-11-23 (Lesson #26)",
-   "last_tested": "",
-   "next_due": "2026-11-24",
+   "last_tested": "2026-11-27",
+   "next_due": "2026-12-01",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-27",
+     "result": "✔",
+     "lesson": 28,
+     "conf": "sure",
+     "format": "cloze",
+     "note": "meaning given"
+    }
+   ],
    "status": "active"
   },
   {
@@ -2702,6 +2795,70 @@
    "confusable": "meticulous (approving, the detail matters), punctilious (careful about etiquette)",
    "example": "Calling the market objection pedantic was wrong: the bias changes the answer.",
    "created": "2026-11-27 (Lesson #27)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C087",
+   "track": "E",
+   "box": 1,
+   "warn": 0,
+   "q": "Paper mill: price 10, fish damage 3/ream unpaid. 1) Market output: too much / too little? 2) Pigouvian fix (tax amount)? 3) Coase: efficient result if bargaining cheap, whoever holds the right? y/n 4) Commons = excludable? rival? (y/n each)",
+   "a": "A negative externality makes the price too low (private 10 vs social 13), so the market overproduces; a Pigouvian tax of 3 per ream makes the price tell the truth. Coase: with clear property rights and cheap bargaining, the efficient outcome happens whoever holds the right (only who pays changes); fails with many scattered parties. Public good = non-excludable + non-rival (defence, lighthouse; free riders). Commons = non-excludable + RIVAL (pasture): tragedy of the commons, a prisoner's dilemma. Positive externality (vaccines) = too little; fix = subsidy.",
+   "key": "1 too much · 2 tax 3 per ream · 3 y · 4 n, y",
+   "created": "2026-11-27 (Lesson #28)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C088",
+   "track": "GQ",
+   "box": 1,
+   "warn": 0,
+   "q": "1) A factor of 84 = any whole number dividing it with no remainder, or only primes? 2) From 84 = 2²·3·7, is 12 a factor? 8? 24? 3) 1.2 × 0.8 = ? (net % change)",
+   "a": "A factor is any whole-number divisor, not just the primes at the ends of the tree. Build factors from the prime pieces 2²·3·7: 6, 12, 14, 21, 28, 42 work; 8 and 24 need 2³, which 84 lacks. Up 20% then down 20% = 1.2 × 0.8 = 0.96, a 4% drop (the second change acts on the bigger base). Quant check Nov 27: missed both (careless/definition).",
+   "key": "1 any divisor · 2 12 y, 8 n, 24 n · 3 0.96 (−4%)",
+   "created": "2026-11-27 (Lesson #28)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V041",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "profligate",
+   "meaning": "recklessly wasteful, esp. with money or resources",
+   "use": "spending, governments, heirs; disapproving",
+   "confusable": "parsimonious (opposite), prodigal (similar), munificent (generous, approving)",
+   "example": "Herders on an open commons are profligate with grass no one owns.",
+   "created": "2026-11-27 (Lesson #28)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V042",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "munificent",
+   "meaning": "lavishly generous, on a grand scale",
+   "use": "donors, patrons, gifts; approving",
+   "confusable": "profligate (wasteful, disapproving), magnanimous (generous in spirit)",
+   "example": "A munificent donor paid for the lighthouse no ship would fund alone.",
+   "created": "2026-11-27 (Lesson #28)",
    "last_tested": "",
    "next_due": "2026-11-30",
    "history": "",
