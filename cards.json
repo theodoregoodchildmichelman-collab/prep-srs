@@ -1,8 +1,8 @@
 {
  "meta": {
-  "next_c": 85,
-  "next_v": 39,
-  "updated": "2026-11-23",
+  "next_c": 87,
+  "next_v": 41,
+  "updated": "2026-11-27",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)"
  },
  "cards": [
@@ -446,11 +446,11 @@
    "track": "L",
    "q": "\"If aid is cut, most rural clinics close. Aid was cut. So most rural patients lose care.\" 1) Justifies it: (i) clinics close → patients lose care or (ii) clinics open → patients keep care? 2) The other is the (1 word)? 3) The right answer starts at ___ and ends at ___?",
    "a": "The right answer bridges the gap: it starts from what the premises deliver and ends at the conclusion's new term. (i) does this. (ii) is the INVERSE of (i); it says what happens if the trigger does NOT occur, so it can't deliver the conclusion. A principle must mention the conclusion's terms and fire on the facts given.",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-10-13 (from LSAT PT 1 analysis)",
-   "last_tested": "2026-11-17",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "seeded by PT 1 (a justify item answered with the inverse). Original example. Links: C021, C022, C057, C058. L16 (Nov 2) taught the method; test this card cold. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -472,6 +472,13 @@
      "lesson": 24,
      "conf": "sure",
      "note": "Nov 17: picked (i) ok, rule roughly ok (ironclad premises->conclusion); (ii) trap explained as 'open is necessary, doesn't say open alone suffices' - not named as the inverse whose trigger (clinics stay open) is not what the premises deliver. 3rd half in a row -> mini-lesson (Mon Nov 23, L track)"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "✔",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: (i) justifies, named inverse, start at premises/end at conclusion; first clean pass after 3 halves"
     }
    ],
    "status": "active",
@@ -541,11 +548,11 @@
    "track": "P",
    "q": "Melian Dialogue. 1) Athens' position (≤8 words)? 2) Athens' reply to each Melian appeal: fair play → ?, the gods → ?, Sparta → ? (1–3 words each) 3) Does Thucydides endorse it? y/n 4) What follows next (2 words)?",
    "a": "Athens: the strong do what they can and the weak suffer what they must; justice is talked about only between equals (realism). The Melians appeal to (1) fair play as Athens' own long-term interest, (2) the gods, (3) Spartan help. Athens answers: (1) its subjects are watching, so sparing Melos would look like weakness (reputation); (2) gods and men both rule wherever they can; (3) hope is the comfort of the desperate (Sparta acts on its own interest, not on kinship). Melos refuses; no help comes; Athens kills the men and enslaves the rest. The speech describes how Athens argued; it is not Thucydides' own verdict (the Sicilian disaster follows, with no explicit link). Justice may deserve weight (should) without carrying weight in the outcome (will).",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-10-14 (Lesson #10)",
-   "last_tested": "2026-11-17",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-12-01",
    "history": "½ Lessons #12–#14; ✘ conf 0 Lesson #15 (Sparta pair); ✔ conf 3 Lesson #16 right after the 5-minute re-teach (not a cold retest). **Nov 2 (cold, unrated): ½.** Position ✔; Sparta ✔ (hope is the comfort of the desperate); gods ✔ in substance (worded \"ruled by the same power-based logic\"; Athens' claim is what gods and men DO); appeal 1 given as \"justice\" instead of fair play as Athens' own interest, and the reputation reply attached to Sparta. Image that worked: each appeal turns to something outside Athens' power (fairness, heaven, a friend) and Athens answers each with the same move: power and interest beat all three. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -567,6 +574,19 @@
      "lesson": 24,
      "conf": "sure",
      "note": "Nov 17: position garbled ('power only, or justice only, exists among equals'); reputation reply to fair-play appeal missing (gave 'realpolitik keeps you strong'); Sparta + gods ok; no endorsement ok; next episode again misnamed as the 'ruining of an Athenian colony' (it is the Sicilian expedition disaster); should/will given as ought vs expedient/actual"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "½",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: gods, Sparta/self-interest, no endorsement, failed expedition right; fair-play reply given as 'justice only among equals' (key: reputation, subjects watching)"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 27
     }
    ],
    "status": "active",
@@ -577,11 +597,11 @@
    "track": "T",
    "q": "RC: speech X, then event Y right after it, no stated link, 'the placement is deliberate'. 1) 'X caused Y' is which trap? 2) Supported inference (≤8 words)? 3) Is 'Y caused X' licensed? y/n",
    "a": "The passage licenses only a suggestion: the placement may invite the reader to see X's confidence as undercut by Y. \"X caused Y\" overreaches from a hedge (trap type 2, C032); so does \"Y caused X\": no cause in either direction is licensed. Other wrong answers: \"the author endorses X\" contradicts the passage; \"readers are wrong to read the author at all\" is too extreme. Name the specific flaw in each wrong answer. Picture (Nov 2): a film cuts from a man's boast to a storm; the cut never says the boast caused the storm, it makes you FEEL the boast is hollow. \"Deliberate placement\" works on the reader.",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-10-14 (Lesson #10)",
-   "last_tested": "2026-11-17",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-12-01",
    "history": "✔3 Lesson #10; ½ Lessons #15, #16 (calls it \"too strong\" but the inference stays vague; the direction came from the tutor twice); **½ Nov 2 (cold, conf 3, third run):** \"caused\" too strong ✔, but the inference offered was \"maybe Y caused X\" (still a causal claim). A mini-lesson with the film-cut picture followed. Missed-twice rule applied. Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -603,6 +623,19 @@
      "lesson": 24,
      "conf": "sure",
      "note": "Nov 17: both X->Y and Y->X named as traps; inference still 'some relationship', not the reader-undercut reading (6th half)"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "½",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: trap not named; inference again 'some relationship' (7th half); Y->X not licensed right. Asked to retire; kept"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 27
     }
    ],
    "status": "active",
@@ -916,8 +949,8 @@
    "box": 1,
    "warn": 0,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-17",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "seeded by the Lesson #16 check ✔; explain-back ½ (two parts of the soul, not three; \"even if no one finds out\" missing). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -940,6 +973,19 @@
      "lesson": 24,
      "conf": "sure",
      "note": "Nov 17: three kinds ok; said Glaucon wants justice only in kind 2 (he wants it defended in kind 3; kind 2 is the popular view he voices); Socrates reply given as 'ruled by desire, tyrannized' with no three parts / soul health; ring point ok ('not fulfilling regardless of the ring')"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "½",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: three kinds right (no examples); said Glaucon places justice in kind 2 (wants kind 3); Socrates reply given as 'both' not soul-health; tripart-soul objection fair"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 27
     }
    ],
    "status": "active",
@@ -1866,13 +1912,13 @@
   {
    "id": "C065",
    "track": "WR",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) Thesis: how many sentences and max words? 2) Must the except-when (a) limit or (b) support the claim? 3) The sharp idea on future generations (≤5 words)?",
    "a": "Shape: claim, because reason, except when limit, in one breath, one position. The 'except when' must LIMIT the claim (a real exception), not support it. Model (38 words): Governments should put future generations' interests ahead of citizens' present wishes only when citizens consent, because the will of the unborn cannot be known, except when an irreversible existential threat looms that citizens ignore or do not understand. The sharp idea: who decides (through consent, not over it).",
    "created": "2026-11-06 (Lesson #21)",
-   "last_tested": "2026-11-17",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-12-01",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1880,6 +1926,19 @@
      "result": "½",
      "lesson": 24,
      "note": "Nov 17: shape + except-when right (limits the claim, existential threat, consent), but ~130 words over several sentences, not one sentence <=40 words (3rd half on form)"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "½",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: 1 sentence 40 words right; except-when said 'limit in one sense, support in another' (must limit); sharp idea given as 'will unknown' not 'through consent, not over it'"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 27
     }
    ],
    "status": "active",
@@ -1893,8 +1952,8 @@
    "q": "Prompt: put X AHEAD OF Y. 1) 'If they always did it, no one would be served' attacks which reading (1 word)? 2) Better move (≤6 words)? 3) Example test (≤8 words)?",
    "a": "It refutes an extreme reading ('always') nobody asked about; the prompt only says 'ahead of' when they conflict. Answer the claim as stated, in its moderate form, and take a position on WHEN. Test every example: does it support the point you use it for? (Soviet utopia/Holodomor shows ideology plus dictatorship, not future-focus as such; global warming is a case for government action, so the 'except when' needs one line on why it does not swallow the rule.) Also keep the essay consistent: if future-focus is 'incompatible with democracy', do not later propose persuading citizens to act for their grandchildren.",
    "created": "2026-11-06 (Lesson #21)",
-   "last_tested": "2026-11-17",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1902,6 +1961,19 @@
      "result": "½",
      "lesson": 24,
      "note": "Nov 17: weak attack ok ('ahead of' not 'never'); better move said as 'qualify your claim' (answer the moderate claim and take a position on WHEN); example test said as 'supports or breaks the counter' (not: does it support the point you use it for / double-edged)"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "✘",
+     "lesson": 27,
+     "conf": "unsure",
+     "note": "Nov 25: no answer, said not sure"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 27
     }
    ],
    "status": "active",
@@ -1910,13 +1982,13 @@
   {
    "id": "C067",
    "track": "P",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Democracy and the unborn. 1) Why it's hard (≤8 words)? 2) Act for the future ___ consent, not ___ it? 3) Possible exception (≤5 words)?",
    "a": "Democratic legitimacy rests on the will of the living; the will of people not yet born cannot be known, so any claim to speak for them risks being a ruler's own agenda in disguise (the Soviet claim to a future utopia). So: act for the future THROUGH citizens' consent (persuade them: the world your grandchildren live in), not OVER it. Possible exception: an irreversible existential threat citizens ignore or do not understand. Links: Burke, Hobbes, Rousseau's general will, the Melian Dialogue (C034).",
    "created": "2026-11-06 (Lesson #21)",
-   "last_tested": "2026-11-17",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1925,6 +1997,13 @@
      "lesson": 24,
      "conf": "sure",
      "note": "Nov 17: existential-threat exception ok; reason given as 'cannot represent themselves by election' (not: their will cannot be known, so speaking for them can be a ruler's agenda); 'through consent, not over it' not stated in this answer"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "✔",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: will of unborn unknown; act through consent; existential threat (irreversible dropped)"
     }
    ],
    "status": "active",
@@ -2172,10 +2251,24 @@
    "q": "US treaties. 1) Who negotiates? 2) Who ratifies, by what vote? 3) What avoids that vote (2 kinds)? 4) Is that an 'executive order'? y/n",
    "a": "The President negotiates (and signs); the Senate alone ratifies, by two-thirds of senators present (the House has no role). To avoid that vote: executive agreements (made on presidential authority) or congressional-executive agreements (simple majority of both houses; NAFTA/USMCA). An executive order is a directive to the executive branch itself, not an international agreement. Nov 16: he said 'Congress' and 'executive orders'.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-25",
+     "result": "½",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: President + Senate 2/3 right; said an executive order is one kind of treaty-avoider and answered y to 'is that an executive order' (2nd time; keep executive agreement vs executive order distinct)"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 27
+    }
+   ],
    "status": "active",
    "key": "1 President · 2 Senate, 2/3 present · 3 executive agreements; congressional-executive agreements · 4 n"
   },
@@ -2187,10 +2280,24 @@
    "q": "1) Two reversing signals + one hidden one? 2) Two continuing signals? 3) 'Not merely critical but ___': the blank is (a) weaker (b) stronger? 4) 'Although usually ___ in public, her speech was blunt': circumspect / bellicose / garrulous?",
    "a": "Reversers: although, but, yet, despite, while, rather than; hidden: 'far from being ___', 'contrary to expectation'. Continuers: because, thus, moreover, indeed, 'not merely X but even Y' (the blank is a stronger version of X: not merely critical but derisive). Answer: circumspect (the opposite of blunt); bellicose is the trap if you ignore 'although'. Nov 16: GV4 4 of 5 answers; he used his own-word prediction (steps 2-3) successfully and skipped blank (i) of the reviewer item.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "",
-   "next_due": "2026-11-17",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-25",
+     "result": "½",
+     "lesson": 27,
+     "conf": "unsure",
+     "note": "Nov 25: but/yet right; hidden signal said 'although' (it is a plain reverser; hidden = far from); continuers not given; blank stronger + circumspect right. Asked to retire; kept (parts missed)"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 27
+    }
+   ],
    "status": "active",
    "key": "1 although, but (yet/despite); hidden: far from · 2 because, thus (moreover/indeed) · 3 b · 4 circumspect"
   },
@@ -2256,14 +2363,28 @@
    "id": "C076",
    "track": "E",
    "box": 1,
-   "warn": 0,
+   "warn": 1,
    "q": "1) The two loop types? 2) Ring test: count ___ arrows; even = ?, odd = ? 3) A delay in a balancing loop causes (≤3 words)? 4) Bank run / thermostat: which type each?",
    "a": "Reinforcing (R): a change feeds itself and runs away (bank run, compound interest). Balancing (B): a change triggers a response that pushes back toward a goal (thermostat, price). Test: trace the ring and count 'more -> less' (opposite) arrows: even (incl. zero) = reinforcing, odd = balancing. A delay in a balancing loop makes the response arrive late, so it overshoots and swings (boom and bust: housing built on today's rents, the shower tap, the Fed's lagged rate hikes). Dampen it by shortening the delay or showing the pipeline. Link: loops act on the flows into a stock (E6); in a loop A causes B and B causes A (L9).",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "",
-   "next_due": "2026-11-18",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-25",
+     "result": "✘",
+     "lesson": 27,
+     "conf": "sure",
+     "note": "Nov 25: named reinforcing/balancing (as positive feedback/balancing); ring test, delay and which-type-each not answered"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 27
+    }
+   ],
    "status": "active",
    "key": "1 reinforcing, balancing · 2 'more → less'; reinforcing, balancing · 3 overshoot, boom-bust · 4 R, B"
   },
@@ -2300,7 +2421,7 @@
   {
    "id": "V033",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "ossify",
    "meaning": "to harden into a rigid, unchanging form; to stop adapting",
@@ -2308,8 +2429,8 @@
    "confusable": "stagnate (no growth), calcify (near-synonym, more physical)",
    "example": "A bureaucracy that ignores every complaint soon ossifies.",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "",
    "log": [
     {
@@ -2319,6 +2440,14 @@
      "conf": "unsure",
      "format": "cloze",
      "note": "Answered disintegrate; said he did not know the word. ossify = harden into rigid form, stop adapting."
+    },
+    {
+     "date": "2026-11-25",
+     "result": "✔",
+     "lesson": 27,
+     "conf": "sure",
+     "format": "produce",
+     "note": "Nov 25: Roman bureaucracy ossified, used right; meaning not given"
     }
    ],
    "status": "active"
@@ -2411,7 +2540,7 @@
   {
    "id": "V035",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "pusillanimous",
    "meaning": "cowardly; timid, lacking the courage to face hard choices",
@@ -2419,10 +2548,19 @@
    "confusable": "pugnacious (opposite spirit: eager to fight), timorous (shy-timid, milder), prudent (approving)",
    "example": "Machiavelli would call a prince too squeamish to punish when necessary pusillanimous.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-25",
+   "next_due": "2026-11-30",
    "history": "Used right in a joke on Nov 18, no meaning given",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-25",
+     "result": "✔",
+     "lesson": 27,
+     "conf": "sure",
+     "format": "cloze",
+     "note": "Nov 25: pusillanimous = cowardly"
+    }
+   ],
    "status": "active"
   },
   {
@@ -2502,6 +2640,70 @@
    "created": "2026-11-23 (Lesson #26)",
    "last_tested": "",
    "next_due": "2026-11-24",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C085",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Sample argument (survey of market-goers -> all residents). 1) The two weak points, in order? 2) Which beats which: bias or size? 3) Analogy gap in sharper form (<=8 words)?",
+   "a": "A sample argument has two weak points: how the sample was picked (self-selected or convenience samples are biased: market-goers skew toward park-lovers) and then its size. Bias beats size: a biased 20,000 is worse than a random 200 (Literary Digest 1936). An analogy argument fails on a difference that bears on the property: not 'the cities are similar' but 'similar in the respect that produced the effect' (the London charge worked because of transit alternatives). Random measurement error hits any sample equally, so it does not attack the gap.",
+   "key": "1 how picked (representative?), then size · 2 bias beats size · 3 similar in the respect that caused the effect",
+   "created": "2026-11-27 (Lesson #27)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C086",
+   "track": "G",
+   "box": 1,
+   "warn": 0,
+   "q": "Dangling modifier. 1) 'After reading the survey, ___': the first noun after the comma must be ___? 2) The one-line test question? 3) Fix: 'After reading the survey, the town's conclusion was X'",
+   "a": "An opening phrase names an actor (who read?). The subject right after the comma must be that actor. 'The town's conclusion' or 'the conclusion' cannot read, so those versions dangle; fix by making the actor the subject (the council concluded...). English usage has been a known gap since Oct 2; missed Nov 26 drill (picked A).",
+   "key": "1 the actor the opening phrase names (the reader) · 2 who did it? · 3 After reading the survey, the council concluded X",
+   "created": "2026-11-27 (Lesson #27)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V039",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "prevaricate",
+   "meaning": "to speak evasively to dodge the truth, without quite lying",
+   "use": "people, often officials, asked a direct question; stronger than hedge",
+   "confusable": "equivocate (ambiguous wording, close), lie (flat falsehood)",
+   "example": "Asked how the 200 were chosen, the mayor prevaricated.",
+   "created": "2026-11-27 (Lesson #27)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V040",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "pedantic",
+   "meaning": "fussy about minor details or rules, often to show off precision",
+   "use": "an objection or person; the detail does not bear on the point",
+   "confusable": "meticulous (approving, the detail matters), punctilious (careful about etiquette)",
+   "example": "Calling the market objection pedantic was wrong: the bias changes the answer.",
+   "created": "2026-11-27 (Lesson #27)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
    "history": "",
    "log": [],
    "status": "active"
