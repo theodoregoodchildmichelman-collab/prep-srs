@@ -1,8 +1,8 @@
 {
  "meta": {
-  "next_c": 89,
-  "next_v": 43,
-  "updated": "2026-11-27",
+  "next_c": 91,
+  "next_v": 45,
+  "updated": "2026-11-29",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)"
  },
  "cards": [
@@ -11,13 +11,27 @@
    "track": "L",
    "q": "\"The treaty fails unless the Senate consents.\" 1) Arrow? 2) Contrapositive? 3) Trap: (a) converse 'fails → no consent' (b) contrapositive (c) none. 4) Consent is (n)ecessary or (s)ufficient?",
    "a": "If the Senate does NOT consent → the treaty fails. Contrapositive: the treaty doesn't fail → the Senate consented. Trap: the converse, \"treaty fails → no consent\" (it could fail for other reasons). Rule: \"unless\" = \"if not\", with the result on the then-side. Senate consent is necessary, not sufficient.",
-   "box": 3,
+   "box": 1,
    "warn": 0,
    "created": "2026-10-01 (Lesson #1)",
-   "last_tested": "2026-10-05",
-   "next_due": "2026-10-12",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-11-30",
    "history": "✘ Lesson #1; ✔ Lessons #2, #3. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "½",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: arrow and necessary ok; contrapositive and converse-trap parts skipped"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 29
+    }
+   ],
    "status": "active",
    "key": "1 no consent → fails · 2 not fail → consented · 3 a · 4 n"
   },
@@ -146,13 +160,21 @@
    "track": "L",
    "q": "Ratified → Committee-approved; Committee-approved → not opposed by the Secretary; the Secretary opposes the Pacific accord. 1) What must be true (≤6 words)? 2) 'Never submitted to the Committee' is: (a) scope shift (b) too strong. 3) 'The Senate will never ratify it' is: (a) scope shift (b) too strong.",
    "a": "Chain: ratified → committee-approved → not opposed by the Secretary. The Secretary opposes the accord, so it was not committee-approved, so it was not ratified. Answer: the Senate has not ratified it. \"Never submitted\" is a scope shift; \"will never ratify\" is too strong (future).",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-05 (Lesson #3)",
-   "last_tested": "2026-10-06",
-   "next_due": "2026-10-12",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-09",
    "history": "✔ Lessons #3, #4. Chains drilled again on Oct 19 (C046) and Nov 1 (the visa-officer item). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "✔",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: chain right; scope shift and too strong right"
+    }
+   ],
    "status": "active",
    "key": "1 Senate has not ratified it · 2 a · 3 b"
   },
@@ -224,10 +246,24 @@
    "box": 2,
    "warn": 0,
    "created": "2026-10-08 (Lesson #5)",
-   "last_tested": "2026-10-09",
-   "next_due": "2026-10-12",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
    "history": "✔2.8 Lesson #6. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "½",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: arrow, contrapositive, necessary ok; part 4 (only source of value? n) skipped"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 29
+    }
+   ],
    "status": "active",
    "key": "1 unexamined → not worth living · 2 worth living → examined · 3 n · 4 n"
   },
@@ -1394,13 +1430,22 @@
    "use": "formal; \"a paucity of X\".",
    "confusable": "plethora, penury",
    "example": "At $3 buyers want 80 sacks and sellers offer only 40: a paucity of coffee at that price.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-14 (Lesson #11)",
-   "last_tested": "2026-10-16",
-   "next_due": "2026-10-19",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-09",
    "history": "✔ Lesson #11; ✔3 discriminate Lesson #13; used correctly in the 1973 answer.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "✔",
+     "lesson": 29,
+     "conf": "unsure",
+     "format": "cloze",
+     "note": "Nov 29: paucity, 'a lack' (small amount)"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1833,13 +1878,13 @@
   {
    "id": "C063",
    "track": "P",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Aristotle's six regimes. 1) Two sorting questions (2–3 words each)? 2) Sound / deviant for one, few, many? 3) Which matters more: number / interest? 4) Most stable regime leans on (2 words)?",
    "a": "Questions: how many rule, and in whose interest (common advantage vs the rulers' own). One: kingship (sound) / tyranny. Few: aristocracy / oligarchy. Many: polity / democracy. Democracy is the poor majority ruling for itself, oligarchy the rich few ruling for themselves: both are class rule. Interest matters more than number. The most stable regime mixes the two and leans on a large middle class (the mean). Link: Athens at Melos ruled in its own interest (C034).",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-22",
-   "next_due": "2026-11-23",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1854,6 +1899,19 @@
      "result": "½",
      "lesson": 26,
      "note": "Sorting questions ok; deviants: said 'oligarchy vs monarchy' for few (aristocracy/oligarchy), 'plurality' for polity again; most stable regime said 'representative democracy' (key: middle class)."
+    },
+    {
+     "date": "2026-11-29",
+     "result": "½",
+     "lesson": 29,
+     "conf": "unsure",
+     "note": "Nov 29: sorting questions, deviants, interest, middle class ok; good form of rule by many not named (said 'probity or something'; key polity)"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 29
     }
    ],
    "status": "active",
@@ -2115,13 +2173,13 @@
   {
    "id": "C071",
    "track": "GQ",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) GCD of 12 and 18? 2) LCM? 3) The check (≤5 words)? 4) n leaves remainder 4 on ÷6: remainder of n + 5?",
    "a": "12 = 2^2*3, 18 = 2*3^2. GCD = lowest power of each SHARED prime = 2*3 = 6 (biggest square tile for a 12x18 floor). LCM = highest power of EVERY prime = 2^2*3^2 = 36 (two lights flashing every 12 and 18 s meet at 36). Check: GCD*LCM = product (6*36 = 216 = 12*18). Remainder: n = 6k + 4 (k full cartons of 6 plus 4 loose eggs); n + 5 gives 9 loose = one more carton + 3, so remainder 3. Work with the remainder part only. QC: compute both columns before comparing (GCD of 36 and 60 = 12 vs LCM of 3 and 4 = 12: equal).",
    "created": "2026-11-12 (Lesson #22)",
-   "last_tested": "2026-11-22",
-   "next_due": "2026-11-23",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2130,6 +2188,19 @@
      "lesson": 26,
      "conf": "unsure",
      "note": "GCD 6, LCM 36, remainder 3 right; check (GCD x LCM = product) not known; asked for re-explain (eggs in cartons)."
+    },
+    {
+     "date": "2026-11-29",
+     "result": "½",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: GCD 6, LCM 36, remainder 3 ok; check (GCD x LCM = product) skipped; said GCD/LCM as 'denominator/multiplier'; said card did not state divisor (it says on /6)"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 29
     }
    ],
    "status": "active",
@@ -2237,13 +2308,13 @@
   {
    "id": "C072",
    "track": "L",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "A and B go together; the author says A causes B. 1) The four rivals to rule out (1–2 words each)? 2) Regression to the mean is a form of which rival? 3) General gap (≤6 words)?",
    "a": "Five explanations: (1) A causes B (the claim); (2) reverse: B causes A; (3) common cause: C causes both; (4) reporting/measurement: the data is collected differently where A is present; (5) coincidence/chance: small or unrepresentative sample. A causal argument assumes 2-5 are false; weaken it by raising one, strengthen it by ruling one out. General gap: nothing else explains it / the cause is the one that was changed. Regression to the mean: a group picked for an extreme score (lowest 10 schools) tends to score closer to average next time by chance alone, so a rise after a program may be no effect of the program. Link: C062 (bike lanes), C068.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "2026-11-22",
-   "next_due": "2026-11-23",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2251,6 +2322,19 @@
      "result": "½",
      "lesson": 26,
      "note": "Reverse, common cause ok; named coincidence twice (small sample, sampling bias) and missed measurement; regression = 'insufficient sample size'; general gap ok."
+    },
+    {
+     "date": "2026-11-29",
+     "result": "½",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: reverse, common cause ok; 'not enough data' + 'selection bias' = coincidence/sampling; measurement missed again; part 2 (regression = coincidence) skipped; gap given as 'relationship doesn't imply causality' not 'nothing else explains it'"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 29
     }
    ],
    "status": "active",
@@ -2259,13 +2343,13 @@
   {
    "id": "C073",
    "track": "L",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "10 lowest schools got breakfast; scores rose 6. 1) Best weakener type (≤4 words)? 2) 'Other 30 unchanged': weakens / strengthens / irrelevant? 3) 'The 10 stayed below average': weakens / strengthens / irrelevant?",
    "a": "Best weakener: lowest-scoring schools typically score higher the next year whether or not anything changes (regression to the mean: the rise would have happened with no program). (a) strengthens (no general trend). (b) is mildly consistent, does not touch the cause. (c) is true but irrelevant to what caused the rise; to weaken you must offer another explanation for the same data. Nov 16: he picked the regression answer unprompted but skipped the conclusion line, sure/unsure and the tempter until asked.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "2026-11-22",
-   "next_due": "2026-11-23",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2273,6 +2357,13 @@
      "result": "½",
      "lesson": 26,
      "note": "Explained regression to the mean correctly in words but named it 'insufficient data'; strengthens/irrelevant ok."
+    },
+    {
+     "date": "2026-11-29",
+     "result": "✔",
+     "lesson": 29,
+     "conf": "unsure",
+     "note": "Nov 29: regression to the mean, strengthens, irrelevant all right (irrelevant said with a hedge)"
     }
    ],
    "status": "active",
@@ -2601,14 +2692,28 @@
    "id": "C082",
    "track": "GV",
    "box": 1,
-   "warn": 0,
+   "warn": 1,
    "q": "GRE 'select ALL that apply'. 1) First thing you do (≤4 words)? 2) Partial credit? y/n 3) 'Too specific' is a reason to reject a stated choice? y/n",
    "a": "Read the instruction line first ('all that apply', 'select two', 'select the sentence'): it decides the whole item; there may be one correct answer or several, and no partial credit. Judge each choice on its own against the passage: supported (stated or follows) = pick; says MORE than the passage, contradicts it, or is only topic-related = leave. 'Too specific' is not a flaw if the passage states it directly.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-11-30",
    "history": "Nov 18: picked only C of B+C on the ch. 17 item; said he had not read 'select all'. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "✘",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: first step said 'guess the kind of words' (key: read the instruction line); said too specific could be a reason to reject; no partial credit ok"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 29
+    }
+   ],
    "status": "active",
    "key": "1 read the instruction line · 2 n · 3 n"
   },
@@ -2667,31 +2772,47 @@
   {
    "id": "C083",
    "track": "Q",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) Weighted average: start at the ___ group's average (lower/higher)? 2) Add (gap x the share of the ___-average group)? 3) 60 mi at 30 mph, then 60 mi at 60 mph: average speed? 4) You weight speeds by what?",
    "a": "Start at the lower group's average and add (gap x the share of the HIGHER-average group); the average sits closer to the bigger group. Class of 20 at 80 and 10 at 90: 80 + (1/3)(10) = 83 1/3, not 85. Average speed = total distance / total time: the slow leg takes 2 of the 3 hours, so 30 + (1/3)(30) = 40; weighting by miles gives the trap answer 45. Weight by whatever the 'per' is (speed is per hour). Reverse use: classes at 70 and 85 combined 80: B is 10/15 = 2/3 of the students.",
    "key": "1 lower · 2 higher · 3 40 · 4 time",
    "created": "2026-11-23 (Lesson #26)",
-   "last_tested": "",
-   "next_due": "2026-11-24",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "✔",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: all four right; slipped on miles/gap mid-answer then self-corrected; 40 mph, weight by time"
+    }
+   ],
    "status": "active"
   },
   {
    "id": "C084",
    "track": "H",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) Which body declares war (Constitution)? 2) War Powers Resolution (1973): President notifies Congress within ___ hours of sending forces into action? 3) Forces come out after ___ days without authorization? 4) Extra days allowed to withdraw?",
    "a": "Article I gives Congress the power to declare war; the President is commander in chief. The 1973 War Powers Resolution (passed over Nixon's veto) requires notice to Congress within 48 hours and withdrawal after 60 days without a declaration or authorization, plus up to 30 more days to bring forces home (90 total). Presidents have generally treated the 60-day clock as unconstitutional or sidestepped it. Nov 23: he said 72 hours and 90 days.",
    "key": "1 Congress · 2 48 · 3 60 · 4 30",
    "created": "2026-11-23 (Lesson #26)",
-   "last_tested": "",
-   "next_due": "2026-11-24",
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "✔",
+     "lesson": 29,
+     "conf": "sure",
+     "note": "Nov 29: Congress, 48, 60, 30 all right (fixed the Nov 23 72/90)"
+    }
+   ],
    "status": "active"
   },
   {
@@ -2723,7 +2844,7 @@
   {
    "id": "V038",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "ponderous",
    "meaning": "heavy, slow and labored; dull from lack of lightness",
@@ -2731,10 +2852,25 @@
    "confusable": "weighty (approving), laborious, prolix",
    "example": "His ponderous prose buried the argument under qualifications.",
    "created": "2026-11-23 (Lesson #26)",
-   "last_tested": "",
-   "next_due": "2026-11-24",
-   "history": "",
-   "log": [],
+   "last_tested": "2026-11-29",
+   "next_due": "2026-12-03",
+   "history": "2026-11-29: Nov 29: cloze had several defensible fills (equivocal, prolix, turgid); Theo's pick reasonable. No credit either way; retest as a choose-from-options item, not an open cloze. 2026-11-29: Nov 29: retest ok as a choose-from-options item (ponderous, 'slow, laborious').",
+   "log": [
+    {
+     "date": "2026-11-29",
+     "result": "✘",
+     "lesson": 29,
+     "conf": "unsure",
+     "format": "cloze",
+     "note": "Nov 29: answered prevaricating/equivocal; meaning given was prevaricate's; cloze clue 'put to sleep' pointed to ponderous"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 29
+    }
+   ],
    "status": "active"
   },
   {
@@ -2859,6 +2995,70 @@
    "confusable": "profligate (wasteful, disapproving), magnanimous (generous in spirit)",
    "example": "A munificent donor paid for the lighthouse no ship would fund alone.",
    "created": "2026-11-27 (Lesson #28)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C089",
+   "track": "P",
+   "box": 1,
+   "warn": 0,
+   "q": "Hobbes. 1) Three causes of quarrel (1 word each)? 2) What makes everyone fear everyone (1 word)? 3) 'Covenants without the ___ are but words.' 4) The cure (2-3 words)?",
+   "a": "Hobbes: in the state of nature men are roughly equal (the weakest can kill the strongest by trickery or allies), so no one is safe. Three causes of quarrel: competition (gain), diffidence (safety: strike first from fear), glory (reputation: 'reputation of power is power'). 'War of all against all' is a known disposition to fight, like foul weather, not constant fighting. No industry, no arts, life 'solitary, poor, nasty, brutish, and short.' Covenants without the sword are but words: the cure is a sovereign (Leviathan) with a monopoly on force; fear of its punishment makes keeping promises safe. Links: prisoner's dilemma (E10), Weber's monopoly on force.",
+   "key": "1 competition, diffidence, glory · 2 equality · 3 sword · 4 a sovereign with a monopoly on force",
+   "created": "2026-11-29 (Lesson #29)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C090",
+   "track": "P",
+   "box": 1,
+   "warn": 0,
+   "q": "Small deal without a sovereign (food for patrol). 1) Hobbes: a covenant in the state of nature is void on what (2 words)? 2) Two conditions that let it hold (1-2 words each)? 3) Name for a costly act you cannot undo (2 words)?",
+   "a": "Hobbes: a covenant of mutual trust in the state of nature is void on reasonable suspicion of non-performance. A small, repeated, two-party deal can hold while the future stream of payments beats the gain from defecting (repeated game, E11), but it breaks when the stakes or temptation grow and it does not scale to a town. A credible commitment (Schelling) is a costly, irreversible act (the cowbell on the ankle); the one holding the chain becomes a mini-sovereign. Hobbes: commonwealth by acquisition = submission to the one you fear.",
+   "key": "1 reasonable suspicion · 2 small stakes, repeated · 3 credible commitment",
+   "created": "2026-11-29 (Lesson #29)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V043",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "propitiate",
+   "meaning": "win over a hostile or powerful party with a gift or concession",
+   "use": "propitiate X; propitiate the gods; formal",
+   "confusable": "placate, mollify, appease",
+   "example": "He propitiated his powerful neighbor with a month of free food.",
+   "created": "2026-11-29 (Lesson #29)",
+   "last_tested": "",
+   "next_due": "2026-11-30",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V044",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "recalcitrant",
+   "meaning": "stubbornly resisting authority or control",
+   "use": "adjective for people, regimes, witnesses",
+   "confusable": "obdurate, truculent, refractory",
+   "example": "The recalcitrant citizen would not obey even the sovereign.",
+   "created": "2026-11-29 (Lesson #29)",
    "last_tested": "",
    "next_due": "2026-11-30",
    "history": "",
