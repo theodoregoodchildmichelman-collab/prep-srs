@@ -2,7 +2,7 @@
  "meta": {
   "next_c": 91,
   "next_v": 45,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)"
  },
  "cards": [
@@ -14,8 +14,8 @@
    "box": 1,
    "warn": 0,
    "created": "2026-10-01 (Lesson #1)",
-   "last_tested": "2026-11-29",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "✘ Lesson #1; ✔ Lessons #2, #3. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -30,6 +30,13 @@
      "result": "retry ✘",
      "note": "missed twice — mini-lesson cue",
      "lesson": 29
+    },
+    {
+     "date": "2026-11-30",
+     "result": "½",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: arrow, converse trap, necessary right; contrapositive skipped a 3rd time"
     }
    ],
    "status": "active",
@@ -909,11 +916,11 @@
    "track": "GQ",
    "q": "1) Product of two consecutive integers: always / sometimes / never even? Reason (≤6 words)? 2) 7,482 divisible by 3? by 9? 3) Prime factorization of 84? 4) n² odd → n odd? y/n",
    "a": "Always even: one of the two is even, and even × anything is even. 7+4+8+2 = 21: divisible by 3 (21 ÷ 3), not by 9. 84 = 2² × 3 × 7 (84 → 12 × 7 → 4 × 3 × 7 → 2 × 2 × 3 × 7). Yes, n² odd → n odd, by the contrapositive: n even → n² even. Rules: even × anything = even; odd × odd = odd; odd + odd = even; test 3 and 9 by digit sum, 4 by the last two digits, 5 by a last digit of 0 or 5; 1 is not prime, 2 is the only even prime.",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-10-20 (Lesson #15)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "GQ1 check 3/3; ✔ with slips Lesson #16 (no digit-sum test; the exponent form of 84 not written, twice). Retest as the opening of GQ2 (Tue Nov 3). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -935,6 +942,13 @@
      "lesson": 28,
      "conf": "sure",
      "note": "reason again 'multiplied by 2'; key: one of the two is even; rest right"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: always even (pairs reasoning), 3 y / 9 n, 2^2*3*7, n^2 odd -> n odd (slip 'n+n odd')"
     }
    ],
    "status": "active",
@@ -990,10 +1004,10 @@
    "q": "1) Glaucon's three kinds of goods (one example each)? 2) Where he wants justice placed (1, 2 or 3)? 3) Socrates' reply in 3 words? 4) Strongest objection (2 words)?",
    "a": "Three kinds: (1) wanted for itself (joy); (2) wanted only for results (medicine); (3) both (health, knowledge). Glaucon wants justice in kind 3. Socrates: justice is the soul's health: reason rules, spirit (courage, honour) backs reason, appetite obeys; the unjust man is ruled by whichever desire shouts loudest (tyrannized from inside, unfree), so injustice is a disease even if never discovered. The ring protects against being caught, not against a diseased soul. Objection (his): a calm psychopath with no sense of justice looks like a counterexample, since the \"sick\" soul feels fine; Plato must stipulate what health is (the soul's structure, not its feelings).",
    "box": 1,
-   "warn": 0,
+   "warn": 2,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "seeded by the Lesson #16 check ✔; explain-back ½ (two parts of the soul, not three; \"even if no one finds out\" missing). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1029,6 +1043,13 @@
      "result": "retry ✘",
      "note": "missed twice — mini-lesson cue",
      "lesson": 27
+    },
+    {
+     "date": "2026-11-30",
+     "result": "✘",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: kinds listed w/o examples; said Glaucon places justice in kind 2 again; Socrates reply 'both' not soul-health; objection 'tripart soul' -> missed 3x, mini-lesson cue"
     }
    ],
    "status": "active",
@@ -1042,8 +1063,8 @@
    "box": 1,
    "warn": 2,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "seeded by WR1 (about 4.5 provisional: three theses in one essay, examples that cut the other way, a circling structure; the rewritten thesis was 60 words in three sentences with no qualification; target one sentence, ≤ 40 words, with an \"except when\"). **Nov 2 (cold, unrated): ✘** answered \"taking a position\" (that is a 4); the qualified one-sentence thesis, the named examples and the answered counterargument were not given. WR2 (Wed Nov 4) is the repair. 2026-11-04: Nov 4 WR2: thesis took two positions (mouthpiece vs own judgment), ~45 words; except-when supported the main claim. Repeat WR2 once more. 2026-11-06: 2026-11-06 essay (handwritten, untimed): thesis ~95 words, third time too long; model in C065 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1065,6 +1086,13 @@
      "lesson": 28,
      "conf": "sure",
      "note": "skipped, no answer"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "½",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: 6 qualities ok, thesis shape ok, 'at most 4' ok; a 4 described as 'unqualified, no counterarguments' (key: clear position, generic examples)"
     }
    ],
    "status": "active",
@@ -1269,13 +1297,20 @@
    "use": "\"A does not preclude B\" = B can still happen. Takes an event or possibility as its object (preclude a settlement), not an existing thing.",
    "confusable": "prevent, obviate (removes the NEED for a step), vitiate (spoils something that exists)",
    "example": "A missed opening session precludes being serious, because attending is necessary.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-10 (Lesson #7)",
-   "last_tested": "2026-10-20",
-   "next_due": "2026-10-23",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-10",
    "history": "✔ produce Lesson #8; loose in Lesson #13; ✘ Lesson #14 GV1 (picked *preclude* for *vitiate*); ✔ cloze Lesson #15 (Box 2).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1337,13 +1372,20 @@
    "use": "takes a need or step as its object (\"X obviates the need for Y\").",
    "confusable": "obliterate, avoid, preclude",
    "example": "A rule for finding the real opposite of a claim obviates the need to guess which statements \"feel\" opposite.",
-   "box": 3,
+   "box": 4,
    "warn": 0,
    "created": "2026-10-12 (Lesson #9)",
-   "last_tested": "2026-10-20",
-   "next_due": "2026-10-27",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-25",
    "history": "✔ Lessons #9, #11, #13; ✔ cloze Lesson #15 (Box 3).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1413,13 +1455,20 @@
    "use": "describes a disposition or stance, not a single act.",
    "confusable": "belligerent (actually hostile or at war), pugnacious",
    "example": "A bellicose leader gives speeches about war; a belligerent state has already crossed the border.",
-   "box": 3,
+   "box": 4,
    "warn": 0,
    "created": "2026-10-14 (Lesson #10)",
-   "last_tested": "2026-10-19",
-   "next_due": "2026-10-26",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-25",
    "history": "½ Lessons #10, #12 (reversed); ✔3 cloze Lesson #13; ✔ define + contrast Lesson #14.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1456,13 +1505,20 @@
    "use": "carries a sense of too much, not just \"many\".",
    "confusable": "abundance, glut",
    "example": "At $5 sellers offer 80 sacks and buyers want only 40: a plethora of coffee at that price.",
-   "box": 3,
+   "box": 4,
    "warn": 0,
    "created": "2026-10-14 (Lesson #11)",
-   "last_tested": "2026-10-19",
-   "next_due": "2026-10-26",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-25",
    "history": "✔ Lesson #11; ✔3 discriminate Lesson #13; ✔ GRE one-blank Lesson #14.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1473,13 +1529,21 @@
    "use": "takes an event as its object; the adjective (hasty) and noun (a chemical solid) are different words.",
    "confusable": "cause, hasten",
    "example": "The frost precipitated a sharp rise in coffee prices.",
-   "box": 2,
+   "box": 1,
    "warn": 0,
    "created": "2026-10-14 (Lesson #11)",
-   "last_tested": "2026-10-19",
-   "next_due": "2026-10-22",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "✔ Lessons #11, #13; ✔ produce Lesson #14.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "½",
+     "lesson": 30,
+     "format": "produce",
+     "note": "precipitate: defined as 'creates preconditions'; key = trigger suddenly/sooner"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1490,13 +1554,20 @@
    "use": "says the thing is not real; *specious* says it LOOKS convincing but is wrong.",
    "confusable": "specious, fallacious, sporadic (occasional)",
    "example": "Comparing a ratio with a raw count gives a spurious comparison.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-15 (Lesson #12)",
-   "last_tested": "2026-11-01",
-   "next_due": "2026-11-04",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-10",
    "history": "used correctly in Lesson #12; Lesson #14 GV1 item 7: picked ✔ but mixed it with *specious*. **✔ discriminate in Lesson #17** (\"a spurious correlation\" vs. \"a specious argument\"; the batch rated 3; definitions not given). Box 2. Nov 2: *spurious* was a distractor in GV2 item 3 (he said it for blank (i) by mistake; it was not one of the choices).",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1524,13 +1595,20 @@
    "use": "of arguments, contracts, results; a single flaw can vitiate the whole.",
    "confusable": "preclude (rules out in advance), obviate (removes the need), invalidate",
    "example": "A single forged signature can vitiate an otherwise valid contract; a late filing vitiates the whole application.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-19 (Lesson #14)",
-   "last_tested": "2026-10-20",
-   "next_due": "2026-10-23",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-10",
    "history": "used in the Lesson #14 explain-back; missed in GV1 item 3, explained afterwards; ✔ cloze and explain-back Lesson #15.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1541,13 +1619,20 @@
    "use": "\"a tacit assumption\" is one the author never states; do not say \"tacitly implied\" or \"tacitly understood\" (redundant).",
    "confusable": "implicit (close), taciturn (a person who says little)",
    "example": "The treaty never states the obligation outright, but it is tacit in every clause.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-19 (Lesson #14)",
-   "last_tested": "2026-10-21",
-   "next_due": "2026-10-26",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-10",
    "history": "✔ GV1 item 2; \"tacitly implied\" redundant (Lesson #14); ½ produce Lesson #15; ✔ produce Lesson #16.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1575,13 +1660,20 @@
    "use": "takes a problem or a pain as its object; not \"placate\" (to calm a person).",
    "confusable": "placate, mollify, alleviate, mitigate",
    "example": "A gas-tax holiday palliates the pain at the pump, but it does not add a barrel of oil.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-20 (Lesson #15)",
-   "last_tested": "2026-10-21",
-   "next_due": "2026-10-26",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-10",
    "history": "used correctly in the Lesson #15 explain-back; ✔ discriminate Lesson #16.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1721,8 +1813,8 @@
    "q": "Grain sells 100 sacks at 10; a ceiling of 6 → supply 60, demand 140. 1) The 80-sack gap is a? 2) Lost trades (number)? 3) New buyers (number)? 4) Deadweight loss = (a) the lost trades (b) the shortage (c) the gains lost on the lost trades?",
    "a": "The 80-sack gap is a shortage (a paucity at the capped price): 140 wanted minus 60 supplied. It splits into 40 sacks that used to trade (100 to 60, the lost trades) plus 40 from new buyers the low price pulled in. Deadweight loss is the surplus (gains, in coins) from the lost trades: farmer and buyer would both have gained and no longer trade. A ceiling below equilibrium makes a shortage; a floor above it makes a surplus (a plethora).",
    "created": "2026-11-03 (Lesson #19)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1744,6 +1836,13 @@
      "lesson": 28,
      "conf": "sure",
      "note": "said 8 lost trades, 8 new buyers (key 40, 40); shortage and DWL = c right"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "✘",
+     "lesson": 30,
+     "conf": "unsure",
+     "note": "Nov 30: 'market inefficiency', 8 lost trades, 9c/9d skipped; asked for a refresher mini-lesson on price ceilings"
     }
    ],
    "status": "active",
@@ -2038,8 +2137,8 @@
    "q": "Prompt: put X AHEAD OF Y. 1) 'If they always did it, no one would be served' attacks which reading (1 word)? 2) Better move (≤6 words)? 3) Example test (≤8 words)?",
    "a": "It refutes an extreme reading ('always') nobody asked about; the prompt only says 'ahead of' when they conflict. Answer the claim as stated, in its moderate form, and take a position on WHEN. Test every example: does it support the point you use it for? (Soviet utopia/Holodomor shows ideology plus dictatorship, not future-focus as such; global warming is a case for government action, so the 'except when' needs one line on why it does not swallow the rule.) Also keep the essay consistent: if future-focus is 'incompatible with democracy', do not later propose persuading citizens to act for their grandchildren.",
    "created": "2026-11-06 (Lesson #21)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2060,6 +2159,13 @@
      "result": "retry ✘",
      "note": "missed twice — mini-lesson cue",
      "lesson": 27
+    },
+    {
+     "date": "2026-11-30",
+     "result": "½",
+     "lesson": 30,
+     "conf": "unsure",
+     "note": "Nov 30: 10a 'always' right; 10b and 10c off (said shaky); key: take a position on WHEN; does the example support the point"
     }
    ],
    "status": "active",
@@ -2488,13 +2594,13 @@
   {
    "id": "C076",
    "track": "E",
-   "box": 1,
-   "warn": 1,
+   "box": 2,
+   "warn": 0,
    "q": "1) The two loop types? 2) Ring test: count ___ arrows; even = ?, odd = ? 3) A delay in a balancing loop causes (≤3 words)? 4) Bank run / thermostat: which type each?",
    "a": "Reinforcing (R): a change feeds itself and runs away (bank run, compound interest). Balancing (B): a change triggers a response that pushes back toward a goal (thermostat, price). Test: trace the ring and count 'more -> less' (opposite) arrows: even (incl. zero) = reinforcing, odd = balancing. A delay in a balancing loop makes the response arrive late, so it overshoots and swings (boom and bust: housing built on today's rents, the shower tap, the Fed's lagged rate hikes). Dampen it by shortening the delay or showing the pipeline. Link: loops act on the flows into a stock (E6); in a loop A causes B and B causes A (L9).",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2509,6 +2615,13 @@
      "result": "retry ✔",
      "note": "retry correct",
      "lesson": 27
+    },
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: all four parts right; ring test: even=reinforcing odd=balancing, did not name 'more->less' arrows; delay = big swings. Says ring test unnecessary"
     }
    ],
    "status": "active",
@@ -2522,8 +2635,8 @@
    "q": "1) −3² = ? (−3)² = ? 2) 2⁻¹ = ? 3) √75 = ? √48 = ? 4) 16^(1/2) = ? 5) Does a negative exponent make a number negative? y/n",
    "a": "Multiply: add exponents (2^3*2^2 = five 2s = 2^5). Divide: subtract. Zero: a^0 = 1 (2^3/2^3). Negative: flip to the bottom, 2^-3 = 1/2^3; it NEVER makes the number negative. Power of a power: multiply exponents. (a) -3^2 = -(3^2) = -9 (the minus is x -1 outside); (-3)^2 = 9. (b) 2^-1 = 1/2. (c) Pairs picture: a root lets one of each PAIR of identical factors out front: 75 = 5*5*3 -> 5*sqrt(3); 48 = 4*4*3 -> 4*sqrt(3). Take the ROOT of the perfect square (sqrt16 = 4, not 16; sqrt25 = 5). (d) 16^(1/2) = sqrt16 = 4. Write every line on paper.",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2532,6 +2645,13 @@
      "lesson": 28,
      "conf": "sure",
      "note": "√75 said 5√5, √48 left as 2√12, 16^(1/2)=8 (halved); signs and 2^-1 right"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "½",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: signs, 2^-1, sqrt48=4sqrt3, 16^(1/2)=4 right; sqrt75 said 5sqrt15 (key 5sqrt3)"
     }
    ],
    "status": "active",
@@ -2673,8 +2793,8 @@
    "q": "Author reports 'X shows Y', says 'this claim is mistaken', gives a premise, then a 'so' sentence. 1) Main conclusion? 2) The 'so' sentence is usually the (1 word)? 3) Test (≤8 words)? 4) Two scope words to check?",
    "a": "The main conclusion is the negation of the reported view (X does not show Y): the author's own verdict. Test: which sentence are all the others reasons for? The 'so' sentence is usually the intermediate step (premise -> so-sentence -> verdict). Write the conclusion in your own words BEFORE reading the choices, then check scope words (alone, always, never): a choice can be too strong (a main-point choice that denies any evidence could ever show Y) or the intermediate step may be a near-twin.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "Nov 18: picked the intermediate sentence (D) over the verdict (B) on the rent-cap item; pushed back on scope ('alone'); item wording of B and D was too close, no pattern credit. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2683,6 +2803,13 @@
      "lesson": 28,
      "conf": "sure",
      "note": "called the so-sentence the main conclusion (confident); test right; scope words not known"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "✘",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: said main conclusion comes after 'so' (3rd confident miss) while also calling the so-sentence the supporting conclusion; test ok; scope words always/never (unsure) -> mini-lesson in next L core"
     }
    ],
    "status": "active",
@@ -2691,13 +2818,13 @@
   {
    "id": "C082",
    "track": "GV",
-   "box": 1,
-   "warn": 1,
+   "box": 2,
+   "warn": 0,
    "q": "GRE 'select ALL that apply'. 1) First thing you do (≤4 words)? 2) Partial credit? y/n 3) 'Too specific' is a reason to reject a stated choice? y/n",
    "a": "Read the instruction line first ('all that apply', 'select two', 'select the sentence'): it decides the whole item; there may be one correct answer or several, and no partial credit. Judge each choice on its own against the passage: supported (stated or follows) = pick; says MORE than the passage, contradicts it, or is only topic-related = leave. 'Too specific' is not a flaw if the passage states it directly.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "2026-11-29",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "Nov 18: picked only C of B+C on the ch. 17 item; said he had not read 'select all'. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2712,6 +2839,13 @@
      "result": "retry ✔",
      "note": "retry correct",
      "lesson": 29
+    },
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "conf": "sure",
+     "note": "Nov 30: 'read the first part' (instruction line), no partial credit, too specific not a reason to reject (hedged 'not always')"
     }
    ],
    "status": "active",
@@ -2906,7 +3040,7 @@
   {
    "id": "V039",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "prevaricate",
    "meaning": "to speak evasively to dodge the truth, without quite lying",
@@ -2914,16 +3048,23 @@
    "confusable": "equivocate (ambiguous wording, close), lie (flat falsehood)",
    "example": "Asked how the 200 were chosen, the mayor prevaricated.",
    "created": "2026-11-27 (Lesson #27)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
    "id": "V040",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "pedantic",
    "meaning": "fussy about minor details or rules, often to show off precision",
@@ -2931,10 +3072,17 @@
    "confusable": "meticulous (approving, the detail matters), punctilious (careful about etiquette)",
    "example": "Calling the market objection pedantic was wrong: the bias changes the answer.",
    "created": "2026-11-27 (Lesson #27)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -2970,7 +3118,7 @@
   {
    "id": "V041",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "profligate",
    "meaning": "recklessly wasteful, esp. with money or resources",
@@ -2978,10 +3126,17 @@
    "confusable": "parsimonious (opposite), prodigal (similar), munificent (generous, approving)",
    "example": "Herders on an open commons are profligate with grass no one owns.",
    "created": "2026-11-27 (Lesson #28)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -2995,10 +3150,18 @@
    "confusable": "profligate (wasteful, disapproving), magnanimous (generous in spirit)",
    "example": "A munificent donor paid for the lighthouse no ship would fund alone.",
    "created": "2026-11-27 (Lesson #28)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-01",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✘",
+     "lesson": 30,
+     "format": "produce",
+     "note": "munificent skipped in Word review Nov 30"
+    }
+   ],
    "status": "active"
   },
   {
@@ -3034,7 +3197,7 @@
   {
    "id": "V043",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "propitiate",
    "meaning": "win over a hostile or powerful party with a gift or concession",
@@ -3042,16 +3205,23 @@
    "confusable": "placate, mollify, appease",
    "example": "He propitiated his powerful neighbor with a month of free food.",
    "created": "2026-11-29 (Lesson #29)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
    "id": "V044",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "recalcitrant",
    "meaning": "stubbornly resisting authority or control",
@@ -3059,10 +3229,17 @@
    "confusable": "obdurate, truculent, refractory",
    "example": "The recalcitrant citizen would not obey even the sovereign.",
    "created": "2026-11-29 (Lesson #29)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-11-30",
+   "next_due": "2026-12-04",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-11-30",
+     "result": "✔",
+     "lesson": 30,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   }
  ]
