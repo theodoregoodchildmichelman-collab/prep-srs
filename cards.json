@@ -1,8 +1,8 @@
 {
  "meta": {
-  "next_c": 91,
-  "next_v": 45,
-  "updated": "2026-11-30",
+  "next_c": 93,
+  "next_v": 47,
+  "updated": "2026-12-01",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)"
  },
  "cards": [
@@ -1004,10 +1004,10 @@
    "q": "1) Glaucon's three kinds of goods (one example each)? 2) Where he wants justice placed (1, 2 or 3)? 3) Socrates' reply in 3 words? 4) Strongest objection (2 words)?",
    "a": "Three kinds: (1) wanted for itself (joy); (2) wanted only for results (medicine); (3) both (health, knowledge). Glaucon wants justice in kind 3. Socrates: justice is the soul's health: reason rules, spirit (courage, honour) backs reason, appetite obeys; the unjust man is ruled by whichever desire shouts loudest (tyrannized from inside, unfree), so injustice is a disease even if never discovered. The ring protects against being caught, not against a diseased soul. Objection (his): a calm psychopath with no sense of justice looks like a counterexample, since the \"sick\" soul feels fine; Plato must stipulate what health is (the soul's structure, not its feelings).",
    "box": 1,
-   "warn": 2,
+   "warn": 1,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-02",
    "history": "seeded by the Lesson #16 check ✔; explain-back ½ (two parts of the soul, not three; \"even if no one finds out\" missing). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1050,6 +1050,19 @@
      "lesson": 30,
      "conf": "sure",
      "note": "Nov 30: kinds listed w/o examples; said Glaucon places justice in kind 2 again; Socrates reply 'both' not soul-health; objection 'tripart soul' -> missed 3x, mini-lesson cue"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✘",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: kinds listed w/o examples; swapped Glaucon/Socrates (said Glaucon wants kind 2, Socrates kind 3); objection 'tripart soul' again. 4th miss."
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
     }
    ],
    "status": "active",
@@ -1063,8 +1076,8 @@
    "box": 1,
    "warn": 2,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-02",
    "history": "seeded by WR1 (about 4.5 provisional: three theses in one essay, examples that cut the other way, a circling structure; the rewritten thesis was 60 words in three sentences with no qualification; target one sentence, ≤ 40 words, with an \"except when\"). **Nov 2 (cold, unrated): ✘** answered \"taking a position\" (that is a 4); the qualified one-sentence thesis, the named examples and the answered counterargument were not given. WR2 (Wed Nov 4) is the repair. 2026-11-04: Nov 4 WR2: thesis took two positions (mouthpiece vs own judgment), ~45 words; except-when supported the main claim. Repeat WR2 once more. 2026-11-06: 2026-11-06 essay (handwritten, untimed): thesis ~95 words, third time too long; model in C065 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1093,6 +1106,19 @@
      "lesson": 30,
      "conf": "sure",
      "note": "Nov 30: 6 qualities ok, thesis shape ok, 'at most 4' ok; a 4 described as 'unqualified, no counterarguments' (key: clear position, generic examples)"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "½",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: 4 described as unqualified/no counterargument (key clear position, generic examples); thesis blank 2 filled with an example not a limit; 6 qualities ok; at most 4 ok"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 31
     }
    ],
    "status": "active",
@@ -1272,11 +1298,11 @@
    "use": "stronger than \"false\": it says the argument LOOKS right. Used of arguments, reasoning, claims.",
    "confusable": "spurious (not genuine; a fake or false link), fallacious",
    "example": "\"Attended, so serious\" (affirming the consequent) is a specious argument.",
-   "box": 3,
+   "box": 4,
    "warn": 0,
    "created": "2026-10-10 (Lesson #7)",
-   "last_tested": "2026-11-04",
-   "next_due": "2026-11-11",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-28",
    "history": "✔ Lessons #7, #8 (define + contrast); ✔ cloze in Lesson #14. Nov 1: used correctly in the V012 discriminate pair (\"a specious argument that sounds airtight\"), not a scheduled test.",
    "log": [
     {
@@ -1285,6 +1311,12 @@
      "lesson": 20,
      "format": "contrast",
      "note": "Nov 4: specious right; spurious given as 'clearly false' (loose: not genuine)"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -1529,11 +1561,11 @@
    "use": "takes an event as its object; the adjective (hasty) and noun (a chemical solid) are different words.",
    "confusable": "cause, hasten",
    "example": "The frost precipitated a sharp rise in coffee prices.",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-10-14 (Lesson #11)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "✔ Lessons #11, #13; ✔ produce Lesson #14.",
    "log": [
     {
@@ -1542,6 +1574,12 @@
      "lesson": 30,
      "format": "produce",
      "note": "precipitate: defined as 'creates preconditions'; key = trigger suddenly/sooner"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -1581,10 +1619,23 @@
    "box": 2,
    "warn": 0,
    "created": "2026-10-15 (Lesson #12)",
-   "last_tested": "2026-11-02",
-   "next_due": "2026-11-05",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "used correctly in the Lesson #12 explain-back (rated 3). **✔ GRE one-blank in Lesson #18** (\"the backlog grew to ___ proportions\": (b) *prodigious* over *prodigal* and *tenuous*; no rating, meaning not given). Box 2.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-01",
+     "result": "✘",
+     "lesson": 31,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
+    }
+   ],
    "status": "active"
   },
   {
@@ -1643,13 +1694,20 @@
    "use": "of needs, demands, circumstances (\"exigent circumstances\"); stronger than \"urgent\" in formal use.",
    "confusable": "exacting (very demanding), urgent, ineluctable (unavoidable)",
    "example": "Gasoline is an exigent need for a commuter, which is why demand for it is inelastic.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-20 (Lesson #15)",
-   "last_tested": "2026-11-01",
-   "next_due": "2026-11-04",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "used correctly in the Lesson #15 explain-back; ½ Lesson #16 (define + contrast: added \"unavoidable\"). **✔ cloze in Lesson #17** (\"the evacuation was an ___ need\" → *exigent*, with *exacting* as the distractor). Box 2.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1684,13 +1742,20 @@
    "use": "of people or acts of betrayal (the noun is *perfidy*), not of something merely unreliable; formal and strong.",
    "confusable": "perfunctory (done without care), pernicious (harmful), treacherous",
    "example": "With the ring of Gyges, the shepherd is perfidious: he seduces the queen and murders the king, because no one can see him.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-01",
-   "next_due": "2026-11-04",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "used correctly in the Lesson #16 explain-back. **✔ discriminate in Lesson #17** (\"the perfidious ally sold the plans\"; \"a perfunctory glance\"); meanings not given, so counted on usage. Box 2.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -1701,11 +1766,11 @@
    "use": "praise for judgment (a sagacious adviser); the noun is *sagacity*; a touch more practical than \"wise\".",
    "confusable": "salacious (lewd), sapient (wise, more intellectual), sage",
    "example": "Plato presents Socrates as the sagacious figure who sees that the man ruled by his appetites is not free.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-21 (Lesson #16)",
-   "last_tested": "2026-11-03",
-   "next_due": "2026-11-06",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "used correctly in the Lesson #16 explain-back (a playful tone; fine). Test as define + contrast vs. *salacious*.",
    "log": [
     {
@@ -1715,6 +1780,12 @@
      "conf": "sure",
      "format": "define-contrast",
      "note": "wise ok; salacious = lewd, not just interesting (dirty-secret feel is near)"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -1730,10 +1801,23 @@
    "box": 2,
    "warn": 0,
    "created": "2026-11-01 (Lesson #17)",
-   "last_tested": "2026-11-02",
-   "next_due": "2026-11-05",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "used correctly in the Lesson #17 explain-back as *ostensibly*. **✔ cloze in Lesson #18** (\"the ___ reason for the closure was safety…\" → *ostensible*, over *ostentatious*) and ✔ again as blank (i) of GV2 item 2. Box 2.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-01",
+     "result": "✘",
+     "lesson": 31,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
+    }
+   ],
    "status": "active"
   },
   {
@@ -1747,10 +1831,23 @@
    "box": 2,
    "warn": 0,
    "created": "2026-11-01 (Lesson #17)",
-   "last_tested": "2026-11-02",
-   "next_due": "2026-11-05",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "used correctly in the Lesson #17 explain-back (\"trenchant insights\"). **✔ define + contrast in Lesson #18** (\"incisive deep insight\"; *strident* = \"persistently, energetically grating\") and ✔ as blank (ii) of GV2 item 3. Box 2.",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-01",
+     "result": "✘",
+     "lesson": 31,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
+    }
+   ],
    "status": "active"
   },
   {
@@ -1761,11 +1858,11 @@
    "use": "a verb; the adjective *equivocal* means ambiguous or noncommittal; not \"equivocal\" for \"equal\".",
    "confusable": "prevaricate (dodge the truth), vacillate (swing between positions), unequivocal (the opposite: clear)",
    "example": "Asked \"will you raise taxes?\", a politician who answers \"I'll protect the middle class\" is equivocating.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-11-02 (Lesson #18)",
-   "last_tested": "2026-11-03",
-   "next_due": "2026-11-06",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "✔ in GV2 item 1 (blank (i): the candidate chose to *equivocate*; right on first read). Not used in the explain-back (he used none of the day's words). Test as produce or discriminate vs. *prevaricate*.",
    "log": [
     {
@@ -1775,6 +1872,12 @@
      "conf": "sure",
      "format": "define-contrast",
      "note": "meaning right; prevaricate = dodge or stretch the truth, not hesitation"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -1787,11 +1890,11 @@
    "use": "of remarks, ideas, arguments (a fatuous bridge restates the premise); the noun is *fatuity*.",
    "confusable": "facetious (joking), futile (useless), vacuous",
    "example": "A \"bridge\" that just restates the premise (\"strong bridges are strong\") is fatuous.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-11-02 (Lesson #18)",
-   "last_tested": "2026-11-03",
-   "next_due": "2026-11-06",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "✔ in GV2 item 3 blank (i) after correction (first said *spurious*, which was not a choice); his question \"how can something fatuous contain something trenchant?\" was answered (the critics' verdict; \"although… even they conceded\"). Test as define + contrast vs. *facetious*.",
    "log": [
     {
@@ -1801,6 +1904,12 @@
      "conf": "sure",
      "format": "define-contrast",
      "note": "smug silliness right; facetious = flippantly joking at the wrong time"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -1886,7 +1995,7 @@
   {
    "id": "V024",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "onerous",
    "meaning": "burdensome; of a duty, tax or obligation",
@@ -1894,8 +2003,8 @@
    "confusable": "onus (a burden, a noun), onorous is not a word",
    "example": "A price ceiling can be onerous to farmers who are forced to sell below cost.",
    "created": "2026-11-03 (Lesson #19)",
-   "last_tested": "2026-11-04",
-   "next_due": "2026-11-09",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "",
    "log": [
     {
@@ -1904,6 +2013,12 @@
      "lesson": 20,
      "format": "cloze",
      "note": "Nov 4: cloze right; meaning of onerous not given"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -1911,7 +2026,7 @@
   {
    "id": "V025",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "pernicious",
    "meaning": "gradually and subtly harmful; destructive in a hidden or slow way",
@@ -1919,8 +2034,8 @@
    "confusable": "perilous (dangerous right now), pervicacious (stubborn)",
    "example": "A tax that looks small but quietly wrecks trade is pernicious.",
    "created": "2026-11-03 (Lesson #19)",
-   "last_tested": "2026-11-04",
-   "next_due": "2026-11-09",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "",
    "log": [
     {
@@ -1929,6 +2044,12 @@
      "lesson": 20,
      "format": "contrast",
      "note": "Nov 4: slow/hidden harm vs perilous (immediate danger) right"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -2055,8 +2176,8 @@
    "confusable": "probe (to investigate); propriety (conforming to social norms)",
    "example": "A ruler of probity steers for the common good, not for his own cabin.",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-06",
-   "next_due": "2026-11-09",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "",
    "log": [
     {
@@ -2065,6 +2186,18 @@
      "lesson": 21,
      "format": "cloze",
      "note": "usage right; meaning not given"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "½",
+     "lesson": 31,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
     }
    ],
    "status": "active"
@@ -2072,7 +2205,7 @@
   {
    "id": "V027",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "temerity",
    "meaning": "reckless boldness; nerve to do something unwise",
@@ -2080,8 +2213,8 @@
    "confusable": "timidity (its opposite); audacity (bold, can be admired)",
    "example": "Athens' temerity in the Sicilian expedition cost it a fleet.",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-06",
-   "next_due": "2026-11-09",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-11",
    "history": "",
    "log": [
     {
@@ -2090,6 +2223,12 @@
      "lesson": 21,
      "format": "cloze",
      "note": "usage right ('full with' slip); meaning not given"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -2483,8 +2622,8 @@
    "q": "US treaties. 1) Who negotiates? 2) Who ratifies, by what vote? 3) What avoids that vote (2 kinds)? 4) Is that an 'executive order'? y/n",
    "a": "The President negotiates (and signs); the Senate alone ratifies, by two-thirds of senators present (the House has no role). To avoid that vote: executive agreements (made on presidential authority) or congressional-executive agreements (simple majority of both houses; NAFTA/USMCA). An executive order is a directive to the executive branch itself, not an international agreement. Nov 16: he said 'Congress' and 'executive orders'.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-02",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2499,6 +2638,19 @@
      "result": "retry ✘",
      "note": "missed twice — mini-lesson cue",
      "lesson": 27
+    },
+    {
+     "date": "2026-12-01",
+     "result": "½",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: said Congress ratifies (key Senate 2/3); exec agreement garbled but congressional-executive ok; neither is an exec order right"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 31
     }
    ],
    "status": "active",
@@ -2507,13 +2659,13 @@
   {
    "id": "C075",
    "track": "GV",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) Two reversing signals + one hidden one? 2) Two continuing signals? 3) 'Not merely critical but ___': the blank is (a) weaker (b) stronger? 4) 'Although usually ___ in public, her speech was blunt': circumspect / bellicose / garrulous?",
    "a": "Reversers: although, but, yet, despite, while, rather than; hidden: 'far from being ___', 'contrary to expectation'. Continuers: because, thus, moreover, indeed, 'not merely X but even Y' (the blank is a stronger version of X: not merely critical but derisive). Answer: circumspect (the opposite of blunt); bellicose is the trap if you ignore 'although'. Nov 16: GV4 4 of 5 answers; he used his own-word prediction (steps 2-3) successfully and skipped blank (i) of the reviewer item.",
    "created": "2026-11-16 (Lesson #23)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2528,6 +2680,13 @@
      "result": "retry ✘",
      "note": "missed twice — mini-lesson cue",
      "lesson": 27
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: all four parts right (yet, conversely, far from; so, in the same way; stronger; circumspect)"
     }
    ],
    "status": "active",
@@ -2631,12 +2790,12 @@
    "id": "C077",
    "track": "GQ",
    "box": 1,
-   "warn": 2,
+   "warn": 1,
    "q": "1) −3² = ? (−3)² = ? 2) 2⁻¹ = ? 3) √75 = ? √48 = ? 4) 16^(1/2) = ? 5) Does a negative exponent make a number negative? y/n",
    "a": "Multiply: add exponents (2^3*2^2 = five 2s = 2^5). Divide: subtract. Zero: a^0 = 1 (2^3/2^3). Negative: flip to the bottom, 2^-3 = 1/2^3; it NEVER makes the number negative. Power of a power: multiply exponents. (a) -3^2 = -(3^2) = -9 (the minus is x -1 outside); (-3)^2 = 9. (b) 2^-1 = 1/2. (c) Pairs picture: a root lets one of each PAIR of identical factors out front: 75 = 5*5*3 -> 5*sqrt(3); 48 = 4*4*3 -> 4*sqrt(3). Take the ROOT of the perfect square (sqrt16 = 4, not 16; sqrt25 = 5). (d) 16^(1/2) = sqrt16 = 4. Write every line on paper.",
    "created": "2026-11-17 (Lesson #24)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-02",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2652,6 +2811,19 @@
      "lesson": 30,
      "conf": "sure",
      "note": "Nov 30: signs, 2^-1, sqrt48=4sqrt3, 16^(1/2)=4 right; sqrt75 said 5sqrt15 (key 5sqrt3)"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "½",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: sqrt75 said 5sqrt5 (key 5sqrt3), 3rd wrong form; signs, 2^-1, sqrt48, 16^(1/2), neg-exp-not-neg right"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
     }
    ],
    "status": "active",
@@ -2742,13 +2914,13 @@
   {
    "id": "C079",
    "track": "P",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Machiavelli, ch. 17. 1) The claim with its hedge (≤12 words)? 2) Why love fails (≤6 words)? 3) What the feared ruler must avoid (1 word), and the two things he must not touch?",
    "a": "Both love and fear if possible; since they are hard to combine, it is much safer to be feared than loved IF one of the two has to be lacking (dropping the hedge misstates him). Reason: love is a link of obligation that men break whenever it pays them (self-interest, not passion); fear is a dread of punishment that never fails (it changes the payoff). Limit: avoid HATRED: the feared ruler must keep his hands off his subjects' property and women (men forget a father's death sooner than a lost inheritance).",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "Nov 18: pretest, check and explain-back all good; reason first given as irrationality of love, corrected to calculation/advantage. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2757,6 +2929,19 @@
      "lesson": 28,
      "conf": "sure",
      "note": "hedge, reason, property/women right; 'hatred' not named"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "½",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: hedge, hatred, property+women right; why love fails said 'winds of passion' (key obligation broken when it pays, self-interest)"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
     }
    ],
    "status": "active",
@@ -2765,13 +2950,13 @@
   {
    "id": "C080",
    "track": "WR",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Thesis 'defy popularity for the people'; counter: Stalin and Mao. 1) The limit must be (a) a restatement of 'for the people' (b) a test the dictators could not pass? 2) Example limit (≤8 words)? 3) Form: sentences, max words?",
    "a": "The limit must be a TEST the dictators could not pass, not a restatement of 'for the people': e.g. 'except when the decision cannot later face democratic scrutiny' (answerable afterwards to voters, courts, press). Form: ONE sentence, 40 words or fewer: claim, because reason, except when limit. Model (26 words): 'Leaders may rightly choose effectiveness over popularity, because support is only a means to carrying out policy, except when the decision cannot later face democratic scrutiny.' Count the words.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "Nov 18: limit as a test came on the 2nd try (first try 'only for the sake of the people' = the dictator's own phrase); still two sentences, ~52 words, no count. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2780,6 +2965,13 @@
      "lesson": 28,
      "conf": "sure",
      "note": "b and retrospective-consent limit right; form (1 sentence, 40 words) not given"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: test not restatement, retrospective acceptance limit, 1 sentence 40 words all right"
     }
    ],
    "status": "active",
@@ -2789,12 +2981,12 @@
    "id": "C081",
    "track": "L",
    "box": 1,
-   "warn": 2,
+   "warn": 1,
    "q": "Author reports 'X shows Y', says 'this claim is mistaken', gives a premise, then a 'so' sentence. 1) Main conclusion? 2) The 'so' sentence is usually the (1 word)? 3) Test (≤8 words)? 4) Two scope words to check?",
    "a": "The main conclusion is the negation of the reported view (X does not show Y): the author's own verdict. Test: which sentence are all the others reasons for? The 'so' sentence is usually the intermediate step (premise -> so-sentence -> verdict). Write the conclusion in your own words BEFORE reading the choices, then check scope words (alone, always, never): a choice can be too strong (a main-point choice that denies any evidence could ever show Y) or the intermediate step may be a near-twin.",
    "created": "2026-11-18 (Lesson #25)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-02",
    "history": "Nov 18: picked the intermediate sentence (D) over the verdict (B) on the rent-cap item; pushed back on scope ('alone'); item wording of B and D was too close, no pattern credit. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2810,6 +3002,19 @@
      "lesson": 30,
      "conf": "sure",
      "note": "Nov 30: said main conclusion comes after 'so' (3rd confident miss) while also calling the so-sentence the supporting conclusion; test ok; scope words always/never (unsure) -> mini-lesson in next L core"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✘",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: main conclusion = 'after so'; so-sentence called conclusion (4th confident miss); test question right; scope words always ok, 'sometimes' not"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
     }
    ],
    "status": "active",
@@ -3016,25 +3221,53 @@
    "a": "A sample argument has two weak points: how the sample was picked (self-selected or convenience samples are biased: market-goers skew toward park-lovers) and then its size. Bias beats size: a biased 20,000 is worse than a random 200 (Literary Digest 1936). An analogy argument fails on a difference that bears on the property: not 'the cities are similar' but 'similar in the respect that produced the effect' (the London charge worked because of transit alternatives). Random measurement error hits any sample equally, so it does not attack the gap.",
    "key": "1 how picked (representative?), then size · 2 bias beats size · 3 similar in the respect that caused the effect",
    "created": "2026-11-27 (Lesson #27)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-02",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-01",
+     "result": "½",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: two weak points in order and bias>size right; analogy gap said 'are they comparable' (key: similar in the respect that caused the effect)"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✘",
+     "note": "missed twice — mini-lesson cue",
+     "lesson": 31
+    }
+   ],
    "status": "active"
   },
   {
    "id": "C086",
    "track": "G",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Dangling modifier. 1) 'After reading the survey, ___': the first noun after the comma must be ___? 2) The one-line test question? 3) Fix: 'After reading the survey, the town's conclusion was X'",
    "a": "An opening phrase names an actor (who read?). The subject right after the comma must be that actor. 'The town's conclusion' or 'the conclusion' cannot read, so those versions dangle; fix by making the actor the subject (the council concluded...). English usage has been a known gap since Oct 2; missed Nov 26 drill (picked A).",
    "key": "1 the actor the opening phrase names (the reader) · 2 who did it? · 3 After reading the survey, the council concluded X",
    "created": "2026-11-27 (Lesson #27)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-01",
+     "result": "½",
+     "lesson": 31,
+     "conf": "sure",
+     "note": "Dec 1: said first noun = 'the subject'; fix 'the town concluded' (a town cannot read; key the council concluded); test question near-right"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "retry ✔",
+     "note": "retry correct",
+     "lesson": 31
+    }
+   ],
    "status": "active"
   },
   {
@@ -3142,7 +3375,7 @@
   {
    "id": "V042",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "munificent",
    "meaning": "lavishly generous, on a grand scale",
@@ -3150,8 +3383,8 @@
    "confusable": "profligate (wasteful, disapproving), magnanimous (generous in spirit)",
    "example": "A munificent donor paid for the lighthouse no ship would fund alone.",
    "created": "2026-11-27 (Lesson #28)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-01",
+   "next_due": "2026-12-07",
    "history": "",
    "log": [
     {
@@ -3160,6 +3393,12 @@
      "lesson": 30,
      "format": "produce",
      "note": "munificent skipped in Word review Nov 30"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "✔",
+     "lesson": 31,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -3240,6 +3479,70 @@
      "format": "produce"
     }
    ],
+   "status": "active"
+  },
+  {
+   "id": "C091",
+   "track": "Q",
+   "box": 1,
+   "warn": 0,
+   "q": "1) Rule of 72: years to double = ? 2) At 6%, doubling time? 3) 5,000 growing 6% a year, size after 24 years? 4) Is 8% a year for 9 years the same as 72% growth? y/n",
+   "a": "Compounding multiplies: start x (1+r)^n, so each year earns interest on the interest (a reinforcing loop). Rule of 72: years to double = 72 / rate in percent (works roughly 4-15%): 6% -> 12 years, 8% -> 9 years, 3% -> 24 years. Run backwards: needed rate = 72 / years (doubling twice in 18 years = 9 years each = 8%). 24 years at 6% = two doublings: 5,000 -> 10,000 -> 20,000. Never add the rates (8% for 9 years is about 99.9%, not 72%): 1.08^9 is about 2.0.",
+   "key": "1 72 ÷ rate · 2 12 years · 3 20,000 · 4 n",
+   "created": "2026-12-01 (Lesson #31)",
+   "last_tested": "",
+   "next_due": "2026-12-02",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C092",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Verdict-first rebuttal: 'Critics say X proves Y. That claim is mistaken. [premise]. So [step].' 1) Which sentence marks the verdict? 2) The 'so' sentence is the (1 word)? 3) Direction test: which reads naturally, 'the claim is mistaken because the step holds' or the flip? 4) Three scope words that make a claim absolute?",
+   "a": "'So' only means 'follows from the sentence just before it', so a 'so' sentence can still be a step. The verdict can come first: the author states it ('that claim is mistaken'), then builds the case. The main conclusion is the negation of the reported view (X does not show Y). Direction test: say 'verdict, because step' (natural) versus 'step, because verdict' (breaks). The step is the reason pointing at the verdict. Scope words that make a claim absolute: alone, always, never (also only, all, none). Fourth miss Dec 1 (said main conclusion comes after 'so'); fixed in a mini-lesson and a retry the same day, scope words still shaky.",
+   "key": "1 'that claim is mistaken' · 2 intermediate · 3 verdict because step · 4 alone, always, never",
+   "created": "2026-12-01 (Lesson #31)",
+   "last_tested": "",
+   "next_due": "2026-12-02",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V045",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "nascent",
+   "meaning": "just beginning to develop; in an early stage",
+   "use": "of industries, movements, ideas, markets: a nascent startup; early and still small",
+   "confusable": "ephemeral (short-lived), burgeoning (growing fast)",
+   "example": "Even a nascent investment looks humble until compounding has had years to work.",
+   "created": "2026-12-01 (Lesson #31)",
+   "last_tested": "",
+   "next_due": "2026-12-02",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V046",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "ephemeral",
+   "meaning": "lasting a very short time",
+   "use": "of booms, fame, effects, trends; mildly literary",
+   "confusable": "nascent (just starting), transient (passing)",
+   "example": "A boom built on one-off sales is ephemeral; compounding growth is not.",
+   "created": "2026-12-01 (Lesson #31)",
+   "last_tested": "",
+   "next_due": "2026-12-02",
+   "history": "",
+   "log": [],
    "status": "active"
   }
  ]
