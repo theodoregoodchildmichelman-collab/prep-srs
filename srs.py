@@ -18,17 +18,18 @@ Commands (run from the repo root):
   python3 srs.py edit C032 --q "..." | --a "..." | --key "..."       replace a field
   python3 srs.py stats                                 header counts for the lesson log
 
-Rules (since 2026-11-25, batch review):
+Rules (revised 2026-12-02 so cards answered right stop coming back daily):
   Boxes 1-4. Correct (sure or unsure) -> up one box; correct in Box 4 -> retired.
-  Half -> down one box (not below 1). Wrong -> Box 1. "easy" (Theo marks !) -> retired at once.
-  A wrong answer given as sure is a confident miss: flagged ⚠️ and kept in Box 1 until answered
-  correctly twice (an end-of-lesson retry counts as one).
-  Retry (end of the same lesson, for cards missed or half earlier): correct -> Box 2 (due +4 days)
-  instead of the next lesson; wrong again -> stays in Box 1, logged "missed twice" (mini-lesson cue).
+  Half = "hard": stays in the same box (Box 1 half -> due in 2 lesson days, not tomorrow).
+  Wrong -> Box 1 (next lesson). "easy" (Theo marks !) -> retired at once.
+  A wrong answer given as sure is a confident miss: flagged ⚠️ until answered correctly twice
+  (the end-of-lesson retry counts as one), but a correct answer always moves it out of Box 1.
+  Retry (end of the same lesson): correct -> Box 2 (due +4 days), ⚠️ or not;
+  wrong again -> stays in Box 1, logged "missed twice" (mini-lesson cue).
   Intervals: Box 1 = next lesson day (next weekday), Box 2 = +4 days, Box 3 = +10, Box 4 = +25;
   a due date on a weekend rolls to Monday.
-  Review list: at most 10 C cards (confident misses first; Box 1 first when more than 10 are due;
-  at least 2 tracks) and at most 2 V cards. Friday sweep: --max 16 --vmax 4.
+  Review list: at most 10 C cards, MOST OVERDUE FIRST; Box 1 / ⚠️ cards take at most 3 slots
+  (⚠️ first) so the backlog moves; at least 2 tracks. V list: most overdue first, no cap.
 """
 import argparse
 import datetime as dt
@@ -195,15 +196,20 @@ def due_cards(deck, d, v):
             and dt.date.fromisoformat(c["next_due"]) <= d]
 
 
-def pick(cards, n, box1_first, mix_tracks):
-    def key(c):
-        b = 0 if (box1_first and c["box"] == 1) else 1
-        w = 0 if c.get("warn", 0) > 0 else 1  # confident misses first
-        return (w, b, c["next_due"], c["box"], c["id"])
-    ordered = sorted(cards, key=key)
-    chosen = ordered[:n]
+def pick(cards, n, box1_first, mix_tracks, weak_cap=3):
+    """Most-overdue first, so the backlog actually moves. Box 1 / ⚠️ cards get at most
+    `weak_cap` slots (⚠️ first), unless there are not enough other cards to fill the list."""
+    weak = sorted([c for c in cards if c["box"] == 1 or c.get("warn", 0) > 0],
+                  key=lambda c: (0 if c.get("warn", 0) > 0 else 1, c["next_due"], c["id"]))
+    rest = sorted([c for c in cards if c not in weak],
+                  key=lambda c: (c["next_due"], c["box"], c["id"]))
+    k = min(weak_cap, len(weak))
+    chosen = weak[:k] + rest[:n - k]
+    if len(chosen) < n:
+        chosen += weak[k:k + n - len(chosen)]
+    ordered = chosen + [c for c in weak[k:] + rest[n - k:] if c not in chosen]
     if mix_tracks and chosen and len({c["track"] for c in chosen}) < 2:
-        other = next((c for c in ordered[n:] if c["track"] != chosen[0]["track"]), None)
+        other = next((c for c in ordered[len(chosen):] if c["track"] != chosen[0]["track"]), None)
         if other:
             chosen[-1] = other
     return chosen
@@ -213,7 +219,7 @@ def cmd_due(a):
     deck, d = load(), parse_date(a.date)
     cs, vs = due_cards(deck, d, False), due_cards(deck, d, True)
     pc = pick(cs, a.max, box1_first=len(cs) > 10, mix_tracks=True)
-    pv = pick(vs, a.vmax, box1_first=True, mix_tracks=False)
+    pv = pick(vs, a.vmax, box1_first=True, mix_tracks=False, weak_cap=a.vmax)
     print(f"== {d.isoformat()} · {len(cs)} C cards due, showing {len(pc)} · "
           f"{len(vs)} V cards due, showing {len(pv)} ==")
     print("Send ALL items as one numbered list. Theo replies once: '1 b · 2 40 · 3 n?' "
@@ -261,13 +267,13 @@ def cmd_grade(a):
     elif res == "✔":
         if warn > 0:
             warn -= 1
-            c["box"] = 1 if warn > 0 else 2
+            c["box"] = max(2, c["box"] + 1)
         elif c["box"] >= MAX_BOX:
             retired = True
         else:
             c["box"] += 1
     elif res == "½":
-        c["box"] = max(1, c["box"] - 1)
+        pass  # half = "hard": stay in the same box (Box 1 comes back in 2 lesson days, not tomorrow)
     else:
         c["box"] = 1
         if kind == "sure":
@@ -289,7 +295,10 @@ def cmd_grade(a):
         c["next_due"] = ""
         msg = f'{c["id"]}: {res} → retired'
     else:
-        c["next_due"] = due_date(c["box"], d).isoformat()
+        if res == "½" and c["box"] == 1:
+            c["next_due"] = next_lesson_day(next_lesson_day(d)).isoformat()
+        else:
+            c["next_due"] = due_date(c["box"], d).isoformat()
         msg = f'{c["id"]}: {res} {a.conf or "-"} · Box {old_box} → {c["box"]}{flag(c)} · due {c["next_due"]}'
     save(deck, d)
     print(msg)
@@ -305,7 +314,7 @@ def cmd_retry(a):
     if ok:
         if warn > 0:
             warn -= 1
-        c["box"] = 1 if warn > 0 else 2
+        c["box"] = 2
         res, note = "retry ✔", "retry correct"
     else:
         c["box"] = 1
