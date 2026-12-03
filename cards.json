@@ -3,7 +3,8 @@
   "next_c": 93,
   "next_v": 47,
   "updated": "2026-12-02",
-  "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)"
+  "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)",
+  "rules": "2026-12-03: one question per card (split on partial misses), boxes 1-3 (next lesson / +7 / +21), half moves up at half the wait, third miss parks"
  },
  "cards": [
   {
@@ -1078,7 +1079,7 @@
    "created": "2026-10-21 (Lesson #16)",
    "last_tested": "2026-12-01",
    "next_due": "2026-12-02",
-   "history": "seeded by WR1 (about 4.5 provisional: three theses in one essay, examples that cut the other way, a circling structure; the rewritten thesis was 60 words in three sentences with no qualification; target one sentence, ≤ 40 words, with an \"except when\"). **Nov 2 (cold, unrated): ✘** answered \"taking a position\" (that is a 4); the qualified one-sentence thesis, the named examples and the answered counterargument were not given. WR2 (Wed Nov 4) is the repair. 2026-11-04: Nov 4 WR2: thesis took two positions (mouthpiece vs own judgment), ~45 words; except-when supported the main claim. Repeat WR2 once more. 2026-11-06: 2026-11-06 essay (handwritten, untimed): thesis ~95 words, third time too long; model in C065 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "history": "seeded by WR1 (about 4.5 provisional: three theses in one essay, examples that cut the other way, a circling structure; the rewritten thesis was 60 words in three sentences with no qualification; target one sentence, ≤ 40 words, with an \"except when\"). **Nov 2 (cold, unrated): ✘** answered \"taking a position\" (that is a 4); the qualified one-sentence thesis, the named examples and the answered counterargument were not given. WR2 (Wed Nov 4) is the repair. 2026-11-04: Nov 4 WR2: thesis took two positions (mouthpiece vs own judgment), ~45 words; except-when supported the main claim. Repeat WR2 once more. 2026-11-06: 2026-11-06 essay (handwritten, untimed): thesis ~95 words, third time too long; model in C065 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: parked for a mini-lesson (missed three times); after it, write a fresh one-question card.",
    "log": [
     {
      "date": "2026-11-10",
@@ -1121,7 +1122,7 @@
      "lesson": 31
     }
    ],
-   "status": "active",
+   "status": "parked",
    "key": "1 clear position, generic examples · 2 qualified thesis, named examples, strongest counterargument answered · 3 Y, Z · 4 4"
   },
   {
@@ -1298,7 +1299,7 @@
    "use": "stronger than \"false\": it says the argument LOOKS right. Used of arguments, reasoning, claims.",
    "confusable": "spurious (not genuine; a fake or false link), fallacious",
    "example": "\"Attended, so serious\" (affirming the consequent) is a specious argument.",
-   "box": 4,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-10 (Lesson #7)",
    "last_tested": "2026-12-01",
@@ -1384,7 +1385,7 @@
    "use": "describes how widespread something is, not a logical \"all\".",
    "confusable": "universal, omnipresent",
    "example": "\"Smartphones are ubiquitous in the capital, but 'every resident owns one' would need a separate claim.\"",
-   "box": 4,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-11 (Lesson #8)",
    "last_tested": "2026-12-02",
@@ -1416,7 +1417,7 @@
    "use": "takes a need or step as its object (\"X obviates the need for Y\").",
    "confusable": "obliterate, avoid, preclude",
    "example": "A rule for finding the real opposite of a claim obviates the need to guess which statements \"feel\" opposite.",
-   "box": 4,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-12 (Lesson #9)",
    "last_tested": "2026-11-30",
@@ -1479,7 +1480,7 @@
    "use": "more formal and fatalistic than \"inevitable\".",
    "confusable": "inevitable, ineffable (inexpressible), inescapable",
    "example": "Athens treats the rule of the strong over the weak as ineluctable.",
-   "box": 4,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-14 (Lesson #10)",
    "last_tested": "2026-12-02",
@@ -1511,7 +1512,7 @@
    "use": "describes a disposition or stance, not a single act.",
    "confusable": "belligerent (actually hostile or at war), pugnacious",
    "example": "A bellicose leader gives speeches about war; a belligerent state has already crossed the border.",
-   "box": 4,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-14 (Lesson #10)",
    "last_tested": "2026-11-30",
@@ -1561,7 +1562,7 @@
    "use": "carries a sense of too much, not just \"many\".",
    "confusable": "abundance, glut",
    "example": "At $5 sellers offer 80 sacks and buyers want only 40: a plethora of coffee at that price.",
-   "box": 4,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-14 (Lesson #11)",
    "last_tested": "2026-11-30",
@@ -2666,7 +2667,7 @@
    "created": "2026-11-16 (Lesson #23)",
    "last_tested": "2026-12-01",
    "next_due": "2026-12-02",
-   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: parked for a mini-lesson (missed three times); after it, write a fresh one-question card.",
    "log": [
     {
      "date": "2026-11-25",
@@ -2695,7 +2696,7 @@
      "lesson": 31
     }
    ],
-   "status": "active",
+   "status": "parked",
    "key": "1 President · 2 Senate, 2/3 present · 3 executive agreements; congressional-executive agreements · 4 n"
   },
   {
@@ -3301,7 +3302,7 @@
    "created": "2026-11-27 (Lesson #27)",
    "last_tested": "2026-12-01",
    "next_due": "2026-12-02",
-   "history": "",
+   "history": "2026-12-03: parked for a mini-lesson (missed three times); after it, write a fresh one-question card.",
    "log": [
     {
      "date": "2026-12-01",
@@ -3317,7 +3318,7 @@
      "lesson": 31
     }
    ],
-   "status": "active"
+   "status": "parked"
   },
   {
    "id": "C086",

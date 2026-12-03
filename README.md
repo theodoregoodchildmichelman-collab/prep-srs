@@ -6,26 +6,31 @@ Theo's prep-lesson review deck (LSAT · GRE · FSOT course), in the "Foreign Ser
 ```bash
 git clone --depth 1 https://github.com/theodoregoodchildmichelman-collab/prep-srs /home/claude/prep-srs   # or git pull
 cd /home/claude/prep-srs
-python3 srs.py due                      # today's review list: up to 10 C + 2 V (Friday sweep: --max 16 --vmax 4)
-python3 srs.py retry C032 ok --lesson 19   # end-of-lesson retry of a card missed earlier today
-python3 srs.py grade C032 half unsure --lesson 19 --note "pacing given as 2:00 only"
-python3 srs.py grade V019 ok sure --format "define + contrast" --lesson 19
-python3 srs.py add --track E --q "1) ... 2) ... 3) ..." --key "1 b · 2 40 · 3 n" --a "full answer" --lesson 19
-python3 srs.py add-v --word onerous --meaning "..." --use "..." --confusable "..." --example "..." --lesson 19
-python3 srs.py stats                    # counts for the lesson-log header
-git add -A && git commit -m "Lesson #19: grades + new cards" && git push
+python3 srs.py due --max 10 --vmax 15      # today's lists: up to 15 V words + 10 C items
+python3 srs.py grade C032 ok sure --lesson 33               # all right
+python3 srs.py grade C032 half --missed 2,4 --lesson 33     # some parts missed: splits the card, only parts 2 and 4 come back
+python3 srs.py grade C032.2 miss sure --lesson 33           # a one-question card (split part or new card)
+python3 srs.py retry C032.2 ok --lesson 33                  # end-of-lesson retry
+python3 srs.py sweep --max 21                                # one-time sweep of the old (pre-Nov 2) cards, grade with --sweep
+python3 srs.py add --track L --q "one question" --key "..." --a "full answer" --lesson 33
+python3 srs.py add-v --word onerous --meaning "..." --use "..." --confusable "..." --example "..." --lesson 33
+python3 srs.py stats
+git add -A && git commit -m "Lesson #33: grades + new cards" && git push
 ```
-Other commands: `backlog` (every due card, one line each, for Friday review), `show C032` (full card and history), `note C032 "text"`, `edit C032 --q "..."`.
+Other commands: `backlog`, `show C032`, `split C032`, `park C032` / `unpark C032`, `note C032 "text"`, `edit C032 --q "..."`.
 
-## Rules
-- **Quick-answer cards (since 2026-11-18):** every C card asks numbered parts that take a letter, a number, an arrow, y/n or a few words (≤10). Theo answers in one line ("1 b 2 40 3 n s"); grade against `key`, and use `a` (the full answer) for the one-line correction. A new card must have `--key` and at most 4 parts; split a bigger idea into two cards rather than asking for a paragraph. **At most 2 new C cards per lesson** while more than 20 are due.
-- **Batch review (since 2026-11-25):** all items go out as one numbered list; Theo replies once (`1 b · 2 40 · 3 n?`): sure by default, `?` = unsure, `!` = too easy. One grading message; only ½ and ✘ get a one-line correction. Missed and half cards come back at the end of the lesson as a retry round.
-- **Results:** `ok`, `half`, `miss` or `easy`. **Confidence:** `sure` or `unsure` (or 1–3, or `-`).
-- Correct (sure or unsure) → up one box. Half → down one box. Wrong → Box 1. `easy` → retired at once.
-- A wrong answer given as sure is a confident miss: ⚠️, kept in Box 1 until answered correctly twice (a retry counts as one). ⚠️ cards come first in `due`.
-- **Retry** (same lesson, end): correct → Box 2 (due +4 days) instead of the next lesson; wrong again → stays in Box 1, logged "missed twice" (mini-lesson cue).
-- Intervals: Box 1 = the next lesson day · Box 2 = +4 days · Box 3 = +10 · Box 4 = +25. Weekend due dates roll to Monday. Correct in Box 4 → retired.
-- Review list: at most 10 C cards (Box 1 first when more than 10 are due, at least 2 tracks) and 2 V cards with a rotating format. Friday Block B adds a 20-card backlog sweep in the same list format until the backlog is cleared.
+## Rules (revised 2026-12-03)
+- **One question per card.** New C cards ask a single question (`add` refuses a "2)" unless `--multi`). Old multi-part cards split on demand: when Theo misses some parts, grade `half --missed 2,4`; the card becomes C032.1, C032.2 …, the parts he got right move up as correct answers, and only the missed parts go to Box 1.
+- **Boxes 1–3.** Box 1 = the next lesson day · Box 2 = +7 days (±1) · Box 3 = +21 days (±3); weekends roll to Monday. Correct (sure or unsure) → up one box; correct in Box 3 → retired. So a right answer is never seen again for at least a week.
+- **Half** (no part detail) = "hard": still moves up one box, at half the wait (Box 2 +4, Box 3 +10); a half in Box 3 stays (+10) and doesn't retire.
+- **Wrong** → Box 1. **`easy`** (Theo's `!`) → retired.
+- **Confident miss** (wrong, not marked `?`) → ⚠️ until answered right twice (a retry counts as one). The card moves up normally but can't retire while flagged. A part missed inside a half answer gets no ⚠️.
+- **Retry** (end of lesson): correct → Box 2 (+7); wrong → stays in Box 1.
+- **Third miss → parked.** On the third ✘ (review or retry) the card leaves review automatically; it is a mini-lesson cue. After the mini-lesson write a fresh one-question card and leave the old one parked. C052, C074, C085 parked 2026-12-03.
+- **Sweep (one-time, Dec 2026):** the cards made before the Nov 2 move and never graded since (40 on Dec 3) are kept out of `due` and cleared with `sweep` in two Friday sittings: all parts right cold → retired; `!` → retired; missed parts split off into Box 1.
+- **New cards:** at most 1 new C card per lesson while more than 20 are due (otherwise 2), made from misses only, one question each.
+- Review list: at most 10 C items, most overdue first; Box 1 / ⚠️ take at most 4 slots (⚠️ first); at least 2 tracks. Words: up to 15, most overdue first.
+- Batch format unchanged: one numbered list, one reply (`1 b · 2 40 · 3 n?`, sure by default, `?` unsure, `!` too easy), one grading line; only ½ and ✘ get a one-line correction.
 - Tracks: L logic · E econ/systems · P ideas · Q quant · H US govt/history · W world history/affairs · G English usage · T test strategy · GQ GRE quant · GV GRE verbal · WR writing · V vocabulary. Timed-LR (TL) misses become L cards.
 
 ## Files
