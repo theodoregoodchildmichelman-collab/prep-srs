@@ -1,8 +1,8 @@
 {
  "meta": {
-  "next_c": 93,
-  "next_v": 47,
-  "updated": "2026-12-02",
+  "next_c": 95,
+  "next_v": 52,
+  "updated": "2026-12-03",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)",
   "rules": "2026-12-03: one question per card (split on partial misses), boxes 1-3 (next lesson / +7 / +21), half moves up at half the wait, third miss parks"
  },
@@ -552,8 +552,8 @@
    "warn": 0,
    "created": "2026-10-13 (from LSAT PT 1 analysis)",
    "last_tested": "2026-11-06",
-   "next_due": "2026-11-09",
-   "history": "✘ Lesson #13; ½ Lesson #14 (rule wrong); ½ Nov 1 (conf 2; pacing only \"2 minutes\"; hedge-overreach and half right missing); **½ Nov 2 (cold, conf 2.7):** pacing given as 2:00 / 100 s / 160 s in one answer (the rule is about 1:20 average, pick-flag-move at 2:00, never blank); traps: too strong ✔, restates ✔, necessary/sufficient (converse/inverse) ✔; the hedge trap given reversed (\"always → sometimes\"); half right missing (he said he did not remember the last one). Retest cold Tue. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "next_due": "",
+   "history": "✘ Lesson #13; ½ Lesson #14 (rule wrong); ½ Nov 1 (conf 2; pacing only \"2 minutes\"; hedge-overreach and half right missing); **½ Nov 2 (cold, conf 2.7):** pacing given as 2:00 / 100 s / 160 s in one answer (the rule is about 1:20 average, pick-flag-move at 2:00, never blank); traps: too strong ✔, restates ✔, necessary/sufficient (converse/inverse) ✔; the hedge trap given reversed (\"always → sometimes\"); half right missing (he said he did not remember the last one). Retest cold Tue. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: split into C032.1, C032.2, C032.3, C032.4.",
    "log": [
     {
      "date": "2026-11-03",
@@ -567,9 +567,15 @@
      "result": "✔",
      "lesson": 21,
      "note": "pacing right at last: 1:20, 2:00 flag/guess/move; all five traps named"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "½",
+     "lesson": 32,
+     "note": "pacing right; traps: hedge, nec/suff swap, overstatement, restates premise; 'half right' missing [missed parts [4]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 1:20 · 2 2:00 · 3 n · 4 too strong, hedge overreach, half right, restates premise/conclusion, topic not logic (or wrong direction)"
   },
   {
@@ -780,11 +786,11 @@
    "track": "W",
    "q": "1973 oil embargo. 1) Who imposed it? 2) Against whom, after which war? 3) Price roughly ×? 4) Which curve shifted? 5) Short-run oil demand: elastic / inelastic?",
    "a": "The Arab members of OPEC (OAPEC), led by Saudi Arabia, embargoed the US and some allies after the **Yom Kippur War of 1973** (Egypt and Syria attacked Israel; the US backed Israel) for backing Israel. Prices roughly quadrupled; long gas lines. Supply shifted left; demand did not shift, and buyers slid up along it. Short-run oil demand is inelastic, so the price jumped by more than the quantity fell (E4). A paucity of oil. The Six-Day War was 1967, six years earlier.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-16 (Lesson #13)",
-   "last_tested": "2026-11-03",
-   "next_due": "2026-11-06",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-28",
    "history": "½ Lessons #13, #15, #16 (reason and size missing); ½ ⚠️ Nov 1 (the cause given as the Six-Day War). **Nov 2 (cold, conf 2.9): ✔** the Arab OPEC members led by Saudi Arabia, the US, the Yom Kippur War of 1973, price about 4× (the supply/demand shift was not asked). First correct run; the ⚠️ stays until a second. Box 1. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -792,6 +798,12 @@
      "result": "✔",
      "lesson": 19,
      "note": "second clean run: Arab OPEC/Saudi, US, Yom Kippur, 4x, supply left, demand stays (slid along). Said 'cut in half' (invented figure). No confidence given."
+    },
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -872,13 +884,13 @@
    "id": "C046",
    "track": "L",
    "q": "grant → technical AND budget review; budget review → on time; Harbor was late. 1) What must be true (≤4 words)? 2) 'Would have got it if on time' confuses ___ with ___? 3) 'Every proposal that failed budget review was late' is the (1 word)?",
-   "a": "Arrows: grant → (technical AND budget); budget review → on time. Chain: grant → budget review → on time. Contrapositive through the whole chain: late → no budget review → no grant. So Harbor did not receive a grant. \"Would have received it if on time\" mistakes a necessary condition for a sufficient one: the technical review and anything else could still fail. Wrong choices: a specific review result the stimulus never states; \"every proposal that failed the budget review was late\" is the converse of the second rule.",
+   "a": "Arrows: grant → (technical AND budget); budget review → on time. Chain: grant → budget review → on time. Contrapositive through the whole chain: late → no budget review → no grant. So Harbor did not receive a grant. 'Would have received it if on time' mistakes a necessary condition for a sufficient one: the technical review and anything else could still fail. Wrong choices: a specific review result the stimulus never states; 'every proposal that failed the budget review was late' (not budget → late) is the INVERSE of the second rule (budget → on time); it is logically the same as the converse (on time → budget). Neither is the contrapositive (late → not budget).",
    "box": 2,
    "warn": 0,
    "created": "2026-10-19 (Lesson #14)",
    "last_tested": "2026-11-06",
-   "next_due": "2026-11-09",
-   "history": "seeded by the Lesson #14 L29 item ✔3. Original item. The same pattern ✔ on Nov 1 (visa officers). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "next_due": "",
+   "history": "seeded by the Lesson #14 L29 item ✔3. Original item. The same pattern ✔ on Nov 1 (visa officers). 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: split into C046.1, C046.2, C046.3.",
    "log": [
     {
      "date": "2026-11-03",
@@ -892,10 +904,16 @@
      "result": "✔",
      "lesson": 21,
      "note": "chain right; necessary-vs-sufficient reason given this time"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "½",
+     "lesson": 32,
+     "note": "chain and necessary/sufficient right; 8c said contrapositive (it is the inverse); key corrected [missed parts [3]; split]"
     }
    ],
-   "status": "active",
-   "key": "1 Harbor got no grant · 2 necessary, sufficient · 3 converse"
+   "status": "split",
+   "key": "1 Harbor got no grant · 2 necessary, sufficient · 3 inverse (logically the same as the converse)"
   },
   {
    "id": "C047",
@@ -1143,14 +1161,14 @@
   {
    "id": "C054",
    "track": "L",
-   "q": "Harbor Tunnel: rule about who BENEFITS; evidence about public funding. 1) Conclusion (≤6 words)? 2) The term shift (2 words → 2 words)? 3) Necessary assumption (≤8 words)? 4) 'Paid entirely from public funds' is which trap?",
+   "q": "Argument: 'Public money should not fund projects whose benefits go mainly to the wealthy. The Harbor Tunnel would be paid for entirely out of public funds. So the Harbor Tunnel should not be built.' 1) Conclusion (≤6 words)? 2) The term shift (2 words → 2 words)? 3) Necessary assumption (≤8 words)? 4) 'Paid entirely from public funds' is which trap?",
    "a": "Conclusion: the government should not build the Harbor Tunnel (the clause after \"Thus\"). Gap: the rule is about who BENEFITS; the evidence is about who PAYS. Necessary assumption: the tunnel's benefits would go mainly to people who are already wealthy. Negation: the benefits would not go mainly to the wealthy, so the rule does not apply and the conclusion collapses. \"Paid entirely out of public funds\" restates the premise (trap type 4). Look for a term in the conclusion or the rule that the premises never mention.",
    "box": 2,
    "warn": 0,
    "created": "2026-11-01 (Lesson #17)",
    "last_tested": "2026-11-03",
    "next_due": "2026-11-06",
-   "history": "seeded by the TL1 Q1 ✔ (conclusion, assumption, \"public funds\" called a red herring; about 75 seconds). Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "history": "seeded by the TL1 Q1 ✔ (conclusion, assumption, \"public funds\" called a red herring; about 75 seconds). Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: #32 Q lacked the stimulus (Theo: nothing to answer from); conceded, no credit either way; question rewritten with the full argument",
    "log": [
     {
      "date": "2026-11-03",
@@ -1250,23 +1268,29 @@
   {
    "id": "C058",
    "track": "L",
-   "q": "Signs → goes to the Secretary; the cable is a report she drafted. 1) Bridge: (i) drafts → signs (ii) signs → drafts (iii) not signed → not sent? 2) Names of the other two? 3) Water rule 'secret → harms security': which assumption makes 'publish' follow (≤5 words)?",
+   "q": "Signs → goes to the Secretary; the cable is a report she drafted. 1) Bridge: (i) drafts → signs (ii) signs → drafts (iii) not signed → not sent? 2) Names of the other two? 3) Argument: 'A document may be kept secret only if publishing it would harm national security. So the water agreement should not be kept secret.' Which assumption makes the conclusion follow (≤5 words)?",
    "a": "(i): it links the cable's term (drafted) to the rule's trigger (signed): drafted → signed → goes to the Secretary. (ii) is the converse (signing implies drafting; says nothing about drafting); (iii) is the inverse of the rule (speaks only about unsigned reports). Water agreement: secret → harm to national security; contrapositive: no harm → not secret. The sufficient assumption: publishing the agreement would not harm national security (it fires the contrapositive). The converse (if harm, keep it secret) can't deliver the conclusion.",
    "box": 2,
    "warn": 0,
    "created": "2026-11-02 (Lesson #18)",
    "last_tested": "2026-11-06",
-   "next_due": "2026-11-09",
-   "history": "seeded by the Lesson #18 check ✔ (i, with the gap in his own words; (ii) named as the converse) and the water-agreement item ✔ A (conclusion and gap ✔; E explained as the wrong direction). Original items. Links: C030, C021, C033 (\"unless\"), C057. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "next_due": "",
+   "history": "seeded by the Lesson #18 check ✔ (i, with the gap in his own words; (ii) named as the converse) and the water-agreement item ✔ A (conclusion and gap ✔; E explained as the wrong direction). Original items. Links: C030, C021, C033 (\"unless\"), C057. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: #32 part 3 lacked the stimulus (Theo: don't know the context); conceded, rewritten with the full argument; part 3 comes back, no credit either way 2026-12-03: split into C058.1, C058.2, C058.3.",
    "log": [
     {
      "date": "2026-11-06",
      "result": "✔",
      "lesson": 21,
      "note": "bridge (i) right; why (ii)/(iii) fail not given"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "½",
+     "lesson": 32,
+     "note": "bridge (i) right, reasons for ii/iii right, names not given; part 3 item flawed (no stimulus), returns [missed parts [2, 3]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 i · 2 ii converse, iii inverse · 3 publishing would not harm security"
   },
   {
@@ -1278,17 +1302,23 @@
    "warn": 0,
    "created": "2026-11-02 (Lesson #18)",
    "last_tested": "2026-11-06",
-   "next_due": "2026-11-09",
-   "history": "seeded by GV2: 5/6 blanks first try; item 3(i) answered \"spurious\" (not a choice) and corrected to fatuous when asked. Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "next_due": "",
+   "history": "seeded by GV2: 5/6 blanks first try; item 3(i) answered \"spurious\" (not a choice) and corrected to fatuous when asked. Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: split into C059.1, C059.2, C059.3.",
    "log": [
     {
      "date": "2026-11-06",
      "result": "✔",
      "lesson": 21,
      "note": "fatuous/trenchant right; own-word prediction not shown"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "½",
+     "lesson": 32,
+     "note": "(i) fatuous right; gave two words per blank (spurious + trenchant for ii); start-with answer 'first blank' (key easier) [missed parts [2, 3]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 fatuous · 2 trenchant · 3 easier"
   },
   {
@@ -2667,7 +2697,7 @@
    "created": "2026-11-16 (Lesson #23)",
    "last_tested": "2026-12-01",
    "next_due": "2026-12-02",
-   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: parked for a mini-lesson (missed three times); after it, write a fresh one-question card.",
+   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: parked for a mini-lesson (missed three times); after it, write a fresh one-question card. 2026-12-03: #32 mini-lesson: executive agreement (president alone) vs congressional-executive (simple majority both houses) vs executive order (inside the executive branch); drill ✔ cold",
    "log": [
     {
      "date": "2026-11-25",
@@ -3236,7 +3266,7 @@
   {
    "id": "V037",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "nadir",
    "meaning": "the lowest point; the opposite of the peak or zenith",
@@ -3244,8 +3274,8 @@
    "confusable": "zenith/apex (opposite); trough",
    "example": "The scandal marked the nadir of the senator's career.",
    "created": "2026-11-23 (Lesson #26)",
-   "last_tested": "2026-11-27",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-24",
    "history": "",
    "log": [
     {
@@ -3255,6 +3285,12 @@
      "conf": "sure",
      "format": "cloze",
      "note": "meaning given"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -3262,7 +3298,7 @@
   {
    "id": "V038",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "ponderous",
    "meaning": "heavy, slow and labored; dull from lack of lightness",
@@ -3270,8 +3306,8 @@
    "confusable": "weighty (approving), laborious, prolix",
    "example": "His ponderous prose buried the argument under qualifications.",
    "created": "2026-11-23 (Lesson #26)",
-   "last_tested": "2026-11-29",
-   "next_due": "2026-12-03",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-24",
    "history": "2026-11-29: Nov 29: cloze had several defensible fills (equivocal, prolix, turgid); Theo's pick reasonable. No credit either way; retest as a choose-from-options item, not an open cloze. 2026-11-29: Nov 29: retest ok as a choose-from-options item (ponderous, 'slow, laborious').",
    "log": [
     {
@@ -3287,6 +3323,12 @@
      "result": "retry ✔",
      "note": "retry correct",
      "lesson": 29
+    },
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "format": "produce"
     }
    ],
    "status": "active"
@@ -3400,16 +3442,24 @@
   {
    "id": "C087",
    "track": "E",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Paper mill: price 10, fish damage 3/ream unpaid. 1) Market output: too much / too little? 2) Pigouvian fix (tax amount)? 3) Coase: efficient result if bargaining cheap, whoever holds the right? y/n 4) Commons = excludable? rival? (y/n each)",
    "a": "A negative externality makes the price too low (private 10 vs social 13), so the market overproduces; a Pigouvian tax of 3 per ream makes the price tell the truth. Coase: with clear property rights and cheap bargaining, the efficient outcome happens whoever holds the right (only who pays changes); fails with many scattered parties. Public good = non-excludable + non-rival (defence, lighthouse; free riders). Commons = non-excludable + RIVAL (pasture): tragedy of the commons, a prisoner's dilemma. Positive externality (vaccines) = too little; fix = subsidy.",
    "key": "1 too much · 2 tax 3 per ream · 3 y · 4 n, y",
    "created": "2026-11-27 (Lesson #28)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-09",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "conf": "sure",
+     "note": "tax said as 'the amount of the externality' (3 per ream)"
+    }
+   ],
    "status": "active"
   },
   {
@@ -3422,10 +3472,17 @@
    "key": "1 any divisor · 2 12 y, 8 n, 24 n · 3 0.96 (−4%)",
    "created": "2026-11-27 (Lesson #28)",
    "last_tested": "",
-   "next_due": "2026-11-30",
-   "history": "",
-   "log": [],
-   "status": "active"
+   "next_due": "",
+   "history": "2026-12-03: split into C088.1, C088.2, C088.3.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "½",
+     "lesson": 32,
+     "note": "0.96 right with a clean multiply, but net % change (-4%) not stated [missed parts [3]; split]"
+    }
+   ],
+   "status": "split"
   },
   {
    "id": "V041",
@@ -3492,10 +3549,17 @@
    "key": "1 competition, diffidence, glory · 2 equality · 3 sword · 4 a sovereign with a monopoly on force",
    "created": "2026-11-29 (Lesson #29)",
    "last_tested": "",
-   "next_due": "2026-11-30",
-   "history": "",
-   "log": [],
-   "status": "active"
+   "next_due": "",
+   "history": "2026-12-03: split into C089.1, C089.2, C089.3, C089.4.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "½",
+     "lesson": 32,
+     "note": "causes: reputation, glory, 'stuff' (competition and diffidence missing); fear cause answered diffidence, key equality; sword/sovereign and cure right [missed parts [1, 2]; split]"
+    }
+   ],
+   "status": "split"
   },
   {
    "id": "C090",
@@ -3506,10 +3570,18 @@
    "a": "Hobbes: a covenant of mutual trust in the state of nature is void on reasonable suspicion of non-performance. A small, repeated, two-party deal can hold while the future stream of payments beats the gain from defecting (repeated game, E11), but it breaks when the stakes or temptation grow and it does not scale to a town. A credible commitment (Schelling) is a costly, irreversible act (the cowbell on the ankle); the one holding the chain becomes a mini-sovereign. Hobbes: commonwealth by acquisition = submission to the one you fear.",
    "key": "1 reasonable suspicion · 2 small stakes, repeated · 3 credible commitment",
    "created": "2026-11-29 (Lesson #29)",
-   "last_tested": "",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "conf": "unsure",
+     "note": "void on 'enforceability' (key reasonable suspicion); conditions 'beneficial to both' (key small stakes, repeated); 'unreversible move' (key credible commitment)"
+    }
+   ],
    "status": "active"
   },
   {
@@ -3636,6 +3708,581 @@
      "format": "produce"
     }
    ],
+   "status": "active"
+  },
+  {
+   "id": "V047",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "placate",
+   "meaning": "to calm someone's anger by giving something up or giving ground",
+   "use": "placate a crowd, a critic, an angry public; often a gesture rather than a real fix",
+   "confusable": "mollify (softer, no concession needed), propitiate (win over a powerful figure), appease",
+   "example": "The mayor placated the angry crowd by promising to reopen the library.",
+   "created": "2026-12-03 (Lesson #32)",
+   "last_tested": "",
+   "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V048",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "mollify",
+   "meaning": "to soften someone's anger or anxiety; soothe",
+   "use": "mollify a customer, a parent, a critic; gentler than placate, can be words alone",
+   "confusable": "placate (gives something up), appease, pacify",
+   "example": "A warm, sincere apology mollified the customer.",
+   "created": "2026-12-03 (Lesson #32)",
+   "last_tested": "",
+   "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V049",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "obdurate",
+   "meaning": "stubbornly unmoved; refusing to change one's mind or yield",
+   "use": "describes a person or stance that stays hard against pleading or evidence",
+   "confusable": "recalcitrant (resists authority or control), obstinate, intransigent",
+   "example": "The senator stayed obdurate through weeks of pleading.",
+   "created": "2026-12-03 (Lesson #32)",
+   "last_tested": "",
+   "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C088.1",
+   "track": "GQ",
+   "box": 2,
+   "warn": 0,
+   "q": "A factor of 84 = any whole number dividing it with no remainder, or only primes?",
+   "key": "any divisor",
+   "a": "A factor is any whole-number divisor, not just the primes at the ends of the tree. Build factors from the prime pieces 2²·3·7: 6, 12, 14, 21, 28, 42 work; 8 and 24 need 2³, which 84 lacks. Up 20% then down 20% = 1.2 × 0.8 = 0.96, a 4% drop (the second change acts on the bigger base). Quant check Nov 27: missed both (careless/definition).",
+   "created": "2026-12-03 (split from C088)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-09",
+   "history": "Part 1 of C088.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "0.96 right with a clean multiply, but net % change (-4%) not stated"
+    }
+   ],
+   "status": "active",
+   "parent": "C088"
+  },
+  {
+   "id": "C088.2",
+   "track": "GQ",
+   "box": 2,
+   "warn": 0,
+   "q": "From 84 = 2²·3·7, is 12 a factor? 8? 24?",
+   "key": "12 y, 8 n, 24 n",
+   "a": "A factor is any whole-number divisor, not just the primes at the ends of the tree. Build factors from the prime pieces 2²·3·7: 6, 12, 14, 21, 28, 42 work; 8 and 24 need 2³, which 84 lacks. Up 20% then down 20% = 1.2 × 0.8 = 0.96, a 4% drop (the second change acts on the bigger base). Quant check Nov 27: missed both (careless/definition).",
+   "created": "2026-12-03 (split from C088)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-09",
+   "history": "Part 2 of C088.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "0.96 right with a clean multiply, but net % change (-4%) not stated"
+    }
+   ],
+   "status": "active",
+   "parent": "C088"
+  },
+  {
+   "id": "C088.3",
+   "track": "GQ",
+   "box": 1,
+   "warn": 0,
+   "q": "1.2 × 0.8 = ? (net % change)",
+   "key": "0.96 (−4%)",
+   "a": "A factor is any whole-number divisor, not just the primes at the ends of the tree. Build factors from the prime pieces 2²·3·7: 6, 12, 14, 21, 28, 42 work; 8 and 24 need 2³, which 84 lacks. Up 20% then down 20% = 1.2 × 0.8 = 0.96, a 4% drop (the second change acts on the bigger base). Quant check Nov 27: missed both (careless/definition).",
+   "created": "2026-12-03 (split from C088)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 3 of C088.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "0.96 right with a clean multiply, but net % change (-4%) not stated"
+    }
+   ],
+   "status": "active",
+   "parent": "C088"
+  },
+  {
+   "id": "C089.1",
+   "track": "P",
+   "box": 1,
+   "warn": 0,
+   "q": "Hobbes. Three causes of quarrel (1 word each)?",
+   "key": "competition, diffidence, glory",
+   "a": "Hobbes: in the state of nature men are roughly equal (the weakest can kill the strongest by trickery or allies), so no one is safe. Three causes of quarrel: competition (gain), diffidence (safety: strike first from fear), glory (reputation: 'reputation of power is power'). 'War of all against all' is a known disposition to fight, like foul weather, not constant fighting. No industry, no arts, life 'solitary, poor, nasty, brutish, and short.' Covenants without the sword are but words: the cure is a sovereign (Leviathan) with a monopoly on force; fear of its punishment makes keeping promises safe. Links: prisoner's dilemma (E10), Weber's monopoly on force.",
+   "created": "2026-12-03 (split from C089)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 1 of C089.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "causes: reputation, glory, 'stuff' (competition and diffidence missing); fear cause answered diffidence, key equality; sword/sovereign and cure right"
+    }
+   ],
+   "status": "active",
+   "parent": "C089"
+  },
+  {
+   "id": "C089.2",
+   "track": "P",
+   "box": 1,
+   "warn": 0,
+   "q": "Hobbes. What makes everyone fear everyone (1 word)?",
+   "key": "equality",
+   "a": "Hobbes: in the state of nature men are roughly equal (the weakest can kill the strongest by trickery or allies), so no one is safe. Three causes of quarrel: competition (gain), diffidence (safety: strike first from fear), glory (reputation: 'reputation of power is power'). 'War of all against all' is a known disposition to fight, like foul weather, not constant fighting. No industry, no arts, life 'solitary, poor, nasty, brutish, and short.' Covenants without the sword are but words: the cure is a sovereign (Leviathan) with a monopoly on force; fear of its punishment makes keeping promises safe. Links: prisoner's dilemma (E10), Weber's monopoly on force.",
+   "created": "2026-12-03 (split from C089)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 2 of C089.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "causes: reputation, glory, 'stuff' (competition and diffidence missing); fear cause answered diffidence, key equality; sword/sovereign and cure right"
+    }
+   ],
+   "status": "active",
+   "parent": "C089"
+  },
+  {
+   "id": "C089.3",
+   "track": "P",
+   "box": 2,
+   "warn": 0,
+   "q": "Hobbes. 'Covenants without the ___ are but words.'",
+   "key": "sword",
+   "a": "Hobbes: in the state of nature men are roughly equal (the weakest can kill the strongest by trickery or allies), so no one is safe. Three causes of quarrel: competition (gain), diffidence (safety: strike first from fear), glory (reputation: 'reputation of power is power'). 'War of all against all' is a known disposition to fight, like foul weather, not constant fighting. No industry, no arts, life 'solitary, poor, nasty, brutish, and short.' Covenants without the sword are but words: the cure is a sovereign (Leviathan) with a monopoly on force; fear of its punishment makes keeping promises safe. Links: prisoner's dilemma (E10), Weber's monopoly on force.",
+   "created": "2026-12-03 (split from C089)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-09",
+   "history": "Part 3 of C089.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "causes: reputation, glory, 'stuff' (competition and diffidence missing); fear cause answered diffidence, key equality; sword/sovereign and cure right"
+    }
+   ],
+   "status": "active",
+   "parent": "C089"
+  },
+  {
+   "id": "C089.4",
+   "track": "P",
+   "box": 2,
+   "warn": 0,
+   "q": "Hobbes. The cure (2-3 words)?",
+   "key": "a sovereign with a monopoly on force",
+   "a": "Hobbes: in the state of nature men are roughly equal (the weakest can kill the strongest by trickery or allies), so no one is safe. Three causes of quarrel: competition (gain), diffidence (safety: strike first from fear), glory (reputation: 'reputation of power is power'). 'War of all against all' is a known disposition to fight, like foul weather, not constant fighting. No industry, no arts, life 'solitary, poor, nasty, brutish, and short.' Covenants without the sword are but words: the cure is a sovereign (Leviathan) with a monopoly on force; fear of its punishment makes keeping promises safe. Links: prisoner's dilemma (E10), Weber's monopoly on force.",
+   "created": "2026-12-03 (split from C089)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-09",
+   "history": "Part 4 of C089.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "causes: reputation, glory, 'stuff' (competition and diffidence missing); fear cause answered diffidence, key equality; sword/sovereign and cure right"
+    }
+   ],
+   "status": "active",
+   "parent": "C089"
+  },
+  {
+   "id": "C032.1",
+   "track": "T",
+   "box": 3,
+   "warn": 0,
+   "q": "Average time per LR question?",
+   "key": "1:20",
+   "a": "Pacing: about 1:20 per question on average; at about 2:00 on any question, pick the best remaining answer, flag it and move on; come back only if time is left; never leave a blank. Traps: (1) too strong; (2) overreach from a hedge (the stimulus says can / need not, the choice says will / always); (3) half right; (4) restates a premise or the conclusion; (5) right topic, wrong logic (or the right logic in the wrong direction: converse/inverse).",
+   "created": "2026-12-03 (split from C032)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-21",
+   "history": "Part 1 of C032.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "pacing right; traps: hedge, nec/suff swap, overstatement, restates premise; 'half right' missing"
+    }
+   ],
+   "status": "active",
+   "parent": "C032"
+  },
+  {
+   "id": "C032.2",
+   "track": "T",
+   "box": 3,
+   "warn": 0,
+   "q": "At what time do you pick, flag and move?",
+   "key": "2:00",
+   "a": "Pacing: about 1:20 per question on average; at about 2:00 on any question, pick the best remaining answer, flag it and move on; come back only if time is left; never leave a blank. Traps: (1) too strong; (2) overreach from a hedge (the stimulus says can / need not, the choice says will / always); (3) half right; (4) restates a premise or the conclusion; (5) right topic, wrong logic (or the right logic in the wrong direction: converse/inverse).",
+   "created": "2026-12-03 (split from C032)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-23",
+   "history": "Part 2 of C032.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "pacing right; traps: hedge, nec/suff swap, overstatement, restates premise; 'half right' missing"
+    }
+   ],
+   "status": "active",
+   "parent": "C032"
+  },
+  {
+   "id": "C032.3",
+   "track": "T",
+   "box": 3,
+   "warn": 0,
+   "q": "Ever leave a blank? y/n",
+   "key": "n",
+   "a": "Pacing: about 1:20 per question on average; at about 2:00 on any question, pick the best remaining answer, flag it and move on; come back only if time is left; never leave a blank. Traps: (1) too strong; (2) overreach from a hedge (the stimulus says can / need not, the choice says will / always); (3) half right; (4) restates a premise or the conclusion; (5) right topic, wrong logic (or the right logic in the wrong direction: converse/inverse).",
+   "created": "2026-12-03 (split from C032)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-21",
+   "history": "Part 3 of C032.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "pacing right; traps: hedge, nec/suff swap, overstatement, restates premise; 'half right' missing"
+    }
+   ],
+   "status": "active",
+   "parent": "C032"
+  },
+  {
+   "id": "C032.4",
+   "track": "T",
+   "box": 1,
+   "warn": 0,
+   "q": "The five traps (1–3 words each)?",
+   "key": "too strong, hedge overreach, half right, restates premise/conclusion, topic not logic (or wrong direction)",
+   "a": "Pacing: about 1:20 per question on average; at about 2:00 on any question, pick the best remaining answer, flag it and move on; come back only if time is left; never leave a blank. Traps: (1) too strong; (2) overreach from a hedge (the stimulus says can / need not, the choice says will / always); (3) half right; (4) restates a premise or the conclusion; (5) right topic, wrong logic (or the right logic in the wrong direction: converse/inverse).",
+   "created": "2026-12-03 (split from C032)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 4 of C032.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "pacing right; traps: hedge, nec/suff swap, overstatement, restates premise; 'half right' missing"
+    }
+   ],
+   "status": "active",
+   "parent": "C032"
+  },
+  {
+   "id": "C046.1",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "grant → technical AND budget review; budget review → on time; Harbor was late. What must be true (≤4 words)?",
+   "key": "Harbor got no grant",
+   "a": "Arrows: grant → (technical AND budget); budget review → on time. Chain: grant → budget review → on time. Contrapositive through the whole chain: late → no budget review → no grant. So Harbor did not receive a grant. 'Would have received it if on time' mistakes a necessary condition for a sufficient one: the technical review and anything else could still fail. Wrong choices: a specific review result the stimulus never states; 'every proposal that failed the budget review was late' (not budget → late) is the INVERSE of the second rule (budget → on time); it is logically the same as the converse (on time → budget). Neither is the contrapositive (late → not budget).",
+   "created": "2026-12-03 (split from C046)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-28",
+   "history": "Part 1 of C046.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "chain and necessary/sufficient right; 8c said contrapositive (it is the inverse); key corrected"
+    }
+   ],
+   "status": "active",
+   "parent": "C046"
+  },
+  {
+   "id": "C046.2",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "grant → technical AND budget review; budget review → on time; Harbor was late. 'Would have got it if on time' confuses ___ with ___?",
+   "key": "necessary, sufficient",
+   "a": "Arrows: grant → (technical AND budget); budget review → on time. Chain: grant → budget review → on time. Contrapositive through the whole chain: late → no budget review → no grant. So Harbor did not receive a grant. 'Would have received it if on time' mistakes a necessary condition for a sufficient one: the technical review and anything else could still fail. Wrong choices: a specific review result the stimulus never states; 'every proposal that failed the budget review was late' (not budget → late) is the INVERSE of the second rule (budget → on time); it is logically the same as the converse (on time → budget). Neither is the contrapositive (late → not budget).",
+   "created": "2026-12-03 (split from C046)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-24",
+   "history": "Part 2 of C046.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "chain and necessary/sufficient right; 8c said contrapositive (it is the inverse); key corrected"
+    }
+   ],
+   "status": "active",
+   "parent": "C046"
+  },
+  {
+   "id": "C046.3",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "grant → technical AND budget review; budget review → on time; Harbor was late. 'Every proposal that failed budget review was late' is the (1 word)?",
+   "key": "inverse (logically the same as the converse)",
+   "a": "Arrows: grant → (technical AND budget); budget review → on time. Chain: grant → budget review → on time. Contrapositive through the whole chain: late → no budget review → no grant. So Harbor did not receive a grant. 'Would have received it if on time' mistakes a necessary condition for a sufficient one: the technical review and anything else could still fail. Wrong choices: a specific review result the stimulus never states; 'every proposal that failed the budget review was late' (not budget → late) is the INVERSE of the second rule (budget → on time); it is logically the same as the converse (on time → budget). Neither is the contrapositive (late → not budget).",
+   "created": "2026-12-03 (split from C046)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 3 of C046.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "chain and necessary/sufficient right; 8c said contrapositive (it is the inverse); key corrected"
+    }
+   ],
+   "status": "active",
+   "parent": "C046"
+  },
+  {
+   "id": "C058.1",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Signs → goes to the Secretary; the cable is a report she drafted. Bridge: (i) drafts → signs (ii) signs → drafts (iii) not signed → not sent?",
+   "key": "i",
+   "a": "(i): it links the cable's term (drafted) to the rule's trigger (signed): drafted → signed → goes to the Secretary. (ii) is the converse (signing implies drafting; says nothing about drafting); (iii) is the inverse of the rule (speaks only about unsigned reports). Water agreement: secret → harm to national security; contrapositive: no harm → not secret. The sufficient assumption: publishing the agreement would not harm national security (it fires the contrapositive). The converse (if harm, keep it secret) can't deliver the conclusion.",
+   "created": "2026-12-03 (split from C058)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-21",
+   "history": "Part 1 of C058.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "bridge (i) right, reasons for ii/iii right, names not given; part 3 item flawed (no stimulus), returns"
+    }
+   ],
+   "status": "active",
+   "parent": "C058"
+  },
+  {
+   "id": "C058.2",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Signs → goes to the Secretary; the cable is a report she drafted. Names of the other two?",
+   "key": "ii converse, iii inverse",
+   "a": "(i): it links the cable's term (drafted) to the rule's trigger (signed): drafted → signed → goes to the Secretary. (ii) is the converse (signing implies drafting; says nothing about drafting); (iii) is the inverse of the rule (speaks only about unsigned reports). Water agreement: secret → harm to national security; contrapositive: no harm → not secret. The sufficient assumption: publishing the agreement would not harm national security (it fires the contrapositive). The converse (if harm, keep it secret) can't deliver the conclusion.",
+   "created": "2026-12-03 (split from C058)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 2 of C058.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "bridge (i) right, reasons for ii/iii right, names not given; part 3 item flawed (no stimulus), returns"
+    }
+   ],
+   "status": "active",
+   "parent": "C058"
+  },
+  {
+   "id": "C058.3",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Signs → goes to the Secretary; the cable is a report she drafted. Argument: 'A document may be kept secret only if publishing it would harm national security. So the water agreement should not be kept secret.' Which assumption makes the conclusion follow (≤5 words)?",
+   "key": "publishing would not harm security",
+   "a": "(i): it links the cable's term (drafted) to the rule's trigger (signed): drafted → signed → goes to the Secretary. (ii) is the converse (signing implies drafting; says nothing about drafting); (iii) is the inverse of the rule (speaks only about unsigned reports). Water agreement: secret → harm to national security; contrapositive: no harm → not secret. The sufficient assumption: publishing the agreement would not harm national security (it fires the contrapositive). The converse (if harm, keep it secret) can't deliver the conclusion.",
+   "created": "2026-12-03 (split from C058)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 3 of C058.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "bridge (i) right, reasons for ii/iii right, names not given; part 3 item flawed (no stimulus), returns"
+    }
+   ],
+   "status": "active",
+   "parent": "C058"
+  },
+  {
+   "id": "C059.1",
+   "track": "GV",
+   "box": 3,
+   "warn": 0,
+   "q": "\"Although critics dismissed the proposal as (i)___, even they conceded its budget analysis was (ii)___.\" (i) fatuous / trenchant / exigent",
+   "key": "fatuous",
+   "a": "Read the whole sentence and mark the signal words (\"although… even they conceded\" = contrast); start with the easier blank and predict your own word; do the other blank; the two blanks must make ONE sentence; a choice that fits one blank only is the trap. (i) fatuous (silly, pointless), (ii) trenchant (sharp, incisive). \"Fatuous\" is the CRITICS' verdict; the sentence turns on the concession: a sound diagnosis can come with a silly remedy. Always write the blank's word before looking at the choices (C045).",
+   "created": "2026-12-03 (split from C059)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-22",
+   "history": "Part 1 of C059.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✔",
+     "lesson": 32,
+     "note": "(i) fatuous right; gave two words per blank (spurious + trenchant for ii); start-with answer 'first blank' (key easier)"
+    }
+   ],
+   "status": "active",
+   "parent": "C059"
+  },
+  {
+   "id": "C059.2",
+   "track": "GV",
+   "box": 1,
+   "warn": 0,
+   "q": "\"Although critics dismissed the proposal as (i)___, even they conceded its budget analysis was (ii)___.\" (ii) trenchant / spurious / perfidious",
+   "key": "trenchant",
+   "a": "Read the whole sentence and mark the signal words (\"although… even they conceded\" = contrast); start with the easier blank and predict your own word; do the other blank; the two blanks must make ONE sentence; a choice that fits one blank only is the trap. (i) fatuous (silly, pointless), (ii) trenchant (sharp, incisive). \"Fatuous\" is the CRITICS' verdict; the sentence turns on the concession: a sound diagnosis can come with a silly remedy. Always write the blank's word before looking at the choices (C045).",
+   "created": "2026-12-03 (split from C059)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 2 of C059.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "(i) fatuous right; gave two words per blank (spurious + trenchant for ii); start-with answer 'first blank' (key easier)"
+    }
+   ],
+   "status": "active",
+   "parent": "C059"
+  },
+  {
+   "id": "C059.3",
+   "track": "GV",
+   "box": 1,
+   "warn": 0,
+   "q": "\"Although critics dismissed the proposal as (i)___, even they conceded its budget analysis was (ii)___.\" Which blank do you start with (1 word)?",
+   "key": "easier",
+   "a": "Read the whole sentence and mark the signal words (\"although… even they conceded\" = contrast); start with the easier blank and predict your own word; do the other blank; the two blanks must make ONE sentence; a choice that fits one blank only is the trap. (i) fatuous (silly, pointless), (ii) trenchant (sharp, incisive). \"Fatuous\" is the CRITICS' verdict; the sentence turns on the concession: a sound diagnosis can come with a silly remedy. Always write the blank's word before looking at the choices (C045).",
+   "created": "2026-12-03 (split from C059)",
+   "last_tested": "2026-12-03",
+   "next_due": "2026-12-04",
+   "history": "Part 3 of C059.",
+   "log": [
+    {
+     "date": "2026-12-03",
+     "result": "✘",
+     "lesson": 32,
+     "note": "(i) fatuous right; gave two words per blank (spurious + trenchant for ii); start-with answer 'first blank' (key easier)"
+    }
+   ],
+   "status": "active",
+   "parent": "C059"
+  },
+  {
+   "id": "V050",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "perfunctory",
+   "meaning": "done with minimal effort, just going through the motions",
+   "use": "a perfunctory check, glance, apology; the task is technically done but nothing is really examined",
+   "confusable": "desultory (random, no plan), cursory (quick), pro forma",
+   "example": "A perfunctory check that skips plugging the numbers back in will not catch a slip.",
+   "created": "2026-12-03 (Lesson #32)",
+   "last_tested": "",
+   "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V051",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "desultory",
+   "meaning": "jumping around at random, without a plan or steady purpose",
+   "use": "desultory conversation, effort, reading; energy is there but no direction",
+   "confusable": "perfunctory (no effort), haphazard, cursory",
+   "example": "Guessing numbers at random is desultory work; writing the moment first gives it a plan.",
+   "created": "2026-12-03 (Lesson #32)",
+   "last_tested": "",
+   "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C093",
+   "track": "Q",
+   "box": 1,
+   "warn": 0,
+   "q": "When n items move from pile A to pile B, the gap (A − B) changes by ___? (one expression)",
+   "a": "A transfer takes n out of one pile and puts n into the other, so the gap A − B shrinks by 2n while the TOTAL stays fixed. Stamps: Ana 3x, Bo x, gap 2x; the gift closes it by 20, so 2x = 20, x = 10. Or use the fixed total: after the move A = 2B means 3B = total. Write the amounts in the photo taken AFTER the move (Ana − 10, Bo + 10), never the starting amounts.",
+   "key": "2n (A loses n, B gains n; the total stays the same)",
+   "created": "2026-12-03 (Lesson #32)",
+   "last_tested": "",
+   "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C094",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Which route skips the Senate's two-thirds treaty vote and rests on the president's OWN authority: executive agreement or executive order? (2 words)",
+   "a": "Two ways around the Senate's two-thirds vote: an executive agreement (the president acting alone) and a congressional-executive agreement (approved by a simple majority of both houses). An executive order is NOT an international agreement: it is a directive to the executive branch. Fresh card after the Dec 3 mini-lesson on C074 (parked after three misses; drill ✔ cold).",
+   "key": "executive agreement (an executive order is only a directive inside the executive branch; the other route is a congressional-executive agreement, simple majority of both houses)",
+   "created": "2026-12-03 (Lesson #32)",
+   "last_tested": "",
+   "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
    "status": "active"
   }
  ]
