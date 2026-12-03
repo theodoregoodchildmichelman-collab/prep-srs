@@ -29,7 +29,7 @@ Other commands: `backlog`, `show C032`, `split C032`, `park C032` / `unpark C032
 - **Third miss → parked.** On the third ✘ (review or retry) the card leaves review automatically; it is a mini-lesson cue. After the mini-lesson write a fresh one-question card and leave the old one parked. C052, C074, C085 parked 2026-12-03.
 - **Sweep (one-time, Dec 2026):** the cards made before the Nov 2 move and never graded since (40 on Dec 3) are kept out of `due` and cleared with `sweep` in two Friday sittings: all parts right cold → retired; `!` → retired; missed parts split off into Box 1.
 - **New cards:** at most 1 new C card per lesson while more than 20 are due (otherwise 2), made from misses only, one question each.
-- Review list: at most 10 C items, most overdue first; Box 1 / ⚠️ take at most 4 slots (⚠️ first); at least 2 tracks. Words: up to 15, most overdue first.
+- Review list: at most 10 C items, most overdue first; Box 1 / ⚠️ take at most 4 slots (⚠️ first); at least 2 tracks. Words: up to 15, most overdue first, **at least 5**: when fewer than 5 are due, `due` says how many new words to teach right in the word review (from the `05-vocab` queue: word · short meaning · one example, Theo writes his own sentence), then `add-v` each one.
 - Batch format unchanged: one numbered list, one reply (`1 b · 2 40 · 3 n?`, sure by default, `?` unsure, `!` too easy), one grading line; only ½ and ✘ get a one-line correction.
 - Tracks: L logic · E econ/systems · P ideas · Q quant · H US govt/history · W world history/affairs · G English usage · T test strategy · GQ GRE quant · GV GRE verbal · WR writing · V vocabulary. Timed-LR (TL) misses become L cards.
 

@@ -34,6 +34,8 @@ Rules (revised 2026-12-03 so answers he gets right count and the backlog can cle
   After the mini-lesson, write a fresh one-question card (add) and leave the old one parked.
   Sweep (--sweep, for cards untested since the Nov 2 move): correct cold after 6+ weeks -> retired;
   missed parts split off into Box 1. Box 2/3 waits get ±1/±3 days of spread.
+  Word review: at least 5 words. If fewer than 5 V cards are due, `due` says how many NEW words
+  to teach in the word review itself (from the 05-vocab queue), added with add-v afterwards.
   Review list: at most 10 C items, most overdue first; Box 1 / ⚠️ take at most 4 slots
   (⚠️ first); at least 2 tracks. V list: most overdue first.
 """
@@ -280,6 +282,11 @@ def cmd_due(a):
           "`grade ID half --missed 2,4` (splits it; only the missed parts come back). Retry round: srs.py retry.\n")
     for c in pc:
         print_card(c)
+    WORD_MIN = 5
+    if len(pv) < WORD_MIN:
+        print(f"** Word review: only {len(pv)} word(s) due. Top up with {WORD_MIN - len(pv)} NEW word(s) from the "
+              "05-vocab queue/bank: teach each in the list (word · short meaning · one example), he writes his own "
+              "sentence; then `add-v ... --lesson N` (Box 1, due next lesson). **\n")
     if pv:
         print("-- Vocab slot --\n")
     for c in pv:
