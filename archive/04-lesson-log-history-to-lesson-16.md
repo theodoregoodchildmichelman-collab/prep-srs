@@ -1,6 +1,14 @@
-# Lesson log: Lessons #1–#30 (archived 2026-11-06; #30 added 2026-12-03; #29 added 2026-12-01; #28 added 2026-11-30; #27 added 2026-11-29; #20 added 2026-11-12; #21 added 2026-11-16; #22 added 2026-11-17; #23 added 2026-11-18; #24 added 2026-11-23; #25 added 2026-11-27; #26 added 2026-11-27)
+# Lesson log: Lessons #1–#31 (archived 2026-11-06; #31 added 2026-12-05; #30 added 2026-12-03; #29 added 2026-12-01; #28 added 2026-11-30; #27 added 2026-11-29; #20 added 2026-11-12; #21 added 2026-11-16; #22 added 2026-11-17; #23 added 2026-11-18; #24 added 2026-11-23; #25 added 2026-11-27; #26 added 2026-11-27)
 
 _Moved verbatim from the "Lesson history" section of `claude/04-lesson-log.md` (version of 2026-11-02) to keep that doc short. Newest first. Per-card details are in `cards.json` (the history field); the per-lesson learner notes for Lessons #1–#13 are in `01-learner-profile-lesson-notes-to-lesson-13.md`._
+
+### Lesson #31 · Tue 2026-12-01 · Word review + Card review + C081 mini-lesson + Q5 exponents and growth + Glaucon fix + retry round (Block B WR3 and Block C did not run)
+- Opened 09:35 local; replies at 09:50 (word review), 10:13 (card review), 10:16, 10:19 (mini-lesson), 10:21 (Q5 pretest), then **13:21** (check, after a 3-hour gap), 13:37 (practice), 13:40 (explain-back), 13:50 (retry); active time about 60 minutes. Planned ~60 min ending ~10:40; trimmed at 10:13 (Block B and Block C moved to the next lesson since they carry no unit). Reminders: none due.
+- **Word review (15 V words):** ✔ 11; ½ V026 *probity*; ✘ V013 *prodigious*, V020 *ostensible*, V021 *trenchant* (skipped); all four ✔ in the retry.
+- **Card review (10 C):** ✔ C075, C080; ½ C052, C077, C074, C079, C085, C086; ✘ C051 ⚠️, C081 ⚠️.
+- **C081 mini-lesson** (staircase picture); **Q5** exponents and growth (rule of 72; check 3/3; practice 20,000 ✔, QC ✔, √72 ✔ / √98 ✘); **Glaucon fix** (C051).
+- **Retry round:** words ✔ 6; cards ✔ C051, C081, C077, C079, C086; ✘ C052, C074, C085.
+- New cards: C091, C092; V045 *nascent*, V046 *ephemeral*. (Full original entry text: see the Dec 3 version of `claude/04-lesson-log.md`.)
 
 ### Lesson #30 · Mon 2026-11-30 · Word review + Card review only (ended early: tired)
 - Opened 13:23 local; his replies came at 18:21 (word review) and 18:33 (card review), after which he ended the lesson ("so tired … just save the review"). Block A (Q5), Block B (WR3), Block C and the retry round did not run; they stay queued. Reminders: none due.
