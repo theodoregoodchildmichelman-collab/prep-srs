@@ -1,8 +1,8 @@
 {
  "meta": {
-  "next_c": 95,
+  "next_c": 96,
   "next_v": 52,
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)",
   "rules": "2026-12-03: one question per card (split on partial misses), boxes 1-3 (next lesson / +7 / +21), half moves up at half the wait, third miss parks"
  },
@@ -12,11 +12,11 @@
    "track": "L",
    "q": "\"The treaty fails unless the Senate consents.\" 1) Arrow? 2) Contrapositive? 3) Trap: (a) converse 'fails → no consent' (b) contrapositive (c) none. 4) Consent is (n)ecessary or (s)ufficient?",
    "a": "If the Senate does NOT consent → the treaty fails. Contrapositive: the treaty doesn't fail → the Senate consented. Trap: the converse, \"treaty fails → no consent\" (it could fail for other reasons). Rule: \"unless\" = \"if not\", with the result on the then-side. Senate consent is necessary, not sufficient.",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "created": "2026-10-01 (Lesson #1)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-02",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-10",
    "history": "✘ Lesson #1; ✔ Lessons #2, #3. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -38,6 +38,12 @@
      "lesson": 30,
      "conf": "sure",
      "note": "Nov 30: arrow, converse trap, necessary right; contrapositive skipped a 3rd time"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -51,11 +57,18 @@
    "box": 3,
    "warn": 0,
    "created": "2026-10-01 (Lesson #1)",
-   "last_tested": "2026-10-14",
-   "next_due": "2026-10-21",
+   "last_tested": "2026-12-05",
+   "next_due": "",
    "history": "logic right every time; the name of the rule failed five times, so naming was dropped (Lesson #11). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
    "key": "1 not hosted more than 5 years · 2 y"
   },
   {
@@ -67,10 +80,18 @@
    "warn": 0,
    "created": "2026-10-01 (Lesson #1)",
    "last_tested": "2026-10-05",
-   "next_due": "2026-10-12",
-   "history": "✔ Lessons #1–#3, #6. Link: C028, C029, C046. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✔ Lessons #1–#3, #6. Link: C028, C029, C046. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C003.1, C003.2, C003.3. 2026-12-05: Dec 5: argued 'switching back lowers satisfaction by the full gap' = the key. Not necessary: the effect could persist after switching back and the argument still holds.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 negate · 2 satisfaction not due entirely to other differences · 3 n"
   },
   {
@@ -82,10 +103,18 @@
    "warn": 0,
    "created": "2026-10-01 (Lesson #1)",
    "last_tested": "2026-10-05",
-   "next_due": "2026-10-12",
-   "history": "✔ Lessons #1–#3. PT 1: picked a \"does not depend in any way\" choice over a hedged one (see C032). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✔ Lessons #1–#3. PT 1: picked a \"does not depend in any way\" choice over a hedged one (see C032). 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C004.1, C004.2, C004.3.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 b · 2 detail promoted to main point · 3 lose"
   },
   {
@@ -97,10 +126,18 @@
    "warn": 0,
    "created": "2026-10-02 (Lesson #2)",
    "last_tested": "2026-10-11",
-   "next_due": "2026-10-19",
-   "history": "✘ Lessons #2, #3; ✔ Lessons #4, #8. Right on fresh \"unless\" items since. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lessons #2, #3; ✔ Lessons #4, #8. Right on fresh \"unless\" items since. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C005.1, C005.2, C005.3.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 ii · 2 fails → border closed · 3 inverse"
   },
   {
@@ -112,10 +149,18 @@
    "warn": 0,
    "created": "2026-10-02 (Lesson #2)",
    "last_tested": "2026-10-12",
-   "next_due": "2026-10-19",
-   "history": "✘ Lessons #2–#4; ✔3 Lessons #5, #6, #9. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lessons #2–#4; ✔3 Lessons #5, #6, #9. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C006.1, C006.2.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [1, 2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 3/5 × 2/4 = 3/10 (30%) · 2 b"
   },
   {
@@ -127,10 +172,18 @@
    "warn": 0,
    "created": "2026-10-02 (Lesson #2)",
    "last_tested": "2026-10-08",
-   "next_due": "2026-10-15",
-   "history": "✘ Lesson #2; ✔ Lessons #3, #5, #6. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lesson #2; ✔ Lessons #3, #5, #6. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C007.1, C007.2, C007.3, C007.4.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 b · 2 dangling modifier · 3 n · 4 who is doing the -ing?"
   },
   {
@@ -142,10 +195,18 @@
    "warn": 0,
    "created": "2026-10-02 (Lesson #2)",
    "last_tested": "2026-10-16",
-   "next_due": "2026-10-19",
-   "history": "✔ Lessons #3, #5; ½ conf 3 in Lesson #13 (mechanism thin, no price range). Ask for a number next time. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✔ Lessons #3, #5; ½ conf 3 in Lesson #13 (mechanism thin, no price range). Ask for a number next time. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C008.1, C008.2, C008.3, C008.4.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 Y · 2 X · 3 b · 4 between the two opportunity costs"
   },
   {
@@ -157,10 +218,18 @@
    "warn": 0,
    "created": "2026-10-05 (Lesson #3)",
    "last_tested": "2026-10-14",
-   "next_due": "2026-10-21",
-   "history": "✘ Lesson #3; ✔ Lessons #4, #5, #6, #9, #11. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lesson #3; ✔ Lessons #4, #5, #6, #9, #11. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C009.1, C009.2, C009.3, C009.4.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [4]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 enter → clearance · 2 no clearance → can't enter · 3 inverse · 4 n"
   },
   {
@@ -195,10 +264,18 @@
    "warn": 0,
    "created": "2026-10-05 (Lesson #3)",
    "last_tested": "2026-10-10",
-   "next_due": "2026-10-13",
-   "history": "✘ Lesson #3; ½ Lessons #4–#6 (Supremacy Clause not named); ✔ Lesson #7. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lesson #3; ½ Lessons #4–#6 (Supremacy Clause not named); ✔ Lesson #7. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C011.1, C011.2, C011.3.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [1, 2, 3]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 Congress may charter a bank; Necessary and Proper (implied powers) · 2 states can't tax federal bank; Supremacy · 3 Marshall"
   },
   {
@@ -210,10 +287,18 @@
    "warn": 0,
    "created": "2026-10-06 (Lesson #4)",
    "last_tested": "2026-10-12",
-   "next_due": "2026-10-19",
-   "history": "✔ Lessons #4, #5, #6, #9. Habits: write the numbers, check the direction of the trade. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✔ Lessons #4, #5, #6, #9. Habits: write the numbers, check the direction of the trade. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C012.1, C012.2, C012.3, C012.4.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [4]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 write each opportunity cost · 2 A 2, B 3 · 3 A · 4 between 2 and 3"
   },
   {
@@ -224,11 +309,18 @@
    "box": 2,
    "warn": 0,
    "created": "2026-10-06 (Lesson #4)",
-   "last_tested": "2026-10-10",
-   "next_due": "2026-10-13",
+   "last_tested": "2026-12-05",
+   "next_due": "",
    "history": "✘ Lessons #4, #6 (the converse); ½ Lesson #5; ✔ Lesson #7 (plain words: result and exception). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
    "key": "1 not walk out → talks continue · 2 sign → approval · 3 unless"
   },
   {
@@ -239,11 +331,18 @@
    "box": 3,
    "warn": 0,
    "created": "2026-10-06 (Lesson #4)",
-   "last_tested": "2026-10-11",
-   "next_due": "2026-10-19",
+   "last_tested": "2026-12-05",
+   "next_due": "",
    "history": "✔ Lessons #4, #5, #8. Ally half not yet asked. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
    "key": "1 y · 2 opportunity cost · 3 a · 4 burden-sharing"
   },
   {
@@ -284,10 +383,18 @@
    "warn": 0,
    "created": "2026-10-08 (Lesson #5)",
    "last_tested": "2026-10-14",
-   "next_due": "2026-10-19",
-   "history": "½ Lessons #6–#8 (label swap); ✔ Lesson #11, whole card cold. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "½ Lessons #6–#8 (label swap); ✔ Lesson #11, whole card cold. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C016.1, C016.2, C016.3, C016.4. 2026-12-05: Dec 5: swapped n/s twice; complained wording ambiguous (perspective). Rephrase: 'the definition is not ENOUGH (s) / not REQUIRED (n)'.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [2, 3, 4]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 define, counterexample, refine/repeat · 2 s (not sufficient) · 3 n (not necessary) · 4 aporia"
   },
   {
@@ -299,10 +406,18 @@
    "warn": 0,
    "created": "2026-10-08 (Lesson #5)",
    "last_tested": "2026-10-10",
-   "next_due": "2026-10-13",
-   "history": "✘ Lesson #6; ✔2.8 Lesson #7. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lesson #6; ✔2.8 Lesson #7. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C017.1, C017.2, C017.3.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [1]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 talks stop → walked out · 2 y · 3 b"
   },
   {
@@ -313,11 +428,18 @@
    "box": 3,
    "warn": 0,
    "created": "2026-10-09 (Lesson #6)",
-   "last_tested": "2026-10-11",
-   "next_due": "2026-10-19",
+   "last_tested": "2026-12-05",
+   "next_due": "",
    "history": "✘ Lesson #6; ✔ Lesson #7; ✔3 Lesson #8. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
    "key": "1 neither is Political · 2 2/5 × 1/4 = 1/10 · 3 9/10 (90%)"
   },
   {
@@ -329,10 +451,18 @@
    "warn": 0,
    "created": "2026-10-09 (Lesson #6)",
    "last_tested": "2026-10-15",
-   "next_due": "2026-10-22",
-   "history": "✔3 Lesson #7; ½ Lesson #8; ✔ Lesson #12. Nov 1: his own wording of converse/inverse was muddled in a trap discussion; Nov 2: he named \"converse\" correctly for the ambassador choice (ii). Retest with arrows. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✔3 Lesson #7; ½ Lesson #8; ✔ Lesson #12. Nov 1: his own wording of converse/inverse was muddled in a trap discussion; Nov 2: he named \"converse\" correctly for the ambassador choice (ii). Retest with arrows. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C019.1, C019.2, C019.3, C019.4.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [3]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 stays open → no revocation · 2 revocation → doesn't stay open · 3 doesn't stay open → revocation · 4 contrapositive"
   },
   {
@@ -344,10 +474,18 @@
    "warn": 0,
    "created": "2026-10-09 (Lesson #6)",
    "last_tested": "2026-10-14",
-   "next_due": "2026-10-21",
-   "history": "✘ Lesson #6; ✔ Lessons #7, #11. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lesson #6; ✔ Lessons #7, #11. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C020.1, C020.2, C020.3.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [1, 2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 2/5 · 2 cancel · 3 n (0.667)"
   },
   {
@@ -359,10 +497,18 @@
    "warn": 0,
    "created": "2026-10-10 (Lesson #7)",
    "last_tested": "2026-10-11",
-   "next_due": "2026-10-14",
-   "history": "✔ Lessons #7, #8. Names of the moves still unstable in use. PT 1: a parallel-flaw item that ran the arrow backward (C030). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✔ Lessons #7, #8. Names of the moves still unstable in use. PT 1: a parallel-flaw item that ran the arrow backward (C030). 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C021.1, C021.2, C021.3, C021.4.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [2, 3]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 valid (affirming antecedent) · 2 valid (contrapositive) · 3 invalid (affirming consequent/converse) · 4 invalid (denying antecedent/inverse)"
   },
   {
@@ -374,10 +520,18 @@
    "warn": 0,
    "created": "2026-10-10 (Lesson #7)",
    "last_tested": "2026-10-11",
-   "next_due": "2026-10-14",
-   "history": "✘ Lesson #7; ✔2.8 Lesson #8; later slips in cold written arrows with \"only\" (C025, C033). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✘ Lesson #7; ✔2.8 Lesson #8; later slips in cold written arrows with \"only\" (C025, C033). 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C022.1, C022.2, C022.3, C022.4.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [4]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 grant → audit · 2 n · 3 2 · 4 can the result happen without X?"
   },
   {
@@ -389,10 +543,18 @@
    "warn": 0,
    "created": "2026-10-10 (Lesson #7)",
    "last_tested": "2026-10-11",
-   "next_due": "2026-10-14",
-   "history": "✔3 Lesson #8. Reused in L16 (the river picture, C057). 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "next_due": "",
+   "history": "✔3 Lesson #8. Reused in L16 (the river picture, C057). 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-05: split into C023.1, C023.2, C023.3.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": " [missed parts [1, 2]; split]"
+    }
+   ],
+   "status": "split",
    "key": "1 n · 2 end, start · 3 backward"
   },
   {
@@ -403,11 +565,18 @@
    "box": 2,
    "warn": 0,
    "created": "2026-10-11 (Lesson #8)",
-   "last_tested": "2026-10-15",
-   "next_due": "2026-10-19",
+   "last_tested": "2026-12-05",
+   "next_due": "",
    "history": "✘ at conf 3 ×2 in Lessons #8–#9 (⚠️ cleared); ✔3 Lessons #10, #11, #12. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
-   "log": [],
-   "status": "active",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
    "key": "1 y · 2 16 · 3 16 + 16 − 30 = 2 · 4 n"
   },
   {
@@ -848,8 +1017,8 @@
    "warn": 0,
    "created": "2026-10-19 (Lesson #14)",
    "last_tested": "2026-11-22",
-   "next_due": "2026-11-25",
-   "history": "seeded by the GV1 set (item 3 ✘ at conf 3: *preclude* for *vitiate*, no predicted word). Lesson #15: the forged-seal cloze ✔ in the V slot (not a scheduled test). Extended to two blanks in C059. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "next_due": "",
+   "history": "seeded by the GV1 set (item 3 ✘ at conf 3: *preclude* for *vitiate*, no predicted word). Lesson #15: the forged-seal cloze ✔ in the V slot (not a scheduled test). Extended to two blanks in C059. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-04: split into C045.1, C045.2, C045.3.",
    "log": [
     {
      "date": "2026-11-03",
@@ -875,9 +1044,16 @@
      "result": "✔",
      "lesson": 26,
      "note": "Own-word prediction named, vitiate, preclude/obviate meanings all right."
+    },
+    {
+     "date": "2026-12-04",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: step 2 (write your own word first) skipped; vitiate and the other two meanings right [missed parts [1]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 write your own word first · 2 b · 3 preclude = rule out in advance; obviate = remove a need"
   },
   {
@@ -982,8 +1158,8 @@
    "warn": 0,
    "created": "2026-10-20 (Lesson #15)",
    "last_tested": "2026-11-10",
-   "next_due": "2026-11-13",
-   "history": "conclusion without the hedge \"barely\" (Lessons #15, #16, three runs); the overreach named only after prompting. **Nov 2 (cold, unrated): ½** he took the rebuttal \"that claim is mistaken\" as the main conclusion ✔ but gave neither its content nor the hedge (\"barely\"), and did not explain why \"always\" overreaches. Box 1. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "next_due": "",
+   "history": "conclusion without the hedge \"barely\" (Lessons #15, #16, three runs); the overreach named only after prompting. **Nov 2 (cold, unrated): ½** he took the rebuttal \"that claim is mistaken\" as the main conclusion ✔ but gave neither its content nor the hedge (\"barely\"), and did not explain why \"always\" overreaches. Box 1. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-04: split into C049.1, C049.2, C049.3.",
    "log": [
     {
      "date": "2026-11-04",
@@ -997,9 +1173,16 @@
      "lesson": 22,
      "conf": "sure",
      "note": "Nov 10: conclusion with hedge ok; 'always' wrong via 'barely' (some movement); missing the key word 'can' = author claims possibility in this case, not a law; said demand somewhat elastic, text says inelastic"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: hedge dropped again in 6a (said 'will not cut pump prices'; key: won't noticeably lower). Treasury cost = side point, trap = overreach right. [missed parts [1]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 suspending the tax won't noticeably lower pump prices · 2 aside · 3 overreach from a hedge"
   },
   {
@@ -1167,8 +1350,8 @@
    "warn": 0,
    "created": "2026-11-01 (Lesson #17)",
    "last_tested": "2026-11-03",
-   "next_due": "2026-11-06",
-   "history": "seeded by the TL1 Q1 ✔ (conclusion, assumption, \"public funds\" called a red herring; about 75 seconds). Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: #32 Q lacked the stimulus (Theo: nothing to answer from); conceded, no credit either way; question rewritten with the full argument",
+   "next_due": "",
+   "history": "seeded by the TL1 Q1 ✔ (conclusion, assumption, \"public funds\" called a red herring; about 75 seconds). Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: #32 Q lacked the stimulus (Theo: nothing to answer from); conceded, no credit either way; question rewritten with the full argument 2026-12-04: split into C054.1, C054.2, C054.3, C054.4.",
    "log": [
     {
      "date": "2026-11-03",
@@ -1176,9 +1359,16 @@
      "lesson": 19,
      "conf": "sure",
      "note": "conclusion (first said the assumption, self-corrected), assumption right; gap stated as a question, pays vs benefits term shift not named"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: conclusion, assumption right; pays vs benefits contrast shown in own words; trap not named (restates a premise) [missed parts [4]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 don't build the tunnel · 2 who benefits → who pays · 3 benefits go mainly to the wealthy · 4 restates a premise"
   },
   {
@@ -1236,11 +1426,11 @@
    "track": "L",
    "q": "\"Course → night shift. Priya has worked here 3 years. So Priya gets the night shift.\" 1) Add what (an arrow)? 2) Is a too-strong rule a flaw on these items? y/n 3) Two real traps (1 word each)?",
    "a": "A sufficient assumption is ENOUGH: added to the premises, the conclusion MUST follow with no gap left. Method: write the conclusion; find the term the premises never connect (the course is never tied to three years); the answer is the arrow that joins them in the right direction. Chain: worked 3 years → completed the course → night shift; add \"anyone who has worked over a year completes the course\" (or \"Priya completed the course\"). River picture: the premises leave you on one bank, the rule is one stepping stone, the bridge is the missing stone (the chain rule, C023). A sweeping rule is fine if it delivers; the traps are the converse/inverse and answers that are only necessary. Links: C028 (necessary), C030, C058.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-11-02 (Lesson #18)",
-   "last_tested": "2026-11-16",
-   "next_due": "2026-11-19",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-28",
    "history": "seeded by the Lesson #18 pretest ✔ conf 3 (his own bridge: \"anyone who has worked over a year completes the safety course\"). Original item. His own words for the contrast: sufficient = the bridge to the other bank; necessary = the keystone that, if removed, breaks the argument. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1260,6 +1450,12 @@
      "result": "✔",
      "lesson": 23,
      "note": "Nov 16 regrade after pushback: his addition (worked over a year -> night shift) is a valid sufficient assumption and answered what was asked; the LSAT answer would join course and years worked, which he knows (Nov 2 pretest)"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -1978,8 +2174,8 @@
    "a": "The 80-sack gap is a shortage (a paucity at the capped price): 140 wanted minus 60 supplied. It splits into 40 sacks that used to trade (100 to 60, the lost trades) plus 40 from new buyers the low price pulled in. Deadweight loss is the surplus (gains, in coins) from the lost trades: farmer and buyer would both have gained and no longer trade. A ceiling below equilibrium makes a shortage; a floor above it makes a surplus (a plethora).",
    "created": "2026-11-03 (Lesson #19)",
    "last_tested": "2026-11-30",
-   "next_due": "2026-12-01",
-   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: #32 refresher (market-day story) done; check on a variant (ceiling 7: supply 70, demand 130) 4/4: shortage 60, lost trades 30, new buyers 30, DWL in coins. Card itself not graded today.",
+   "next_due": "",
+   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-03: #32 refresher (market-day story) done; check on a variant (ceiling 7: supply 70, demand 130) 4/4: shortage 60, lost trades 30, new buyers 30, DWL in coins. Card itself not graded today. 2026-12-04: split into C060.1, C060.2, C060.3, C060.4.",
    "log": [
     {
      "date": "2026-11-10",
@@ -2007,9 +2203,16 @@
      "lesson": 30,
      "conf": "unsure",
      "note": "Nov 30: 'market inefficiency', 8 lost trades, 9c/9d skipped; asked for a refresher mini-lesson on price ceilings"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: lost trades said 80 (that is the shortage); key 40 (the 100->60 drop). Shortage, new buyers 40, DWL c right. [missed parts [2]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 shortage · 2 40 · 3 40 · 4 c"
   },
   {
@@ -2332,8 +2535,8 @@
    "a": "It refutes an extreme reading ('always') nobody asked about; the prompt only says 'ahead of' when they conflict. Answer the claim as stated, in its moderate form, and take a position on WHEN. Test every example: does it support the point you use it for? (Soviet utopia/Holodomor shows ideology plus dictatorship, not future-focus as such; global warming is a case for government action, so the 'except when' needs one line on why it does not swallow the rule.) Also keep the essay consistent: if future-focus is 'incompatible with democracy', do not later propose persuading citizens to act for their grandchildren.",
    "created": "2026-11-06 (Lesson #21)",
    "last_tested": "2026-11-30",
-   "next_due": "2026-12-02",
-   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
+   "next_due": "",
+   "history": "2026-11-18: rewritten as a quick-answer card (old question in archive). 2026-12-04: split into C066.1, C066.2, C066.3.",
    "log": [
     {
      "date": "2026-11-17",
@@ -2360,9 +2563,16 @@
      "lesson": 30,
      "conf": "unsure",
      "note": "Nov 30: 10a 'always' right; 10b and 10c off (said shaky); key: take a position on WHEN; does the example support the point"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "½",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: 'always' right; WHEN accepted as 'qualified thesis with an exception'; example test answered as 'a test for the exception' instead of 'does it support the point you use it for?' [missed parts [3]; split]"
     }
    ],
-   "status": "active",
+   "status": "split",
    "key": "1 always/extreme · 2 take a position on WHEN · 3 does it support the point you use it for?"
   },
   {
@@ -2398,13 +2608,13 @@
   {
    "id": "C068",
    "track": "L",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "q": "Critic: X is a waste (low count). Author: count was taken in exam week, so it can't show X is a waste, so the council should wait. 1) Main conclusion? 2) Role of 'it can't show X is a waste': C / I / P / O? 3) Can a concession be the conclusion? y/n",
    "a": "Label each sentence C (main conclusion), I (intermediate conclusion: supported, and supports another), P (premise), O (opposing view or concession). Main conclusion = the sentence everything else is a reason for (here: the council should wait). The count-cannot-show sentence is an INTERMEDIATE conclusion (exam week supports it, it supports wait). A reported view (Some say X) belongs to the speaker, not the author; the author's This is mistaken is the conclusion, with the author's hedge (not always). A concession (of course, granted) limits the claim, is never the conclusion, and is answered by the but after it. Nov 10: he picked the intermediate step as the main conclusion (not necessarily a waste).",
    "created": "2026-11-12 (Lesson #22)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-23",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-24",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2413,6 +2623,12 @@
      "lesson": 25,
      "conf": "sure",
      "note": "Main conclusion (council should wait) and test ('sentence all others support') right; role of count-cannot-show given as supporting the main conclusion, did not say it is itself supported by exam week (intermediate)."
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -2421,13 +2637,13 @@
   {
    "id": "C069",
    "track": "E",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "q": "1) Stock (≤4 words)? Flow (≤4 words)? 2) Debt 30T, deficit fell 1.5T → 1.0T: did the debt fall by a third? y/n What did it do? 3) Lake loses 1M L/month; outflow cut by 0.5M: still shrinking? y/n",
    "a": "Stock = an amount at one moment (a level you can photograph); flow = an amount PER UNIT OF TIME (a rate). A stock changes only through its flows: new = old + inflow - outflow, times the time elapsed. The deficit (flow) fell by a third, but the debt (stock) still rose by 1 trillion; debt falls only when the flow turns negative (a surplus). The lake still shrinks, at half the pace (-0.5 a month): cutting an outflow slows the loss, it does not reverse it. Nov 12: he gave stock = fixed amount and flow = moving money, without per unit of time or the link.",
    "created": "2026-11-12 (Lesson #22)",
-   "last_tested": "2026-11-18",
-   "next_due": "2026-11-23",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-24",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2435,6 +2651,12 @@
      "result": "✔",
      "lesson": 25,
      "note": "Stock = snapshot, flow = rate; politician wrong because the deficit (flow) fell a third, not the debt (stock). Missing: debt still rose 1 trillion; falls only with a surplus."
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -3394,7 +3616,7 @@
   {
    "id": "V039",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "prevaricate",
    "meaning": "to speak evasively to dodge the truth, without quite lying",
@@ -3402,14 +3624,20 @@
    "confusable": "equivocate (ambiguous wording, close), lie (flat falsehood)",
    "example": "Asked how the 200 were chosen, the mayor prevaricated.",
    "created": "2026-11-27 (Lesson #27)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-23",
    "history": "",
    "log": [
     {
      "date": "2026-11-30",
      "result": "✔",
      "lesson": 30,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
      "format": "produce"
     }
    ],
@@ -3418,7 +3646,7 @@
   {
    "id": "V040",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "pedantic",
    "meaning": "fussy about minor details or rules, often to show off precision",
@@ -3426,14 +3654,20 @@
    "confusable": "meticulous (approving, the detail matters), punctilious (careful about etiquette)",
    "example": "Calling the market objection pedantic was wrong: the bias changes the answer.",
    "created": "2026-11-27 (Lesson #27)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-23",
    "history": "",
    "log": [
     {
      "date": "2026-11-30",
      "result": "✔",
      "lesson": 30,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
      "format": "produce"
     }
    ],
@@ -3487,7 +3721,7 @@
   {
    "id": "V041",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "profligate",
    "meaning": "recklessly wasteful, esp. with money or resources",
@@ -3495,14 +3729,20 @@
    "confusable": "parsimonious (opposite), prodigal (similar), munificent (generous, approving)",
    "example": "Herders on an open commons are profligate with grass no one owns.",
    "created": "2026-11-27 (Lesson #28)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-28",
    "history": "",
    "log": [
     {
      "date": "2026-11-30",
      "result": "✔",
      "lesson": 30,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
      "format": "produce"
     }
    ],
@@ -3587,7 +3827,7 @@
   {
    "id": "V043",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "propitiate",
    "meaning": "win over a hostile or powerful party with a gift or concession",
@@ -3595,14 +3835,20 @@
    "confusable": "placate, mollify, appease",
    "example": "He propitiated his powerful neighbor with a month of free food.",
    "created": "2026-11-29 (Lesson #29)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-28",
    "history": "",
    "log": [
     {
      "date": "2026-11-30",
      "result": "✔",
      "lesson": 30,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
      "format": "produce"
     }
    ],
@@ -3611,7 +3857,7 @@
   {
    "id": "V044",
    "track": "V",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "word": "recalcitrant",
    "meaning": "stubbornly resisting authority or control",
@@ -3619,14 +3865,20 @@
    "confusable": "obdurate, truculent, refractory",
    "example": "The recalcitrant citizen would not obey even the sovereign.",
    "created": "2026-11-29 (Lesson #29)",
-   "last_tested": "2026-11-30",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-28",
    "history": "",
    "log": [
     {
      "date": "2026-11-30",
      "result": "✔",
      "lesson": 30,
+     "format": "produce"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
      "format": "produce"
     }
    ],
@@ -3635,16 +3887,23 @@
   {
    "id": "C091",
    "track": "Q",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "1) Rule of 72: years to double = ? 2) At 6%, doubling time? 3) 5,000 growing 6% a year, size after 24 years? 4) Is 8% a year for 9 years the same as 72% growth? y/n",
    "a": "Compounding multiplies: start x (1+r)^n, so each year earns interest on the interest (a reinforcing loop). Rule of 72: years to double = 72 / rate in percent (works roughly 4-15%): 6% -> 12 years, 8% -> 9 years, 3% -> 24 years. Run backwards: needed rate = 72 / years (doubling twice in 18 years = 9 years each = 8%). 24 years at 6% = two doublings: 5,000 -> 10,000 -> 20,000. Never add the rates (8% for 9 years is about 99.9%, not 72%): 1.08^9 is about 2.0.",
    "key": "1 72 ÷ rate · 2 12 years · 3 20,000 · 4 n",
    "created": "2026-12-01 (Lesson #31)",
-   "last_tested": "",
-   "next_due": "2026-12-02",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-11",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
    "status": "active"
   },
   {
@@ -3713,7 +3972,7 @@
   {
    "id": "V047",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "placate",
    "meaning": "to calm someone's anger by giving something up or giving ground",
@@ -3721,16 +3980,23 @@
    "confusable": "mollify (softer, no concession needed), propitiate (win over a powerful figure), appease",
    "example": "The mayor placated the angry crowd by promising to reopen the library.",
    "created": "2026-12-03 (Lesson #32)",
-   "last_tested": "",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-10",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
    "id": "V048",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "mollify",
    "meaning": "to soften someone's anger or anxiety; soothe",
@@ -3738,16 +4004,23 @@
    "confusable": "placate (gives something up), appease, pacify",
    "example": "A warm, sincere apology mollified the customer.",
    "created": "2026-12-03 (Lesson #32)",
-   "last_tested": "",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-10",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
    "id": "V049",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "obdurate",
    "meaning": "stubbornly unmoved; refusing to change one's mind or yield",
@@ -3755,10 +4028,17 @@
    "confusable": "recalcitrant (resists authority or control), obstinate, intransigent",
    "example": "The senator stayed obdurate through weeks of pleading.",
    "created": "2026-12-03 (Lesson #32)",
-   "last_tested": "",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-14",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -4224,7 +4504,7 @@
   {
    "id": "V050",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "perfunctory",
    "meaning": "done with minimal effort, just going through the motions",
@@ -4232,16 +4512,23 @@
    "confusable": "desultory (random, no plan), cursory (quick), pro forma",
    "example": "A perfunctory check that skips plugging the numbers back in will not catch a slip.",
    "created": "2026-12-03 (Lesson #32)",
-   "last_tested": "",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-10",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
    "id": "V051",
    "track": "V",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "word": "desultory",
    "meaning": "jumping around at random, without a plan or steady purpose",
@@ -4249,10 +4536,17 @@
    "confusable": "perfunctory (no effort), haphazard, cursory",
    "example": "Guessing numbers at random is desultory work; writing the moment first gives it a plan.",
    "created": "2026-12-03 (Lesson #32)",
-   "last_tested": "",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-10",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "format": "produce"
+    }
+   ],
    "status": "active"
   },
   {
@@ -4281,6 +4575,1868 @@
    "created": "2026-12-03 (Lesson #32)",
    "last_tested": "",
    "next_due": "2026-12-04",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C060.1",
+   "track": "E",
+   "box": 2,
+   "warn": 0,
+   "q": "Grain sells 100 sacks at 10; a ceiling of 6 → supply 60, demand 140. The 80-sack gap is a?",
+   "key": "shortage",
+   "a": "The 80-sack gap is a shortage (a paucity at the capped price): 140 wanted minus 60 supplied. It splits into 40 sacks that used to trade (100 to 60, the lost trades) plus 40 from new buyers the low price pulled in. Deadweight loss is the surplus (gains, in coins) from the lost trades: farmer and buyer would both have gained and no longer trade. A ceiling below equilibrium makes a shortage; a floor above it makes a surplus (a plethora).",
+   "created": "2026-12-04 (split from C060)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-11",
+   "history": "Part 1 of C060.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: lost trades said 80 (that is the shortage); key 40 (the 100->60 drop). Shortage, new buyers 40, DWL c right."
+    }
+   ],
+   "status": "active",
+   "parent": "C060"
+  },
+  {
+   "id": "C060.2",
+   "track": "E",
+   "box": 2,
+   "warn": 0,
+   "q": "Grain sells 100 sacks at 10; a ceiling of 6 → supply 60, demand 140. Lost trades (number)?",
+   "key": "40",
+   "a": "The 80-sack gap is a shortage (a paucity at the capped price): 140 wanted minus 60 supplied. It splits into 40 sacks that used to trade (100 to 60, the lost trades) plus 40 from new buyers the low price pulled in. Deadweight loss is the surplus (gains, in coins) from the lost trades: farmer and buyer would both have gained and no longer trade. A ceiling below equilibrium makes a shortage; a floor above it makes a surplus (a plethora).",
+   "created": "2026-12-04 (split from C060)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-14",
+   "history": "Part 2 of C060.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: lost trades said 80 (that is the shortage); key 40 (the 100->60 drop). Shortage, new buyers 40, DWL c right."
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C060"
+  },
+  {
+   "id": "C060.3",
+   "track": "E",
+   "box": 2,
+   "warn": 0,
+   "q": "Grain sells 100 sacks at 10; a ceiling of 6 → supply 60, demand 140. New buyers (number)?",
+   "key": "40",
+   "a": "The 80-sack gap is a shortage (a paucity at the capped price): 140 wanted minus 60 supplied. It splits into 40 sacks that used to trade (100 to 60, the lost trades) plus 40 from new buyers the low price pulled in. Deadweight loss is the surplus (gains, in coins) from the lost trades: farmer and buyer would both have gained and no longer trade. A ceiling below equilibrium makes a shortage; a floor above it makes a surplus (a plethora).",
+   "created": "2026-12-04 (split from C060)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-14",
+   "history": "Part 3 of C060.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: lost trades said 80 (that is the shortage); key 40 (the 100->60 drop). Shortage, new buyers 40, DWL c right."
+    }
+   ],
+   "status": "active",
+   "parent": "C060"
+  },
+  {
+   "id": "C060.4",
+   "track": "E",
+   "box": 2,
+   "warn": 0,
+   "q": "Grain sells 100 sacks at 10; a ceiling of 6 → supply 60, demand 140. Deadweight loss = (a) the lost trades (b) the shortage (c) the gains lost on the lost trades?",
+   "key": "c",
+   "a": "The 80-sack gap is a shortage (a paucity at the capped price): 140 wanted minus 60 supplied. It splits into 40 sacks that used to trade (100 to 60, the lost trades) plus 40 from new buyers the low price pulled in. Deadweight loss is the surplus (gains, in coins) from the lost trades: farmer and buyer would both have gained and no longer trade. A ceiling below equilibrium makes a shortage; a floor above it makes a surplus (a plethora).",
+   "created": "2026-12-04 (split from C060)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-11",
+   "history": "Part 4 of C060.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: lost trades said 80 (that is the shortage); key 40 (the 100->60 drop). Shortage, new buyers 40, DWL c right."
+    }
+   ],
+   "status": "active",
+   "parent": "C060"
+  },
+  {
+   "id": "C066.1",
+   "track": "WR",
+   "box": 2,
+   "warn": 0,
+   "q": "Prompt: put X AHEAD OF Y. 'If they always did it, no one would be served' attacks which reading (1 word)?",
+   "key": "always/extreme",
+   "a": "It refutes an extreme reading ('always') nobody asked about; the prompt only says 'ahead of' when they conflict. Answer the claim as stated, in its moderate form, and take a position on WHEN. Test every example: does it support the point you use it for? (Soviet utopia/Holodomor shows ideology plus dictatorship, not future-focus as such; global warming is a case for government action, so the 'except when' needs one line on why it does not swallow the rule.) Also keep the essay consistent: if future-focus is 'incompatible with democracy', do not later propose persuading citizens to act for their grandchildren.",
+   "created": "2026-12-04 (split from C066)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-14",
+   "history": "Part 1 of C066.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: 'always' right; WHEN accepted as 'qualified thesis with an exception'; example test answered as 'a test for the exception' instead of 'does it support the point you use it for?'"
+    }
+   ],
+   "status": "active",
+   "parent": "C066"
+  },
+  {
+   "id": "C066.2",
+   "track": "WR",
+   "box": 2,
+   "warn": 0,
+   "q": "Prompt: put X AHEAD OF Y. Better move (≤6 words)?",
+   "key": "take a position on WHEN",
+   "a": "It refutes an extreme reading ('always') nobody asked about; the prompt only says 'ahead of' when they conflict. Answer the claim as stated, in its moderate form, and take a position on WHEN. Test every example: does it support the point you use it for? (Soviet utopia/Holodomor shows ideology plus dictatorship, not future-focus as such; global warming is a case for government action, so the 'except when' needs one line on why it does not swallow the rule.) Also keep the essay consistent: if future-focus is 'incompatible with democracy', do not later propose persuading citizens to act for their grandchildren.",
+   "created": "2026-12-04 (split from C066)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-11",
+   "history": "Part 2 of C066.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: 'always' right; WHEN accepted as 'qualified thesis with an exception'; example test answered as 'a test for the exception' instead of 'does it support the point you use it for?'"
+    }
+   ],
+   "status": "active",
+   "parent": "C066"
+  },
+  {
+   "id": "C066.3",
+   "track": "WR",
+   "box": 2,
+   "warn": 0,
+   "q": "Prompt: put X AHEAD OF Y. Example test (≤8 words)?",
+   "key": "does it support the point you use it for?",
+   "a": "It refutes an extreme reading ('always') nobody asked about; the prompt only says 'ahead of' when they conflict. Answer the claim as stated, in its moderate form, and take a position on WHEN. Test every example: does it support the point you use it for? (Soviet utopia/Holodomor shows ideology plus dictatorship, not future-focus as such; global warming is a case for government action, so the 'except when' needs one line on why it does not swallow the rule.) Also keep the essay consistent: if future-focus is 'incompatible with democracy', do not later propose persuading citizens to act for their grandchildren.",
+   "created": "2026-12-04 (split from C066)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-14",
+   "history": "Part 3 of C066.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: 'always' right; WHEN accepted as 'qualified thesis with an exception'; example test answered as 'a test for the exception' instead of 'does it support the point you use it for?'"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C066"
+  },
+  {
+   "id": "C054.1",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Argument: 'Public money should not fund projects whose benefits go mainly to the wealthy. The Harbor Tunnel would be paid for entirely out of public funds. So the Harbor Tunnel should not be built.' Conclusion (≤6 words)?",
+   "key": "don't build the tunnel",
+   "a": "Conclusion: the government should not build the Harbor Tunnel (the clause after \"Thus\"). Gap: the rule is about who BENEFITS; the evidence is about who PAYS. Necessary assumption: the tunnel's benefits would go mainly to people who are already wealthy. Negation: the benefits would not go mainly to the wealthy, so the rule does not apply and the conclusion collapses. \"Paid entirely out of public funds\" restates the premise (trap type 4). Look for a term in the conclusion or the rule that the premises never mention.",
+   "created": "2026-12-04 (split from C054)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-24",
+   "history": "Part 1 of C054.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: conclusion, assumption right; pays vs benefits contrast shown in own words; trap not named (restates a premise)"
+    }
+   ],
+   "status": "active",
+   "parent": "C054"
+  },
+  {
+   "id": "C054.2",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Argument: 'Public money should not fund projects whose benefits go mainly to the wealthy. The Harbor Tunnel would be paid for entirely out of public funds. So the Harbor Tunnel should not be built.' The term shift (2 words → 2 words)?",
+   "key": "who benefits → who pays",
+   "a": "Conclusion: the government should not build the Harbor Tunnel (the clause after \"Thus\"). Gap: the rule is about who BENEFITS; the evidence is about who PAYS. Necessary assumption: the tunnel's benefits would go mainly to people who are already wealthy. Negation: the benefits would not go mainly to the wealthy, so the rule does not apply and the conclusion collapses. \"Paid entirely out of public funds\" restates the premise (trap type 4). Look for a term in the conclusion or the rule that the premises never mention.",
+   "created": "2026-12-04 (split from C054)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-28",
+   "history": "Part 2 of C054.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: conclusion, assumption right; pays vs benefits contrast shown in own words; trap not named (restates a premise)"
+    }
+   ],
+   "status": "active",
+   "parent": "C054"
+  },
+  {
+   "id": "C054.3",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Argument: 'Public money should not fund projects whose benefits go mainly to the wealthy. The Harbor Tunnel would be paid for entirely out of public funds. So the Harbor Tunnel should not be built.' Necessary assumption (≤8 words)?",
+   "key": "benefits go mainly to the wealthy",
+   "a": "Conclusion: the government should not build the Harbor Tunnel (the clause after \"Thus\"). Gap: the rule is about who BENEFITS; the evidence is about who PAYS. Necessary assumption: the tunnel's benefits would go mainly to people who are already wealthy. Negation: the benefits would not go mainly to the wealthy, so the rule does not apply and the conclusion collapses. \"Paid entirely out of public funds\" restates the premise (trap type 4). Look for a term in the conclusion or the rule that the premises never mention.",
+   "created": "2026-12-04 (split from C054)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-24",
+   "history": "Part 3 of C054.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: conclusion, assumption right; pays vs benefits contrast shown in own words; trap not named (restates a premise)"
+    }
+   ],
+   "status": "active",
+   "parent": "C054"
+  },
+  {
+   "id": "C054.4",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Argument: 'Public money should not fund projects whose benefits go mainly to the wealthy. The Harbor Tunnel would be paid for entirely out of public funds. So the Harbor Tunnel should not be built.' 'Paid entirely from public funds' is which trap?",
+   "key": "restates a premise",
+   "a": "Conclusion: the government should not build the Harbor Tunnel (the clause after \"Thus\"). Gap: the rule is about who BENEFITS; the evidence is about who PAYS. Necessary assumption: the tunnel's benefits would go mainly to people who are already wealthy. Negation: the benefits would not go mainly to the wealthy, so the rule does not apply and the conclusion collapses. \"Paid entirely out of public funds\" restates the premise (trap type 4). Look for a term in the conclusion or the rule that the premises never mention.",
+   "created": "2026-12-04 (split from C054)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-07",
+   "history": "Part 4 of C054.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: conclusion, assumption right; pays vs benefits contrast shown in own words; trap not named (restates a premise)"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C054"
+  },
+  {
+   "id": "C049.1",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "Gas-tax holiday argument (refiners can't expand; inelastic demand; 'pump price will barely move'; 'besides, it costs billions'). Main conclusion with its hedge (≤10 words)?",
+   "key": "suspending the tax won't noticeably lower pump prices",
+   "a": "Main conclusion: suspending the tax will not noticeably lower pump prices (the rebuttal \"that claim is mistaken\", with the hedge \"barely\"). Refiners, inelastic demand and sellers pocketing the cut are support; the treasury cost is an aside (\"besides\"). \"Always\" and \"any tax cut\" overreach from a hedge: the author says sellers CAN raise their price in this case (trap type 2, C032). Links: C031 (rebuttal main point), C043, C055, E5 (tax incidence).",
+   "created": "2026-12-04 (split from C049)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-14",
+   "history": "Part 1 of C049.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: hedge dropped again in 6a (said 'will not cut pump prices'; key: won't noticeably lower). Treasury cost = side point, trap = overreach right."
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C049"
+  },
+  {
+   "id": "C049.2",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Gas-tax holiday argument (refiners can't expand; inelastic demand; 'pump price will barely move'; 'besides, it costs billions'). Role of the treasury cost (1 word)?",
+   "key": "aside",
+   "a": "Main conclusion: suspending the tax will not noticeably lower pump prices (the rebuttal \"that claim is mistaken\", with the hedge \"barely\"). Refiners, inelastic demand and sellers pocketing the cut are support; the treasury cost is an aside (\"besides\"). \"Always\" and \"any tax cut\" overreach from a hedge: the author says sellers CAN raise their price in this case (trap type 2, C032). Links: C031 (rebuttal main point), C043, C055, E5 (tax incidence).",
+   "created": "2026-12-04 (split from C049)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-22",
+   "history": "Part 2 of C049.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: hedge dropped again in 6a (said 'will not cut pump prices'; key: won't noticeably lower). Treasury cost = side point, trap = overreach right."
+    }
+   ],
+   "status": "active",
+   "parent": "C049"
+  },
+  {
+   "id": "C049.3",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Gas-tax holiday argument (refiners can't expand; inelastic demand; 'pump price will barely move'; 'besides, it costs billions'). 'Sellers will always raise prices by any tax cut' is which trap?",
+   "key": "overreach from a hedge",
+   "a": "Main conclusion: suspending the tax will not noticeably lower pump prices (the rebuttal \"that claim is mistaken\", with the hedge \"barely\"). Refiners, inelastic demand and sellers pocketing the cut are support; the treasury cost is an aside (\"besides\"). \"Always\" and \"any tax cut\" overreach from a hedge: the author says sellers CAN raise their price in this case (trap type 2, C032). Links: C031 (rebuttal main point), C043, C055, E5 (tax incidence).",
+   "created": "2026-12-04 (split from C049)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-28",
+   "history": "Part 3 of C049.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: hedge dropped again in 6a (said 'will not cut pump prices'; key: won't noticeably lower). Treasury cost = side point, trap = overreach right."
+    }
+   ],
+   "status": "active",
+   "parent": "C049"
+  },
+  {
+   "id": "C045.1",
+   "track": "GV",
+   "box": 2,
+   "warn": 0,
+   "q": "GRE Text Completion. Step 2 (≤5 words)?",
+   "key": "write your own word first",
+   "a": "(1) Read for the sentence's logic first: signal words (although, yet, but reverse; because, so, thus continue). (2) Write your OWN word for the blank before looking at the choices (\"ruin\", \"invalidate\"). (3) Match, then reread the whole sentence with the pick in it. Step 2 matters because a wrong-meaning word that sounds formal (like *preclude*) is rejected by your own prediction. Answer: *vitiate* (to spoil something so it loses force). *Preclude* rules out in advance (takes an event); *obviate* removes a need.",
+   "created": "2026-12-04 (split from C045)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-14",
+   "history": "Part 1 of C045.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: step 2 (write your own word first) skipped; vitiate and the other two meanings right"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C045"
+  },
+  {
+   "id": "C045.2",
+   "track": "GV",
+   "box": 3,
+   "warn": 0,
+   "q": "GRE Text Completion. Fill: 'A forged signature can ___ a valid contract, stripping it of force.' (a) preclude (b) vitiate (c) obviate",
+   "key": "b",
+   "a": "(1) Read for the sentence's logic first: signal words (although, yet, but reverse; because, so, thus continue). (2) Write your OWN word for the blank before looking at the choices (\"ruin\", \"invalidate\"). (3) Match, then reread the whole sentence with the pick in it. Step 2 matters because a wrong-meaning word that sounds formal (like *preclude*) is rejected by your own prediction. Answer: *vitiate* (to spoil something so it loses force). *Preclude* rules out in advance (takes an event); *obviate* removes a need.",
+   "created": "2026-12-04 (split from C045)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-22",
+   "history": "Part 2 of C045.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: step 2 (write your own word first) skipped; vitiate and the other two meanings right"
+    }
+   ],
+   "status": "active",
+   "parent": "C045"
+  },
+  {
+   "id": "C045.3",
+   "track": "GV",
+   "box": 3,
+   "warn": 0,
+   "q": "GRE Text Completion. Meanings of the other two (1–3 words each)?",
+   "key": "preclude = rule out in advance; obviate = remove a need",
+   "a": "(1) Read for the sentence's logic first: signal words (although, yet, but reverse; because, so, thus continue). (2) Write your OWN word for the blank before looking at the choices (\"ruin\", \"invalidate\"). (3) Match, then reread the whole sentence with the pick in it. Step 2 matters because a wrong-meaning word that sounds formal (like *preclude*) is rejected by your own prediction. Answer: *vitiate* (to spoil something so it loses force). *Preclude* rules out in advance (takes an event); *obviate* removes a need.",
+   "created": "2026-12-04 (split from C045)",
+   "last_tested": "2026-12-04",
+   "next_due": "2026-12-22",
+   "history": "Part 3 of C045.",
+   "log": [
+    {
+     "date": "2026-12-04",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure",
+     "note": "Dec 4: step 2 (write your own word first) skipped; vitiate and the other two meanings right"
+    }
+   ],
+   "status": "active",
+   "parent": "C045"
+  },
+  {
+   "id": "C003.1",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Four-day-week firms report higher satisfaction, so a four-day week would raise it at Meridian. Test for a necessary assumption (1 word)?",
+   "key": "negate",
+   "a": "Negation test: negate the choice; if the argument then collapses, it is necessary. Necessary here: the higher satisfaction is not due entirely to other differences between the companies. Fewer hours is not necessary: negate it (same hours compressed into four days) and a four-day week could still raise satisfaction.",
+   "created": "2026-12-05 (split from C003)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C003.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C003"
+  },
+  {
+   "id": "C003.2",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "Four-day-week firms report higher satisfaction, so a four-day week would raise it at Meridian. The necessary assumption (≤8 words)?",
+   "key": "satisfaction not due entirely to other differences",
+   "a": "Negation test: negate the choice; if the argument then collapses, it is necessary. Necessary here: the higher satisfaction is not due entirely to other differences between the companies. Fewer hours is not necessary: negate it (same hours compressed into four days) and a four-day week could still raise satisfaction.",
+   "created": "2026-12-05 (split from C003)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-11",
+   "history": "Part 2 of C003.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C003"
+  },
+  {
+   "id": "C003.3",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Four-day-week firms report higher satisfaction, so a four-day week would raise it at Meridian. Is 'they work fewer total hours' necessary? y/n",
+   "key": "n",
+   "a": "Negation test: negate the choice; if the argument then collapses, it is necessary. Necessary here: the higher satisfaction is not due entirely to other differences between the companies. Fewer hours is not necessary: negate it (same hours compressed into four days) and a four-day week could still raise satisfaction.",
+   "created": "2026-12-05 (split from C003)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C003.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C003"
+  },
+  {
+   "id": "C004.1",
+   "track": "T",
+   "box": 3,
+   "warn": 0,
+   "q": "RC inference/main point. Which usually wins: (a) strongest claim (b) most modest claim licensed by the passage (c) what the author would agree with?",
+   "key": "b",
+   "a": "The answer must be licensed by the passage itself, not by what the author believes elsewhere. The most modest claim usually wins (not the \"strongest\"). Main-point trap: a detail promoted to main point. Extreme wording (every, all, no matter how) usually loses.",
+   "created": "2026-12-05 (split from C004)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C004.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C004"
+  },
+  {
+   "id": "C004.2",
+   "track": "T",
+   "box": 2,
+   "warn": 0,
+   "q": "RC inference/main point. Main-point trap (≤4 words)?",
+   "key": "detail promoted to main point",
+   "a": "The answer must be licensed by the passage itself, not by what the author believes elsewhere. The most modest claim usually wins (not the \"strongest\"). Main-point trap: a detail promoted to main point. Extreme wording (every, all, no matter how) usually loses.",
+   "created": "2026-12-05 (split from C004)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-11",
+   "history": "Part 2 of C004.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C004"
+  },
+  {
+   "id": "C004.3",
+   "track": "T",
+   "box": 3,
+   "warn": 0,
+   "q": "RC inference/main point. Extreme wording usually: win / lose?",
+   "key": "lose",
+   "a": "The answer must be licensed by the passage itself, not by what the author believes elsewhere. The most modest claim usually wins (not the \"strongest\"). Main-point trap: a detail promoted to main point. Extreme wording (every, all, no matter how) usually loses.",
+   "created": "2026-12-05 (split from C004)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C004.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C004"
+  },
+  {
+   "id": "C005.1",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "\"The ceasefire will hold unless the border is closed.\" Valid: (i) closed → fails or (ii) not closed → holds?",
+   "key": "ii",
+   "a": "Valid: (ii) ¬closed → holds. Contrapositive: ceasefire fails → border was closed (closure is necessary for failure). (i) is the inverse and is invalid: the border could close and the ceasefire hold anyway. Rule: \"X unless Y\" = \"if not Y, then X\".",
+   "created": "2026-12-05 (split from C005)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C005.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C005"
+  },
+  {
+   "id": "C005.2",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "\"The ceasefire will hold unless the border is closed.\" Contrapositive?",
+   "key": "fails → border closed",
+   "a": "Valid: (ii) ¬closed → holds. Contrapositive: ceasefire fails → border was closed (closure is necessary for failure). (i) is the inverse and is invalid: the border could close and the ceasefire hold anyway. Rule: \"X unless Y\" = \"if not Y, then X\".",
+   "created": "2026-12-05 (split from C005)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 2 of C005.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C005"
+  },
+  {
+   "id": "C005.3",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "\"The ceasefire will hold unless the border is closed.\" Name the invalid one's type (1 word).",
+   "key": "inverse",
+   "a": "Valid: (ii) ¬closed → holds. Contrapositive: ceasefire fails → border was closed (closure is necessary for failure). (i) is the inverse and is invalid: the border could close and the ceasefire hold anyway. Rule: \"X unless Y\" = \"if not Y, then X\".",
+   "created": "2026-12-05 (split from C005)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C005.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C005"
+  },
+  {
+   "id": "C006.1",
+   "track": "Q",
+   "box": 2,
+   "warn": 0,
+   "q": "Panel of 2 from 5 officers, 3 Political. P(both Political) as a fraction?",
+   "key": "3/5 × 2/4 = 3/10 (30%)",
+   "a": "3/5 × 2/4 = 6/20 = 30%. Draws are without replacement, so the second pick is conditional: 2 of the remaining 4 are Political. 36% would be the answer only with replacement. Rule: P(A and B) = P(A) × P(B given A).",
+   "created": "2026-12-05 (split from C006)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 1 of C006.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C006"
+  },
+  {
+   "id": "C006.2",
+   "track": "Q",
+   "box": 1,
+   "warn": 0,
+   "q": "Panel of 2 from 5 officers, 3 Political. 0.6 × 0.6 is wrong because: (a) rounding (b) draws are without replacement (c) order matters?",
+   "key": "b",
+   "a": "3/5 × 2/4 = 6/20 = 30%. Draws are without replacement, so the second pick is conditional: 2 of the remaining 4 are Political. 36% would be the answer only with replacement. Rule: P(A and B) = P(A) × P(B given A).",
+   "created": "2026-12-05 (split from C006)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 2 of C006.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C006"
+  },
+  {
+   "id": "C007.1",
+   "track": "G",
+   "box": 3,
+   "warn": 0,
+   "q": "Correct: (a) 'Walking into the embassy, the flag was visible' (b) 'Walking into the embassy, she saw the flag'?",
+   "key": "b",
+   "a": "An opening participial phrase must describe the grammatical subject right after the comma. \"She saw…\" works; \"the flag was…\" makes the flag the walker (dangling modifier). The passive version still has \"the flag\" as its subject, so it still dangles. Test: ask \"who or what is doing the -ing?\"",
+   "created": "2026-12-05 (split from C007)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C007.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C007"
+  },
+  {
+   "id": "C007.2",
+   "track": "G",
+   "box": 2,
+   "warn": 0,
+   "q": "Error name (2 words)?",
+   "key": "dangling modifier",
+   "a": "An opening participial phrase must describe the grammatical subject right after the comma. \"She saw…\" works; \"the flag was…\" makes the flag the walker (dangling modifier). The passive version still has \"the flag\" as its subject, so it still dangles. Test: ask \"who or what is doing the -ing?\"",
+   "created": "2026-12-05 (split from C007)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 2 of C007.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C007"
+  },
+  {
+   "id": "C007.3",
+   "track": "G",
+   "box": 3,
+   "warn": 0,
+   "q": "Does the passive 'the flag was seen by her' fix it? y/n",
+   "key": "n",
+   "a": "An opening participial phrase must describe the grammatical subject right after the comma. \"She saw…\" works; \"the flag was…\" makes the flag the walker (dangling modifier). The passive version still has \"the flag\" as its subject, so it still dangles. Test: ask \"who or what is doing the -ing?\"",
+   "created": "2026-12-05 (split from C007)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C007.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C007"
+  },
+  {
+   "id": "C007.4",
+   "track": "G",
+   "box": 3,
+   "warn": 0,
+   "q": "The test question (≤6 words)?",
+   "key": "who is doing the -ing?",
+   "a": "An opening participial phrase must describe the grammatical subject right after the comma. \"She saw…\" works; \"the flag was…\" makes the flag the walker (dangling modifier). The passive version still has \"the flag\" as its subject, so it still dangles. Test: ask \"who or what is doing the -ing?\"",
+   "created": "2026-12-05 (split from C007)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 4 of C007.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C007"
+  },
+  {
+   "id": "C008.1",
+   "track": "E",
+   "box": 3,
+   "warn": 0,
+   "q": "X: 6 grain OR 6 cloth; Y: 4 grain OR 2 cloth. Comparative advantage in grain: X/Y?",
+   "key": "Y",
+   "a": "Opportunity costs: X: 1 cloth per grain, 1 grain per cloth. Y: 0.5 cloth per grain, 2 grain per cloth. Y has the comparative advantage in grain; X in cloth. Any trade price strictly between the two countries' opportunity costs leaves both better off. Compare opportunity costs, not raw output.",
+   "created": "2026-12-05 (split from C008)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C008.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C008"
+  },
+  {
+   "id": "C008.2",
+   "track": "E",
+   "box": 2,
+   "warn": 0,
+   "q": "X: 6 grain OR 6 cloth; Y: 4 grain OR 2 cloth. In cloth: X/Y?",
+   "key": "X",
+   "a": "Opportunity costs: X: 1 cloth per grain, 1 grain per cloth. Y: 0.5 cloth per grain, 2 grain per cloth. Y has the comparative advantage in grain; X in cloth. Any trade price strictly between the two countries' opportunity costs leaves both better off. Compare opportunity costs, not raw output.",
+   "created": "2026-12-05 (split from C008)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-11",
+   "history": "Part 2 of C008.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C008"
+  },
+  {
+   "id": "C008.3",
+   "track": "E",
+   "box": 3,
+   "warn": 0,
+   "q": "X: 6 grain OR 6 cloth; Y: 4 grain OR 2 cloth. You compare (a) raw output (b) opportunity costs?",
+   "key": "b",
+   "a": "Opportunity costs: X: 1 cloth per grain, 1 grain per cloth. Y: 0.5 cloth per grain, 2 grain per cloth. Y has the comparative advantage in grain; X in cloth. Any trade price strictly between the two countries' opportunity costs leaves both better off. Compare opportunity costs, not raw output.",
+   "created": "2026-12-05 (split from C008)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C008.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C008"
+  },
+  {
+   "id": "C008.4",
+   "track": "E",
+   "box": 3,
+   "warn": 0,
+   "q": "X: 6 grain OR 6 cloth; Y: 4 grain OR 2 cloth. A trade price must lie where (≤6 words)?",
+   "key": "between the two opportunity costs",
+   "a": "Opportunity costs: X: 1 cloth per grain, 1 grain per cloth. Y: 0.5 cloth per grain, 2 grain per cloth. Y has the comparative advantage in grain; X in cloth. Any trade price strictly between the two countries' opportunity costs leaves both better off. Compare opportunity costs, not raw output.",
+   "created": "2026-12-05 (split from C008)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 4 of C008.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C008"
+  },
+  {
+   "id": "C009.1",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "\"No attaché may enter the compound without clearance.\" Arrow?",
+   "key": "enter → clearance",
+   "a": "enter → clearance. Contrapositive: no clearance → cannot enter. Trap: the inverse \"did not enter → no clearance\". Rule: for \"without\", \"requires\", \"only if\", \"no X without Y\", the requirement is the necessary condition and goes on the THEN side; unlike \"unless\", there is no negation on the if-side. Shortcut: swap \"No X without Y\" for \"Every X has Y\", then write X → Y.",
+   "created": "2026-12-05 (split from C009)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C009.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C009"
+  },
+  {
+   "id": "C009.2",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "\"No attaché may enter the compound without clearance.\" Contrapositive?",
+   "key": "no clearance → can't enter",
+   "a": "enter → clearance. Contrapositive: no clearance → cannot enter. Trap: the inverse \"did not enter → no clearance\". Rule: for \"without\", \"requires\", \"only if\", \"no X without Y\", the requirement is the necessary condition and goes on the THEN side; unlike \"unless\", there is no negation on the if-side. Shortcut: swap \"No X without Y\" for \"Every X has Y\", then write X → Y.",
+   "created": "2026-12-05 (split from C009)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 2 of C009.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C009"
+  },
+  {
+   "id": "C009.3",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "\"No attaché may enter the compound without clearance.\" Trap type (1 word)?",
+   "key": "inverse",
+   "a": "enter → clearance. Contrapositive: no clearance → cannot enter. Trap: the inverse \"did not enter → no clearance\". Rule: for \"without\", \"requires\", \"only if\", \"no X without Y\", the requirement is the necessary condition and goes on the THEN side; unlike \"unless\", there is no negation on the if-side. Shortcut: swap \"No X without Y\" for \"Every X has Y\", then write X → Y.",
+   "created": "2026-12-05 (split from C009)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C009.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C009"
+  },
+  {
+   "id": "C009.4",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"No attaché may enter the compound without clearance.\" Does 'without' put a NOT on the if-side? y/n",
+   "key": "n",
+   "a": "enter → clearance. Contrapositive: no clearance → cannot enter. Trap: the inverse \"did not enter → no clearance\". Rule: for \"without\", \"requires\", \"only if\", \"no X without Y\", the requirement is the necessary condition and goes on the THEN side; unlike \"unless\", there is no negation on the if-side. Shortcut: swap \"No X without Y\" for \"Every X has Y\", then write X → Y.",
+   "created": "2026-12-05 (split from C009)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 4 of C009.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C009"
+  },
+  {
+   "id": "C011.1",
+   "track": "H",
+   "box": 2,
+   "warn": 0,
+   "q": "McCulloch v. Maryland (1819). Holding 1 (≤5 words) + clause?",
+   "key": "Congress may charter a bank; Necessary and Proper (implied powers)",
+   "a": "(1) Congress may charter a national bank although the Constitution never mentions one: implied powers (Necessary and Proper Clause). (2) States may not tax a federal institution: the Supremacy Clause (\"the power to tax is the power to destroy\"). Chief Justice Marshall. Both favour federal power.",
+   "created": "2026-12-05 (split from C011)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-11",
+   "history": "Part 1 of C011.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C011"
+  },
+  {
+   "id": "C011.2",
+   "track": "H",
+   "box": 2,
+   "warn": 0,
+   "q": "McCulloch v. Maryland (1819). Holding 2 (≤5 words) + clause?",
+   "key": "states can't tax federal bank; Supremacy",
+   "a": "(1) Congress may charter a national bank although the Constitution never mentions one: implied powers (Necessary and Proper Clause). (2) States may not tax a federal institution: the Supremacy Clause (\"the power to tax is the power to destroy\"). Chief Justice Marshall. Both favour federal power.",
+   "created": "2026-12-05 (split from C011)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 2 of C011.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C011"
+  },
+  {
+   "id": "C011.3",
+   "track": "H",
+   "box": 2,
+   "warn": 0,
+   "q": "McCulloch v. Maryland (1819). Chief Justice?",
+   "key": "Marshall",
+   "a": "(1) Congress may charter a national bank although the Constitution never mentions one: implied powers (Necessary and Proper Clause). (2) States may not tax a federal institution: the Supremacy Clause (\"the power to tax is the power to destroy\"). Chief Justice Marshall. Both favour federal power.",
+   "created": "2026-12-05 (split from C011)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 3 of C011.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C011"
+  },
+  {
+   "id": "C012.1",
+   "track": "E",
+   "box": 3,
+   "warn": 0,
+   "q": "A: 12 tractors OR 24 grain; B: 5 tractors OR 15 grain. Step 1 (≤5 words)?",
+   "key": "write each opportunity cost",
+   "a": "Step 1: write each opportunity cost as a number. A: 1 tractor = 2 grain. B: 1 tractor = 3 grain. A has the comparative advantage in tractors (B in grain). Any price between 2 and 3 grain per tractor leaves both better off.",
+   "created": "2026-12-05 (split from C012)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C012.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C012"
+  },
+  {
+   "id": "C012.2",
+   "track": "E",
+   "box": 3,
+   "warn": 0,
+   "q": "A: 12 tractors OR 24 grain; B: 5 tractors OR 15 grain. Cost of 1 tractor: A = ?, B = ?",
+   "key": "A 2, B 3",
+   "a": "Step 1: write each opportunity cost as a number. A: 1 tractor = 2 grain. B: 1 tractor = 3 grain. A has the comparative advantage in tractors (B in grain). Any price between 2 and 3 grain per tractor leaves both better off.",
+   "created": "2026-12-05 (split from C012)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 2 of C012.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C012"
+  },
+  {
+   "id": "C012.3",
+   "track": "E",
+   "box": 3,
+   "warn": 0,
+   "q": "A: 12 tractors OR 24 grain; B: 5 tractors OR 15 grain. Comparative advantage in tractors: A/B?",
+   "key": "A",
+   "a": "Step 1: write each opportunity cost as a number. A: 1 tractor = 2 grain. B: 1 tractor = 3 grain. A has the comparative advantage in tractors (B in grain). Any price between 2 and 3 grain per tractor leaves both better off.",
+   "created": "2026-12-05 (split from C012)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C012.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C012"
+  },
+  {
+   "id": "C012.4",
+   "track": "E",
+   "box": 2,
+   "warn": 0,
+   "q": "A: 12 tractors OR 24 grain; B: 5 tractors OR 15 grain. Price range (grain per tractor)?",
+   "key": "between 2 and 3",
+   "a": "Step 1: write each opportunity cost as a number. A: 1 tractor = 2 grain. B: 1 tractor = 3 grain. A has the comparative advantage in tractors (B in grain). Any price between 2 and 3 grain per tractor leaves both better off.",
+   "created": "2026-12-05 (split from C012)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-11",
+   "history": "Part 4 of C012.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C012"
+  },
+  {
+   "id": "C016.1",
+   "track": "P",
+   "box": 2,
+   "warn": 0,
+   "q": "Socratic method. The three steps (1–2 words each)?",
+   "key": "define, counterexample, refine/repeat",
+   "a": "(1) Get a definition. (2) Test it with a counterexample. (3) Accept that the definition fails, or refine it, and repeat until aporia (a productive dead end). A case that meets the definition but isn't the thing (enemy ran first; staying out of cowardice) shows the definition is not sufficient. A case that is the thing but fails the definition (leaving the post to rescue a friend) shows it is not necessary. A definition claims both directions.",
+   "created": "2026-12-05 (split from C016)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C016.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C016"
+  },
+  {
+   "id": "C016.2",
+   "track": "P",
+   "box": 1,
+   "warn": 0,
+   "q": "Socratic method. A case that meets the definition but isn't the thing shows it is not: n / s?",
+   "key": "s (not sufficient)",
+   "a": "(1) Get a definition. (2) Test it with a counterexample. (3) Accept that the definition fails, or refine it, and repeat until aporia (a productive dead end). A case that meets the definition but isn't the thing (enemy ran first; staying out of cowardice) shows the definition is not sufficient. A case that is the thing but fails the definition (leaving the post to rescue a friend) shows it is not necessary. A definition claims both directions.",
+   "created": "2026-12-05 (split from C016)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 2 of C016.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C016"
+  },
+  {
+   "id": "C016.3",
+   "track": "P",
+   "box": 1,
+   "warn": 0,
+   "q": "Socratic method. A case that is the thing but fails the definition shows it is not: n / s?",
+   "key": "n (not necessary)",
+   "a": "(1) Get a definition. (2) Test it with a counterexample. (3) Accept that the definition fails, or refine it, and repeat until aporia (a productive dead end). A case that meets the definition but isn't the thing (enemy ran first; staying out of cowardice) shows the definition is not sufficient. A case that is the thing but fails the definition (leaving the post to rescue a friend) shows it is not necessary. A definition claims both directions.",
+   "created": "2026-12-05 (split from C016)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 3 of C016.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C016"
+  },
+  {
+   "id": "C016.4",
+   "track": "P",
+   "box": 1,
+   "warn": 0,
+   "q": "Socratic method. Name the productive dead end (1 word).",
+   "key": "aporia",
+   "a": "(1) Get a definition. (2) Test it with a counterexample. (3) Accept that the definition fails, or refine it, and repeat until aporia (a productive dead end). A case that meets the definition but isn't the thing (enemy ran first; staying out of cowardice) shows the definition is not sufficient. A case that is the thing but fails the definition (leaving the post to rescue a friend) shows it is not necessary. A definition claims both directions.",
+   "created": "2026-12-05 (split from C016)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 4 of C016.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C016"
+  },
+  {
+   "id": "C017.1",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "\"The talks continue unless the delegation walks out.\" Contrapositive?",
+   "key": "talks stop → walked out",
+   "a": "Contrapositive: talks stop → the delegation walked out. It follows from the arrow alone. The converse (talks continue → no walkout) is the trap: walking out is necessary for the talks to stop, not sufficient. Rule: the contrapositive is always safe; the converse and the inverse need extra assumptions.",
+   "created": "2026-12-05 (split from C017)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 1 of C017.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C017"
+  },
+  {
+   "id": "C017.2",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"The talks continue unless the delegation walks out.\" Safe with no extra assumption? y/n",
+   "key": "y",
+   "a": "Contrapositive: talks stop → the delegation walked out. It follows from the arrow alone. The converse (talks continue → no walkout) is the trap: walking out is necessary for the talks to stop, not sufficient. Rule: the contrapositive is always safe; the converse and the inverse need extra assumptions.",
+   "created": "2026-12-05 (split from C017)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 2 of C017.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C017"
+  },
+  {
+   "id": "C017.3",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"The talks continue unless the delegation walks out.\" The converse is (a) safe (b) the trap?",
+   "key": "b",
+   "a": "Contrapositive: talks stop → the delegation walked out. It follows from the arrow alone. The converse (talks continue → no walkout) is the trap: walking out is necessary for the talks to stop, not sufficient. Rule: the contrapositive is always safe; the converse and the inverse need extra assumptions.",
+   "created": "2026-12-05 (split from C017)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C017.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C017"
+  },
+  {
+   "id": "C019.1",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Arrow: no revocation → embassy stays open. Write: converse",
+   "key": "stays open → no revocation",
+   "a": "Converse (swap): embassy stays open → no revocation. Inverse (negate both in place): revocation → embassy doesn't stay open. Contrapositive (swap AND negate): embassy doesn't stay open → revocation. Only the contrapositive is equivalent; the others fail because the embassy could stay open even after a revocation.",
+   "created": "2026-12-05 (split from C019)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C019.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C019"
+  },
+  {
+   "id": "C019.2",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Arrow: no revocation → embassy stays open. Write: inverse",
+   "key": "revocation → doesn't stay open",
+   "a": "Converse (swap): embassy stays open → no revocation. Inverse (negate both in place): revocation → embassy doesn't stay open. Contrapositive (swap AND negate): embassy doesn't stay open → revocation. Only the contrapositive is equivalent; the others fail because the embassy could stay open even after a revocation.",
+   "created": "2026-12-05 (split from C019)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 2 of C019.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C019"
+  },
+  {
+   "id": "C019.3",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "Arrow: no revocation → embassy stays open. Write: contrapositive.",
+   "key": "doesn't stay open → revocation",
+   "a": "Converse (swap): embassy stays open → no revocation. Inverse (negate both in place): revocation → embassy doesn't stay open. Contrapositive (swap AND negate): embassy doesn't stay open → revocation. Only the contrapositive is equivalent; the others fail because the embassy could stay open even after a revocation.",
+   "created": "2026-12-05 (split from C019)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-11",
+   "history": "Part 3 of C019.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C019"
+  },
+  {
+   "id": "C019.4",
+   "track": "L",
+   "box": 3,
+   "warn": 0,
+   "q": "Arrow: no revocation → embassy stays open. Write: Which one is equivalent?",
+   "key": "contrapositive",
+   "a": "Converse (swap): embassy stays open → no revocation. Inverse (negate both in place): revocation → embassy doesn't stay open. Contrapositive (swap AND negate): embassy doesn't stay open → revocation. Only the contrapositive is equivalent; the others fail because the embassy could stay open even after a revocation.",
+   "created": "2026-12-05 (split from C019)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 4 of C019.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C019"
+  },
+  {
+   "id": "C020.1",
+   "track": "Q",
+   "box": 2,
+   "warn": 0,
+   "q": "4/6 × 3/5 = ? (fraction, no decimals)",
+   "key": "2/5",
+   "a": "4/6 = 2/3, and 2/3 × 3/5 = 6/15 = 2/5 = 40%. Cancel before multiplying. 4/6 is 0.667, not 0.6; rounding turned 40% into 36%. Rule: keep probabilities as fractions until the last step, write each step, sanity-check.",
+   "created": "2026-12-05 (split from C020)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 1 of C020.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C020"
+  },
+  {
+   "id": "C020.2",
+   "track": "Q",
+   "box": 2,
+   "warn": 0,
+   "q": "First move (1 word)?",
+   "key": "cancel",
+   "a": "4/6 = 2/3, and 2/3 × 3/5 = 6/15 = 2/5 = 40%. Cancel before multiplying. 4/6 is 0.667, not 0.6; rounding turned 40% into 36%. Rule: keep probabilities as fractions until the last step, write each step, sanity-check.",
+   "created": "2026-12-05 (split from C020)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 2 of C020.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C020"
+  },
+  {
+   "id": "C020.3",
+   "track": "Q",
+   "box": 3,
+   "warn": 0,
+   "q": "4/6 as a decimal is 0.6? y/n",
+   "key": "n (0.667)",
+   "a": "4/6 = 2/3, and 2/3 × 3/5 = 6/15 = 2/5 = 40%. Cancel before multiplying. 4/6 is 0.667, not 0.6; rounding turned 40% into 36%. Rule: keep probabilities as fractions until the last step, write each step, sanity-check.",
+   "created": "2026-12-05 (split from C020)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C020.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C020"
+  },
+  {
+   "id": "C021.1",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "If A then B. Valid or invalid, and name: A, so B",
+   "key": "valid (affirming antecedent)",
+   "a": "(1) Affirming the antecedent: valid. (2) Denying the consequent: valid (the contrapositive). (3) Affirming the consequent: invalid (converse). (4) Denying the antecedent: invalid (inverse). Both fallacies fail because A is sufficient for B but not necessary; they would be valid only for a biconditional.",
+   "created": "2026-12-05 (split from C021)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C021.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C021"
+  },
+  {
+   "id": "C021.2",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "If A then B. Valid or invalid, and name: not B, so not A",
+   "key": "valid (contrapositive)",
+   "a": "(1) Affirming the antecedent: valid. (2) Denying the consequent: valid (the contrapositive). (3) Affirming the consequent: invalid (converse). (4) Denying the antecedent: invalid (inverse). Both fallacies fail because A is sufficient for B but not necessary; they would be valid only for a biconditional.",
+   "created": "2026-12-05 (split from C021)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 2 of C021.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C021"
+  },
+  {
+   "id": "C021.3",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "If A then B. Valid or invalid, and name: B, so A",
+   "key": "invalid (affirming consequent/converse)",
+   "a": "(1) Affirming the antecedent: valid. (2) Denying the consequent: valid (the contrapositive). (3) Affirming the consequent: invalid (converse). (4) Denying the antecedent: invalid (inverse). Both fallacies fail because A is sufficient for B but not necessary; they would be valid only for a biconditional.",
+   "created": "2026-12-05 (split from C021)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 3 of C021.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C021"
+  },
+  {
+   "id": "C021.4",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "If A then B. Valid or invalid, and name: not A, so not B",
+   "key": "invalid (denying antecedent/inverse)",
+   "a": "(1) Affirming the antecedent: valid. (2) Denying the consequent: valid (the contrapositive). (3) Affirming the consequent: invalid (converse). (4) Denying the antecedent: invalid (inverse). Both fallacies fail because A is sufficient for B but not necessary; they would be valid only for a biconditional.",
+   "created": "2026-12-05 (split from C021)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 4 of C021.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C021"
+  },
+  {
+   "id": "C022.1",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"A state receives the grant only if it passes the audit.\" Arrow?",
+   "key": "grant → audit",
+   "a": "grant → audit (requirement on the THEN side). \"Only if\" marks the audit as necessary, a gate; it does not make it sufficient. \"If and only if\" claims both directions. Test: can the result happen without X? If not, then result → X. Ticket picture: \"You may board only if you have a ticket.\"",
+   "created": "2026-12-05 (split from C022)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 1 of C022.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C022"
+  },
+  {
+   "id": "C022.2",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"A state receives the grant only if it passes the audit.\" Is passing the audit sufficient? y/n",
+   "key": "n",
+   "a": "grant → audit (requirement on the THEN side). \"Only if\" marks the audit as necessary, a gate; it does not make it sufficient. \"If and only if\" claims both directions. Test: can the result happen without X? If not, then result → X. Ticket picture: \"You may board only if you have a ticket.\"",
+   "created": "2026-12-05 (split from C022)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 2 of C022.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C022"
+  },
+  {
+   "id": "C022.3",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"A state receives the grant only if it passes the audit.\" 'If and only if' claims (1 / 2) directions?",
+   "key": "2",
+   "a": "grant → audit (requirement on the THEN side). \"Only if\" marks the audit as necessary, a gate; it does not make it sufficient. \"If and only if\" claims both directions. Test: can the result happen without X? If not, then result → X. Ticket picture: \"You may board only if you have a ticket.\"",
+   "created": "2026-12-05 (split from C022)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C022.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C022"
+  },
+  {
+   "id": "C022.4",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "\"A state receives the grant only if it passes the audit.\" Quick test (≤8 words)?",
+   "key": "can the result happen without X?",
+   "a": "grant → audit (requirement on the THEN side). \"Only if\" marks the audit as necessary, a gate; it does not make it sufficient. \"If and only if\" claims both directions. Test: can the result happen without X? If not, then result → X. Ticket picture: \"You may board only if you have a ticket.\"",
+   "created": "2026-12-05 (split from C022)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-07",
+   "history": "Part 4 of C022.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✘",
+     "lesson": 33,
+     "note": "missed twice — mini-lesson cue"
+    }
+   ],
+   "status": "active",
+   "parent": "C022"
+  },
+  {
+   "id": "C023.1",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"Every ally voted yes. Every committee member voted yes.\" Does anything follow about allies and committee members? y/n",
+   "key": "n",
+   "a": "Nothing follows: both arrows END at \"voted yes\", and a shared end links nothing. Arrows link only when the END of one is the START of the next. The contrapositive runs backward through the whole chain. The converse of a chain is a trap.",
+   "created": "2026-12-05 (split from C023)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-11",
+   "history": "Part 1 of C023.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C023"
+  },
+  {
+   "id": "C023.2",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"Every ally voted yes. Every committee member voted yes.\" Arrows link only when ___ of one = ___ of the next?",
+   "key": "end, start",
+   "a": "Nothing follows: both arrows END at \"voted yes\", and a shared end links nothing. Arrows link only when the END of one is the START of the next. The contrapositive runs backward through the whole chain. The converse of a chain is a trap.",
+   "created": "2026-12-05 (split from C023)",
+   "last_tested": "2026-12-05",
+   "next_due": "2026-12-14",
+   "history": "Part 2 of C023.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✘",
+     "lesson": 33,
+     "conf": "sure"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "retry ✔",
+     "lesson": 33,
+     "note": "retry correct"
+    }
+   ],
+   "status": "active",
+   "parent": "C023"
+  },
+  {
+   "id": "C023.3",
+   "track": "L",
+   "box": 2,
+   "warn": 0,
+   "q": "\"Every ally voted yes. Every committee member voted yes.\" A chain's contrapositive runs: forward / backward?",
+   "key": "backward",
+   "a": "Nothing follows: both arrows END at \"voted yes\", and a shared end links nothing. Arrows link only when the END of one is the START of the next. The contrapositive runs backward through the whole chain. The converse of a chain is a trap.",
+   "created": "2026-12-05 (split from C023)",
+   "last_tested": "2026-12-05",
+   "next_due": "",
+   "history": "Part 3 of C023.",
+   "log": [
+    {
+     "date": "2026-12-05",
+     "result": "✔",
+     "lesson": 33,
+     "conf": "sure"
+    }
+   ],
+   "status": "retired",
+   "parent": "C023"
+  },
+  {
+   "id": "C095",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Under 'if A then B', you learn not-B. Valid to conclude not-A? y/n",
+   "a": "Not B, so not A = denying the consequent = the contrapositive: valid. B, so A is the converse: invalid. Dec 5 he said 'not B, so not A' was invalid twice.",
+   "key": "y (contrapositive)",
+   "created": "2026-12-05 (Lesson #33)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
    "history": "",
    "log": [],
    "status": "active"
