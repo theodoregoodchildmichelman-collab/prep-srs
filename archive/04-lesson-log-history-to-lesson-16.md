@@ -1,6 +1,15 @@
-# Lesson log: Lessons #1–#31 (archived 2026-11-06; #31 added 2026-12-05; #30 added 2026-12-03; #29 added 2026-12-01; #28 added 2026-11-30; #27 added 2026-11-29; #20 added 2026-11-12; #21 added 2026-11-16; #22 added 2026-11-17; #23 added 2026-11-18; #24 added 2026-11-23; #25 added 2026-11-27; #26 added 2026-11-27)
+# Lesson log: Lessons #1–#32 (archived 2026-11-06; #32 added 2026-12-06; #31 added 2026-12-05; #30 added 2026-12-03; #29 added 2026-12-01; #28 added 2026-11-30; #27 added 2026-11-29; #20 added 2026-11-12; #21 added 2026-11-16; #22 added 2026-11-17; #23 added 2026-11-18; #24 added 2026-11-23; #25 added 2026-11-27; #26 added 2026-11-27)
 
 _Moved verbatim from the "Lesson history" section of `claude/04-lesson-log.md` (version of 2026-11-02) to keep that doc short. Newest first. Per-card details are in `cards.json` (the history field); the per-lesson learner notes for Lessons #1–#13 are in `01-learner-profile-lesson-notes-to-lesson-13.md`._
+
+### Lesson #32 · Thu 2026-12-03 · Word review + Card review + C060 refresher + Q6 linear equations and word problems + TL3 (retry round and Block C did not run)
+- Opened 15:44 local; stopped at 21:07 ("don't have time to finish the lesson, but save this"); about 90 minutes of active time across 5 hours. Reminders: none.
+- **Word review (2 due + 3 NEW):** ✔ V037 *nadir*, V038 *ponderous*; NEW *placate*, *mollify*, *obdurate* (V047–V049).
+- **Card review (10 C):** ✔ C087, C042; ½ C088, C089, C032, C046, C058, C059; ✘ C090; C054 no credit (rewritten). C046 key corrected (inverse).
+- **Block A:** C060 refresher (market-day story) 4/4 on a variant; Q6 (the "photo" method) pretest ✘ → redo ✔; practice slips (45 − 15 = 27; transfer gap); US-government drill ✔ ✔; explain-back ✔ (*perfunctory*, *desultory*).
+- **Block B, TL3:** 4/4 (no time or flags; no written prephrase).
+- **Block C** sent, not answered; retry round did not run.
+- New cards: C093, C094; V047–V051.
 
 ### Lesson #31 · Tue 2026-12-01 · Word review + Card review + C081 mini-lesson + Q5 exponents and growth + Glaucon fix + retry round (Block B WR3 and Block C did not run)
 - Opened 09:35 local; replies at 09:50 (word review), 10:13 (card review), 10:16, 10:19 (mini-lesson), 10:21 (Q5 pretest), then **13:21** (check, after a 3-hour gap), 13:37 (practice), 13:40 (explain-back), 13:50 (retry); active time about 60 minutes. Planned ~60 min ending ~10:40; trimmed at 10:13 (Block B and Block C moved to the next lesson since they carry no unit). Reminders: none due.

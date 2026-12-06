@@ -1,8 +1,8 @@
 {
  "meta": {
-  "next_c": 96,
-  "next_v": 52,
-  "updated": "2026-12-05",
+  "next_c": 98,
+  "next_v": 59,
+  "updated": "2026-12-06",
   "migrated_from": "claude/03-review-cards.md + V cards of claude/05-vocab.md (2026-11-02)",
   "rules": "2026-12-03: one question per card (split on partial misses), boxes 1-3 (next lesson / +7 / +21), half moves up at half the wait, third miss parks"
  },
@@ -659,11 +659,11 @@
    "track": "L",
    "q": "\"If aid is cut, most rural clinics close. Aid was cut. So most rural patients lose care.\" 1) Justifies it: (i) clinics close → patients lose care or (ii) clinics open → patients keep care? 2) The other is the (1 word)? 3) The right answer starts at ___ and ends at ___?",
    "a": "The right answer bridges the gap: it starts from what the premises deliver and ends at the conclusion's new term. (i) does this. (ii) is the INVERSE of (i); it says what happens if the trigger does NOT occur, so it can't deliver the conclusion. A principle must mention the conclusion's terms and fire on the facts given.",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-13 (from LSAT PT 1 analysis)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-30",
    "history": "seeded by PT 1 (a justify item answered with the inverse). Original example. Links: C021, C022, C057, C058. L16 (Nov 2) taught the method; test this card cold. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -692,6 +692,12 @@
      "lesson": 27,
      "conf": "sure",
      "note": "Nov 25: (i) justifies, named inverse, start at premises/end at conclusion; first clean pass after 3 halves"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -767,11 +773,11 @@
    "track": "P",
    "q": "Melian Dialogue. 1) Athens' position (≤8 words)? 2) Athens' reply to each Melian appeal: fair play → ?, the gods → ?, Sparta → ? (1–3 words each) 3) Does Thucydides endorse it? y/n 4) What follows next (2 words)?",
    "a": "Athens: the strong do what they can and the weak suffer what they must; justice is talked about only between equals (realism). The Melians appeal to (1) fair play as Athens' own long-term interest, (2) the gods, (3) Spartan help. Athens answers: (1) its subjects are watching, so sparing Melos would look like weakness (reputation); (2) gods and men both rule wherever they can; (3) hope is the comfort of the desperate (Sparta acts on its own interest, not on kinship). Melos refuses; no help comes; Athens kills the men and enslaves the rest. The speech describes how Athens argued; it is not Thucydides' own verdict (the Sicilian disaster follows, with no explicit link). Justice may deserve weight (should) without carrying weight in the outcome (will).",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-10-14 (Lesson #10)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-12-01",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-28",
    "history": "½ Lessons #12–#14; ✘ conf 0 Lesson #15 (Sparta pair); ✔ conf 3 Lesson #16 right after the 5-minute re-teach (not a cold retest). **Nov 2 (cold, unrated): ½.** Position ✔; Sparta ✔ (hope is the comfort of the desperate); gods ✔ in substance (worded \"ruled by the same power-based logic\"; Athens' claim is what gods and men DO); appeal 1 given as \"justice\" instead of fair play as Athens' own interest, and the reputation reply attached to Sparta. Image that worked: each appeal turns to something outside Athens' power (fairness, heaven, a friend) and Athens answers each with the same move: power and interest beat all three. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -806,6 +812,13 @@
      "result": "retry ✔",
      "note": "retry correct",
      "lesson": 27
+    },
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure",
+     "note": "Dec 6: reputation reply right this time"
     }
    ],
    "status": "active",
@@ -1391,11 +1404,11 @@
    "track": "L",
    "q": "Mentoring: joiners 9% dropout vs 14% for others; dean: the program works. 1) Gap (1–2 words)? 2) Necessary assumption (≤10 words)? 3) The restated premise's negation: (a) breaks the conclusion (b) only contradicts a premise? 4) Opposite of 'fewer'?",
    "a": "Conclusion: the program reduces dropout. Gap: self-selection; the students who joined may have been less likely to drop out anyway (more conscientious). Necessary assumption: the joiners were not already less likely to drop out than the non-joiners. Negation: they were already less likely, so the gap between 9 and 14 is not the program's work and the conclusion collapses. Restated premise: \"fewer joiners dropped out than non-joiners\"; its negation (\"not fewer\": the same or more) contradicts the premise but does not touch the conclusion. The opposite of \"fewer\" is \"not fewer\", not just \"more\" (C026).",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "created": "2026-11-01 (Lesson #17)",
-   "last_tested": "2026-11-22",
-   "next_due": "2026-11-25",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-24",
    "history": "seeded by the Lesson #17 check ✔ A at 2.7 (his written conclusion reversed the direction: \"caused kids to drop out\", a dictation slip) and the follow-up ✔ (A negated breaks the argument; C is the restated premise; the \"more\" vs. \"not fewer\" nuance). Original item. 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -1416,6 +1429,12 @@
      "result": "✔",
      "lesson": 26,
      "note": "self-selection gap, counterfactual assumption (joiners would have dropped out more), b, not fewer all right."
+    },
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -2315,13 +2334,13 @@
   {
    "id": "C062",
    "track": "L",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "q": "Bike lanes painted, sales fell 8%; owners blame the lanes; removing them will restore sales. 1) Main conclusion? 2) General gap (≤10 words)? 3) Is 'other streets did not fall similarly' necessary? y/n",
    "a": "Main conclusion: removing the lanes will restore sales (the lanes-caused-it claim is the intermediate step). General gap: the decline is not due to a cause that would remain in place after removal (a recession is one instance). Negate it: a persisting cause means removal won't restore, so the conclusion fails. 'Other streets did not fall' is a specific no-confounder answer: its negation (they fell similarly) does not break the argument, since the lanes could still be one cause. Prephrase the GENERAL gap, then pick the choice that states it; do not pick the answer matching your first guess.",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-22",
-   "next_due": "2026-11-25",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-28",
    "history": "2026-11-17: Nov 17 retest (new bridge item): main conclusion and intermediate conclusion both right when asked cold on a fresh argument; gap stated as 'something else didn't cause the fall' (ok in general form) 2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2348,6 +2367,13 @@
      "result": "✔",
      "lesson": 26,
      "note": "Fresh beacon item: conclusion right (removal lowers injuries); gap as 'something else didn't cause it' (general, but not 'a cause that persists after removal'); other-towns part right. 2nd correct but no confidence."
+    },
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure",
+     "note": "Dec 6: gap as 'some other reason' again (not 'a cause that persists after removal')"
     }
    ],
    "status": "active",
@@ -2398,13 +2424,13 @@
   {
    "id": "C064",
    "track": "WR",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "q": "1) 6-level thesis shape (fill: claim, because ___, except when ___)? 2) Max words? 3) The except-when must name a case where (a) the main claim is strongest (b) the opposing view wins?",
    "a": "[Claim], because [reason], except when [limit]; one sentence, 40 words or fewer, ONE position. The except-when must name a case where the OPPOSING view wins (e.g. leader's judgment unchecked or untrustworthy; a question that is the people's own to decide, like their rights or consent). It must not repeat or support the main claim (the nuclear-retaliation case does). Then test each example: does it support the point it is used for? (Mao's Cultural Revolution was leader-driven; Burke's Bristol speech fits the trustee view.)",
    "created": "2026-11-04 (Lesson #20)",
-   "last_tested": "2026-11-22",
-   "next_due": "2026-11-25",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-28",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2418,6 +2444,12 @@
      "result": "✔",
      "lesson": 26,
      "note": "Shape reason/edge-case, 40 words, b all right; limit named only as 'edge case with example'."
+    },
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure"
     }
    ],
    "status": "active",
@@ -2578,13 +2610,13 @@
   {
    "id": "C067",
    "track": "P",
-   "box": 2,
+   "box": 3,
    "warn": 0,
    "q": "Democracy and the unborn. 1) Why it's hard (≤8 words)? 2) Act for the future ___ consent, not ___ it? 3) Possible exception (≤5 words)?",
    "a": "Democratic legitimacy rests on the will of the living; the will of people not yet born cannot be known, so any claim to speak for them risks being a ruler's own agenda in disguise (the Soviet claim to a future utopia). So: act for the future THROUGH citizens' consent (persuade them: the world your grandchildren live in), not OVER it. Possible exception: an irreversible existential threat citizens ignore or do not understand. Links: Burke, Hobbes, Rousseau's general will, the Melian Dialogue (C034).",
    "created": "2026-11-06 (Lesson #21)",
-   "last_tested": "2026-11-25",
-   "next_due": "2026-11-30",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-28",
    "history": "2026-11-18: rewritten as a quick-answer card (old question in archive).",
    "log": [
     {
@@ -2600,6 +2632,13 @@
      "lesson": 27,
      "conf": "sure",
      "note": "Nov 25: will of unborn unknown; act through consent; existential threat (irreversible dropped)"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure",
+     "note": "Dec 6: 'existential threat' without 'irreversible'"
     }
    ],
    "status": "active",
@@ -3566,7 +3605,7 @@
    "created": "2026-11-27 (Lesson #27)",
    "last_tested": "2026-12-01",
    "next_due": "2026-12-02",
-   "history": "2026-12-03: parked for a mini-lesson (missed three times); after it, write a fresh one-question card.",
+   "history": "2026-12-03: parked for a mini-lesson (missed three times); after it, write a fresh one-question card. 2026-12-06: Mini-lesson done Dec 6 (Dunmore/Harlow pretest ✔, Block C #6 ✔); replaced by C096.",
    "log": [
     {
      "date": "2026-12-01",
@@ -3909,16 +3948,24 @@
   {
    "id": "C092",
    "track": "L",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Verdict-first rebuttal: 'Critics say X proves Y. That claim is mistaken. [premise]. So [step].' 1) Which sentence marks the verdict? 2) The 'so' sentence is the (1 word)? 3) Direction test: which reads naturally, 'the claim is mistaken because the step holds' or the flip? 4) Three scope words that make a claim absolute?",
    "a": "'So' only means 'follows from the sentence just before it', so a 'so' sentence can still be a step. The verdict can come first: the author states it ('that claim is mistaken'), then builds the case. The main conclusion is the negation of the reported view (X does not show Y). Direction test: say 'verdict, because step' (natural) versus 'step, because verdict' (breaks). The step is the reason pointing at the verdict. Scope words that make a claim absolute: alone, always, never (also only, all, none). Fourth miss Dec 1 (said main conclusion comes after 'so'); fixed in a mini-lesson and a retry the same day, scope words still shaky.",
    "key": "1 'that claim is mistaken' · 2 intermediate · 3 verdict because step · 4 alone, always, never",
    "created": "2026-12-01 (Lesson #31)",
-   "last_tested": "",
-   "next_due": "2026-12-02",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-14",
    "history": "",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure",
+     "note": "Dec 6: verdict, 'supporting' step (no one-word label), direction, scope words (always, in every case, everywhere) all OK"
+    }
+   ],
    "status": "active"
   },
   {
@@ -4274,14 +4321,14 @@
   {
    "id": "C032.4",
    "track": "T",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "The five traps (1–3 words each)?",
    "key": "too strong, hedge overreach, half right, restates premise/conclusion, topic not logic (or wrong direction)",
    "a": "Pacing: about 1:20 per question on average; at about 2:00 on any question, pick the best remaining answer, flag it and move on; come back only if time is left; never leave a blank. Traps: (1) too strong; (2) overreach from a hedge (the stimulus says can / need not, the choice says will / always); (3) half right; (4) restates a premise or the conclusion; (5) right topic, wrong logic (or the right logic in the wrong direction: converse/inverse).",
    "created": "2026-12-03 (split from C032)",
-   "last_tested": "2026-12-03",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-14",
    "history": "Part 4 of C032.",
    "log": [
     {
@@ -4289,6 +4336,13 @@
      "result": "✘",
      "lesson": 32,
      "note": "pacing right; traps: hedge, nec/suff swap, overstatement, restates premise; 'half right' missing"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "✔",
+     "lesson": 34,
+     "conf": "sure",
+     "note": "Dec 6: hedge, too strong, nec/suff swap (= wrong direction), restates premise, half right"
     }
    ],
    "status": "active",
@@ -4343,14 +4397,14 @@
   {
    "id": "C046.3",
    "track": "L",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "grant → technical AND budget review; budget review → on time; Harbor was late. 'Every proposal that failed budget review was late' is the (1 word)?",
    "key": "inverse (logically the same as the converse)",
    "a": "Arrows: grant → (technical AND budget); budget review → on time. Chain: grant → budget review → on time. Contrapositive through the whole chain: late → no budget review → no grant. So Harbor did not receive a grant. 'Would have received it if on time' mistakes a necessary condition for a sufficient one: the technical review and anything else could still fail. Wrong choices: a specific review result the stimulus never states; 'every proposal that failed the budget review was late' (not budget → late) is the INVERSE of the second rule (budget → on time); it is logically the same as the converse (on time → budget). Neither is the contrapositive (late → not budget).",
    "created": "2026-12-03 (split from C046)",
-   "last_tested": "2026-12-03",
-   "next_due": "2026-12-04",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-14",
    "history": "Part 3 of C046.",
    "log": [
     {
@@ -4358,6 +4412,18 @@
      "result": "✘",
      "lesson": 32,
      "note": "chain and necessary/sufficient right; 8c said contrapositive (it is the inverse); key corrected"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "½",
+     "lesson": 34,
+     "note": "Dec 6: reasoning right (other reasons could fail review), did not name it inverse"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "retry ✔",
+     "lesson": 34,
+     "note": "retry correct"
     }
    ],
    "status": "active",
@@ -4389,21 +4455,27 @@
   {
    "id": "C058.2",
    "track": "L",
-   "box": 1,
+   "box": 2,
    "warn": 0,
    "q": "Signs → goes to the Secretary; the cable is a report she drafted. Names of the other two?",
    "key": "ii converse, iii inverse",
    "a": "(i): it links the cable's term (drafted) to the rule's trigger (signed): drafted → signed → goes to the Secretary. (ii) is the converse (signing implies drafting; says nothing about drafting); (iii) is the inverse of the rule (speaks only about unsigned reports). Water agreement: secret → harm to national security; contrapositive: no harm → not secret. The sufficient assumption: publishing the agreement would not harm national security (it fires the contrapositive). The converse (if harm, keep it secret) can't deliver the conclusion.",
    "created": "2026-12-03 (split from C058)",
-   "last_tested": "2026-12-03",
-   "next_due": "2026-12-04",
-   "history": "Part 2 of C058.",
+   "last_tested": "2026-12-06",
+   "next_due": "2026-12-11",
+   "history": "Part 2 of C058. 2026-12-06: Dec 6 retry: 2a converse right; 2b not named. Retry stem unclear (Theo flagged the (i) context line): conceded, no credit either way, not graded.",
    "log": [
     {
      "date": "2026-12-03",
      "result": "✘",
      "lesson": 32,
      "note": "bridge (i) right, reasons for ii/iii right, names not given; part 3 item flawed (no stimulus), returns"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "½",
+     "lesson": 34,
+     "note": "Dec 6: item reworded with the 3 statements; (i) bridge right, ii/iii 'unsupported', names not given; he argued names do not matter"
     }
    ],
    "status": "active",
@@ -6435,6 +6507,155 @@
    "a": "Not B, so not A = denying the consequent = the contrapositive: valid. B, so A is the converse: invalid. Dec 5 he said 'not B, so not A' was invalid twice.",
    "key": "y (contrapositive)",
    "created": "2026-12-05 (Lesson #33)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V052",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "mendacious",
+   "meaning": "habitually lying; untruthful",
+   "use": "describes people or statements; stronger than 'wrong'",
+   "confusable": "mendicant (begging); veracious (truthful)",
+   "example": "The mendacious press secretary denied the meeting even after the photos came out.",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "word review NEW",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V053",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "truculent",
+   "meaning": "eager to fight; defiantly aggressive",
+   "use": "attitude or manner; near bellicose/belligerent but more sullen, in-your-face",
+   "confusable": "bellicose (war-minded); truckle (to submit)",
+   "example": "The truculent delegate slammed his folder down and refused any compromise.",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "word review NEW",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V054",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "opprobrium",
+   "meaning": "harsh public condemnation or disgrace",
+   "use": "a noun; drawn, incurred or met with",
+   "confusable": "approbation (approval, its opposite)",
+   "example": "The minister resigned after the leaked memo drew opprobrium from both parties.",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "word review NEW",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V055",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "castigate",
+   "meaning": "to criticize severely",
+   "use": "verb; criticism or rebuke, not physical punishment",
+   "confusable": "chastise; castrate (spelling lookalike, unrelated)",
+   "example": "The editorial castigated the council for hiding the audit.",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "word review NEW",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V056",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "prescience",
+   "meaning": "knowing or foreseeing things before they happen",
+   "use": "noun; adjective prescient",
+   "confusable": "omniscience (knowing everything); presumption",
+   "example": "Her memo showed real prescience: she warned of the shortage a year early.",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "word review NEW",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V057",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "paradigm",
+   "meaning": "a model case that others copy",
+   "use": "noun; also 'paradigm shift' = change in the basic model",
+   "confusable": "paragon (model of excellence); paradox",
+   "example": "The councilor treated Dunmore as the paradigm for Harlow.",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "V058",
+   "track": "V",
+   "box": 1,
+   "warn": 0,
+   "word": "pellucid",
+   "meaning": "transparently clear (prose, water, reasoning)",
+   "use": "approving; said of style, explanations, water",
+   "confusable": "lucid (clear); limpid; opaque (opposite)",
+   "example": "Her pellucid defense left the cross-examiner nothing to ask.",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C096",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Analogy argument: 'Dunmore's charge cut traffic; Harlow is similar in size and wealth.' The two cities must be similar in WHICH respect (<=8 words)?",
+   "a": "An analogy holds only if the cases are alike in the respect that produced the effect: Dunmore's drop came from commuters switching to its metro, so a Harlow with no transit breaks the analogy. Size and wealth are 'blue shirts' unless they caused the effect. Replaces parked C085 after the Dec 6 mini-lesson (pretest B, Block C #6 both right).",
+   "key": "the respect that caused the effect (e.g. transit)",
+   "created": "2026-12-06 (Lesson #34)",
+   "last_tested": "",
+   "next_due": "2026-12-07",
+   "history": "",
+   "log": [],
+   "status": "active"
+  },
+  {
+   "id": "C097",
+   "track": "L",
+   "box": 1,
+   "warn": 0,
+   "q": "Conclusion: 'the falling rate does not show the embassy grew more hostile.' Is 'the embassy did not grow more hostile' an accurate main point? y/n",
+   "a": "Copy the conclusion WITH its hedge. 'X does not show Y' only removes the evidence for Y; it does not assert not-Y. The choice 'the embassy did not grow more hostile' is too strong (hedge overreach). The right answer: 'the fall is not evidence that it grew more hostile'. Dec 6 Block C #3: picked the too-strong choice and stopped reading; read all five choices.",
+   "key": "n (overreach: 'does not show' is not 'did not')",
+   "created": "2026-12-06 (Lesson #34)",
    "last_tested": "",
    "next_due": "2026-12-07",
    "history": "",
