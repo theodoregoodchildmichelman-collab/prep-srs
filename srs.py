@@ -6,7 +6,7 @@ results with `grade`; the script applies the Leitner rules and the dates, so nob
 reads or rewrites the whole deck by hand.
 
 Commands (run from the repo root):
-  python3 srs.py due [--date D] [--max 10] [--vmax 15]  today's review lists (Fri sweep: --max 20 --vmax 0)
+  python3 srs.py due [--date D] [--max 10] [--vmax 15]  today's review lists (the 'prep review' check-in)
   python3 srs.py sweep [--max 25]                       one-time sweep of cards untested since the Nov 2 move
   python3 srs.py backlog [--date D]                     every due card, one line each
   python3 srs.py show C032 V019 ...                     full card(s), with history
@@ -22,8 +22,9 @@ Rules (revised 2026-12-03 so answers he gets right count and the backlog can cle
   One question per card. A multi-part card answered with some parts missed is graded
   `--missed 2,4`: it splits into one-question cards (C032.1, C032.2 ...); the parts he got
   right move up as correct answers, only the missed parts go to Box 1.
-  Boxes 1-3. Intervals: Box 1 = next lesson day, Box 2 = +7 days, Box 3 = +21; weekends roll
-  to Monday. Correct (sure or unsure) -> up one box; correct in Box 3 -> retired.
+  Boxes 1-3. Intervals: Box 1 = the next day, Box 2 = +7 days, Box 3 = +21 (since 2026-12-11 the
+  review runs any day, weekends too, so dates no longer roll to Monday). Correct (sure or unsure)
+  -> up one box; correct in Box 3 -> retired.
   Half without --missed = "hard": still moves up one box but at half the wait (Box 2 +4,
   Box 3 +10); a half in Box 3 stays there (+10) and does not retire.
   Wrong -> Box 1. "easy" (Theo marks !) -> retired at once.
@@ -35,7 +36,7 @@ Rules (revised 2026-12-03 so answers he gets right count and the backlog can cle
   Sweep (--sweep, for cards untested since the Nov 2 move): correct cold after 6+ weeks -> retired;
   missed parts split off into Box 1. Box 2/3 waits get ±1/±3 days of spread.
   Word review: at least 5 words. If fewer than 5 V cards are due, `due` says how many NEW words
-  to teach in the word review itself (from the 05-vocab queue), added with add-v afterwards.
+  to teach in the review itself (from the 04-vocab queue), added with add-v afterwards.
   Review list: at most 10 C items, most overdue first; Box 1 / ⚠️ take at most 4 slots
   (⚠️ first); at least 2 tracks. V list: most overdue first.
 """
@@ -71,14 +72,9 @@ def parse_date(s):
     return dt.date.fromisoformat(s) if s else today()
 
 
-def roll_weekend(d):
-    while d.weekday() >= 5:
-        d += dt.timedelta(days=1)
-    return d
-
-
 def next_lesson_day(d):
-    return roll_weekend(d + dt.timedelta(days=1))
+    """Box 1: the next day (reviews run any day since 2026-12-11)."""
+    return d + dt.timedelta(days=1)
 
 
 FUZZ = {2: 1, 3: 3}  # ± days, so cards answered on the same day don't all come back on the same day
@@ -91,7 +87,7 @@ def due_date(box, d, half=False, cid=""):
     if cid:
         f = FUZZ[box]
         days += (zlib.crc32(f"{cid}{d.isoformat()}".encode()) % (2 * f + 1)) - f
-    return roll_weekend(d + dt.timedelta(days=days))
+    return d + dt.timedelta(days=days)
 
 
 def split_parts(c):
@@ -254,7 +250,7 @@ def pick(cards, n, box1_first, mix_tracks, weak_cap=4):
                   key=lambda c: (0 if c.get("warn", 0) > 0 else 1, c["next_due"], c["id"]))
     rest = sorted([c for c in cards if c not in weak],
                   key=lambda c: (c["next_due"], c["box"], c["id"]))
-    k = min(weak_cap, len(weak))
+    k = min(weak_cap, len(weak), n)  # a list shorter than weak_cap (e.g. --max 3) must not overflow
     chosen = weak[:k] + rest[:n - k]
     if len(chosen) < n:
         chosen += weak[k:k + n - len(chosen)]
@@ -285,8 +281,8 @@ def cmd_due(a):
     WORD_MIN = 5
     if len(pv) < WORD_MIN:
         print(f"** Word review: only {len(pv)} word(s) due. Top up with {WORD_MIN - len(pv)} NEW word(s) from the "
-              "05-vocab queue/bank: teach each in the list (word · short meaning · one example), he writes his own "
-              "sentence; then `add-v ... --lesson N` (Box 1, due next lesson). **\n")
+              "04-vocab queue/bank: teach each in the list (word · short meaning · one example), he writes his own "
+              "sentence; then `add-v ... --lesson N` (Box 1, due the next day). **\n")
     if pv:
         print("-- Vocab slot --\n")
     for c in pv:

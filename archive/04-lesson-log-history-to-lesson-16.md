@@ -1,6 +1,16 @@
-# Lesson log: Lessons #1–#32 (archived 2026-11-06; #32 added 2026-12-06; #31 added 2026-12-05; #30 added 2026-12-03; #29 added 2026-12-01; #28 added 2026-11-30; #27 added 2026-11-29; #20 added 2026-11-12; #21 added 2026-11-16; #22 added 2026-11-17; #23 added 2026-11-18; #24 added 2026-11-23; #25 added 2026-11-27; #26 added 2026-11-27)
+# Lesson log: Lessons #1–#33 (archived 2026-11-06; #33 added 2026-12-11; #32 added 2026-12-06; #31 added 2026-12-05; #30 added 2026-12-03; #29 added 2026-12-01; #28 added 2026-11-30; #27 added 2026-11-29; #20 added 2026-11-12; #21 added 2026-11-16; #22 added 2026-11-17; #23 added 2026-11-18; #24 added 2026-11-23; #25 added 2026-11-27; #26 added 2026-11-27)
 
 _Moved verbatim from the "Lesson history" section of `claude/04-lesson-log.md` (version of 2026-11-02) to keep that doc short. Newest first. Per-card details are in `cards.json` (the history field); the per-lesson learner notes for Lessons #1–#13 are in `01-learner-profile-lesson-notes-to-lesson-13.md`._
+
+### Lesson #33 · Fri 2026-12-04 – Sat 2026-12-05 · Word review + Card review + cycle B brief (excess-capacity tariffs) + 2 drills + sweep 1 + retry round
+- Opened 10:27 Fri; replies 10:39 (words), 11:06 (cards 1–6, then stopped), 23:56 (cards 6–10), 23:58 (pretest), 00:09 (check), Sat 10:13 (drills + explain-back), 10:58 (sweep), 11:29 (retry). Planned ~60 min ending ~11:30 Fri; about 80 minutes of active time over 25 hours. Reminders shown: none. No Block C (Friday cycle B week).
+- **Word review (10 V, one reply):** ✔ 10 (V039–V041, V043, V044 → Box 3; V047–V051 → Box 2). Sharpened: *desultory* = jumping around with no plan (not low energy); *profligate* = recklessly wasteful.
+- **Card review (10 C):** ✔ C001, C091, C057, C068, C069; ½ C060 (lost trades 80; key 40), C066 (example test loose), C054 (trap not named), C049 (hedge dropped), C045 (step 2 skipped). Splits: C060, C066, C054, C049, C045.
+- **Block A, cycle B:** pretest ½ (Congress ✔; mechanism = delegation by statute); brief on the Section 301 excess-capacity tariffs (proposed Nov 25; 14 partners; China 20%, could double; after the Supreme Court ruling); check ✔; drills: delegation ✔, Smoot-Hawley ✔, RTAA 1934 ✘ (taught); explain-back ✔ (*obdurate*, *perfunctory*).
+- **Block B, sweep 1 (21 cards):** retired whole C002, C013, C014, C018, C024; split C003–C009, C011, C012, C016, C017, C019–C023 (right parts retired).
+- **Retry round (29 items):** ✔ 20; ✘ C054.4, C005.2, C006.2, C016.2–.4, C017.1, C021.2, C022.4 (Box 1, Mon).
+- **Pushback:** C003.2 (he argued his "switching back lowers satisfaction by the full gap" equals the key; explained why it is not necessary; graded ✔ on the retry, where he gave the key); C016 wording called ambiguous (fair: rewrite with "not enough / not required").
+- New card: C095 (L: not B, so not A = valid). Deck: 53 C due, 0 V due. Rule note: one new C card while >20 due.
 
 ### Lesson #32 · Thu 2026-12-03 · Word review + Card review + C060 refresher + Q6 linear equations and word problems + TL3 (retry round and Block C did not run)
 - Opened 15:44 local; stopped at 21:07 ("don't have time to finish the lesson, but save this"); about 90 minutes of active time across 5 hours. Reminders: none.

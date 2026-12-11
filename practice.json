@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "next_set": 1,
+  "note": "Timed sets and results; only practice.py edits this file. Seeded with PT 1 and the six Block C items of Lesson #34 (legacy, types from the lesson log)."
+ },
+ "sets": [],
+ "results": [
+  {"date": "2026-12-06", "lesson": 34, "set": "legacy-L34", "n": 1, "type": "NA", "family": "ASM", "area": "LR", "level": null, "picked": "?", "key": "?", "correct": true, "flagged": false, "flawed": false},
+  {"date": "2026-12-06", "lesson": 34, "set": "legacy-L34", "n": 2, "type": "NA", "family": "ASM", "area": "LR", "level": null, "picked": "?", "key": "?", "correct": true, "flagged": false, "flawed": false},
+  {"date": "2026-12-06", "lesson": 34, "set": "legacy-L34", "n": 3, "type": "MP", "family": "CON", "area": "LR", "level": null, "picked": "B", "key": "?", "correct": false, "flagged": false, "flawed": false},
+  {"date": "2026-12-06", "lesson": 34, "set": "legacy-L34", "n": 4, "type": "SA", "family": "ASM", "area": "LR", "level": null, "picked": "?", "key": "?", "correct": true, "flagged": false, "flawed": false},
+  {"date": "2026-12-06", "lesson": 34, "set": "legacy-L34", "n": 5, "type": "PRIN", "family": "PRIN", "area": "LR", "level": null, "picked": "?", "key": "?", "correct": true, "flagged": false, "flawed": false},
+  {"date": "2026-12-06", "lesson": 34, "set": "legacy-L34", "n": 6, "type": "PARF", "family": "ANLG", "area": "LR", "level": null, "picked": "?", "key": "?", "correct": true, "flagged": false, "flawed": false}
+ ],
+ "sessions": [
+  {"date": "2026-12-06", "lesson": 34, "set": "legacy-L34", "kind": "LR", "score": 5, "total": 6, "time": "~7:00", "flags": []}
+ ],
+ "pts": [
+  {"pt": 1, "date": "2026-10-12", "scaled": 164, "lr": [40, 51], "rc": [21, 27], "fam": {"ASM": [8, 13]}, "note": "PrepTest 140, cold. The ASM count (LSAC's Assumptions category) includes the unscored LR section. LR Levels 1-2 36/39, Levels 3-4 23/38. Full error log: archive/project-docs-2026-12-11/06-lsat-pt1-analysis.md."}
+ ]
+}
